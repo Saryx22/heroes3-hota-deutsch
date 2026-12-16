@@ -1,6 +1,8 @@
-# Heroes of Might and Magic III – HotA Deutsch
+# Erathia spricht Deutsch (ESD)
 
-**Erathia spricht Deutsch** ist ein inoffizieller Deutschpatch für **Horn of the Abyss 1.8.1** unter Windows. Er übersetzt die Spieloberfläche von Heroes 3, erklärt die Runenkunde und gibt den Einheiten und Gebäuden von Bucht, Fabrik und Bollwerk deutsche Namen.
+**Deutschpatch für Heroes of Might and Magic III – Horn of the Abyss 1.8.1**
+
+Mit **ESD** spielst du HotA unter Windows mit deutschen Menüs und Spieltexten. Der inoffizielle Patch erklärt die Runenkunde und gibt den Einheiten und Gebäuden von Bucht, Fabrik und Bollwerk deutsche Namen.
 
 **[Deutschpatch herunterladen](https://github.com/Saryx22/heroes3-hota-deutsch/releases/latest/download/HotA-Deutsch-1.8.1.zip)** · [Deutsches Basispaket](https://github.com/heroesiiifan/HoMM3-German/releases/download/v1.10.3/HoMM3DE_RELEASE.7z) · [Fehler melden](https://github.com/Saryx22/heroes3-hota-deutsch/issues/new/choose)
 
