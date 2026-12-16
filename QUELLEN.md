@@ -1,6 +1,6 @@
 # Mitwirkende und Quellen
 
-Erathia spricht Deutsch ist ein unabhängiges Fanprojekt für HotA 1.8.1. Es besteht keine offizielle Verbindung zu Ubisoft, den ursprünglichen Entwicklern oder der HotA Crew.
+Erathia spricht Deutsch ist ein unabhängiges Fanprojekt für Heroes III Complete und HotA 1.8.1. Es besteht keine offizielle Verbindung zu Ubisoft, den ursprünglichen Entwicklern oder der HotA Crew.
 
 - Heroes of Might and Magic III von New World Computing und 3DO. Die Rechte am Spiel liegen bei den jeweiligen Rechteinhabern. [Heroes III Complete bei GOG](https://www.gog.com/en/game/heroes_of_might_and_magic_3_complete_edition)
 - [HotA Crew](https://h3hota.com/) und [Heroes III HD Mod](https://sites.google.com/site/heroes3hd/) für die Erweiterung und den technischen Unterbau. Der Screenshot demonstriert die installierte Oberfläche bei der Versionskontrolle. Spielgrafik und Marken bleiben Eigentum der jeweiligen Rechteinhaber.
@@ -16,3 +16,9 @@ Erathia spricht Deutsch ist ein unabhängiges Fanprojekt für HotA 1.8.1. Es bes
 - Dieses unabhängige Projekt hat keine offizielle Freigabe der HotA Crew. Die Kampagnenzusätze enthalten keine Originalaufnahmen, Musik, Karten oder Spielarchive. Die Installer setzen die Änderungen auf der Spielkopie des Nutzers ein.
 
 Für Rückfragen zu einer Quelle oder einem Inhalt bitte ein [Issue eröffnen](https://github.com/Saryx22/heroes3-hota-deutsch/issues/new/choose).
+
+## Zusatzpakete zu 1.0.0
+
+Die Vorlagen zu Armageddon’s Blade stammen von New World Computing und 3DO. Die zusätzlichen HotA-Karten stammen von den jeweiligen Kartenautoren und der HotA Crew. Die englischen Dateien werden lokal beim Spieler vorausgesetzt. ESD liefert für Karten und Kampagnen Änderungen an Textfeldern. Die 33 zusätzlichen Aufnahmen entstanden mit Qwen3-TTS und synthetisch gestalteten Stimmen. Es sind keine Aufnahmen aus offiziellen Ausgaben oder aus dem früheren Fanpaket enthalten.
+
+Die Texte wurden anhand der englischen Vorlagen mit TranslateGemma, OPUS-MT und redaktioneller Überarbeitung erstellt. Bezeichnungen orientieren sich auch an den deutschen Spieltabellen, den oben genannten Vorarbeiten der Gemeinschaft und der bisherigen lokalen Fassung. Dies ist keine Erklärung über eine Freigabe fremder Werke. Zu den historischen Ausgaben siehe [Armageddon’s Blade bei der OGDB](https://ogdb.eu/index.php?section=title&titleid=1905) und [die deutschsprachige Übersicht zum Spiel](https://de.wikipedia.org/wiki/Heroes_of_Might_and_Magic_III).

@@ -1,18 +1,21 @@
 # Erathia spricht Deutsch (ESD)
 
-**Deutsche Kampagnen und Sprachausgabe für Heroes of Might and Magic III – Horn of the Abyss 1.8.1**
+**Inoffizieller Deutschpatch für Heroes of Might and Magic III Complete (GOG) mit Armageddon’s Blade und Horn of the Abyss 1.8.1.**
 
-Jeremy strandet mit einem einzigen Stiefel auf einer fremden Insel. Henrietta sucht in den Trümmern ihrer Heimat nach Frederick. Und Dargem hat es auf das Horn des Abgrunds abgesehen. Spiele alle fünf HotA-Kampagnen mit deutschen Texten und auf Wunsch mit deutschen KI-Stimmen.
+Erlebt Catherines Krieg gegen Lucifer, begleitet Dracon auf Drachenjagd und geht mit Jeremy auf Kaperfahrt. Die vier Pakete ergänzen deutsche Texte und synthetische Stimmen für elf Kampagnen. Ihr könnt sie einzeln auswählen.
 
-**[Kampagnen und Menüs · ZIP](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-HotA-1.8.1-Kampagnen.zip)** · **[Sprachausgabe · ZIP](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-HotA-1.8.1-Sprachausgabe.zip)** · [Version 1.0.0 und Prüfsummen](https://github.com/Saryx22/heroes3-hota-deutsch/releases/tag/v1.0.0)
+| Paket für Windows | Programm | Spiel auswählen |
+|---|---|---|
+| [HotA · 5 Kampagnen und Menüs](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-HotA-1.8.1-Kampagnen.zip) | Texte.exe | h3hota.exe |
+| [HotA · 40 vertonte Szenen](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-HotA-1.8.1-Sprachausgabe.zip) | Stimmen.exe | h3hota.exe |
+| [HotA · 69 Einzelkarten und Tutorialkarte](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-HotA-1.8.1-Szenarien.zip) | Szenarien.exe | h3hota.exe |
+| [Armageddon’s Blade · 6 Kampagnen, 33 vertonte Szenen und 55 Einzelkarten](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-Armageddons-Klinge.zip) | Klinge.exe | Heroes3.exe |
 
-## So spielst du auf Deutsch
+**Bei gemeinsamer Installation von oben nach unten vorgehen. Klinge.exe kommt zuletzt.** Sichert eure Spielstände und schließt Spiel, Launcher und Editoren. Entpackt jede ZIP in einen eigenen Ordner. Öffnet den passenden Installer, wählt die angegebene Datei im Spielordner und bestätigt. Beginnt eine neue Karte oder Kampagne.
 
-Du brauchst Windows und eine eigene Installation von **Heroes III Complete (GOG)** mit **englischem [HotA 1.8.1](https://h3hota.com/en/download)**. Beide Pakete funktionieren direkt mit dieser Version. Du kannst sie einzeln oder zusammen installieren.
+Für Klinge genügt das englische Heroes III Complete von GOG. Die drei HotA-Pakete setzen zusätzlich das englische [HotA 1.8.1](https://h3hota.com/en/download) voraus. Für die offizielle HD Edition sind die Pakete ungeeignet. Vor Updates alle installierten Pakete in umgekehrter Reihenfolge zurücksetzen. Öffnet dafür jeweils denselben Installer erneut.
 
-1. Sichere deine Spielstände. Schließe Spiel, Launcher und Editor. Entpacke jede gewünschte ZIP in einen eigenen Ordner.
-2. Öffne **Texte.exe** für die Kampagnen oder **Stimmen.exe** für die Vertonung. Wähle jeweils **h3hota.exe** im Spielordner und bestätige.
-3. Starte HotA wie gewohnt und beginne eine neue Kampagne. Alte Spielstände können frühere Texte enthalten.
+[Version 1.0.0 mit Prüfsummen](https://github.com/Saryx22/heroes3-hota-deutsch/releases/tag/v1.0.0)
 
 **Bisherige Nutzer** · Setze Kampagnentexte 0.2.0 zuerst mit der alten Texte.exe zurück. Den Menüpatch 0.1.0 kannst du behalten. Die Aufnahmen von 0.2.0 sind unverändert. [Umstieg und Wiederherstellung](ANLEITUNG.md)
 
@@ -23,14 +26,16 @@ Du brauchst Windows und eine eigene Installation von **Heroes III Complete (GOG)
 | Bereich | ESD 1.0.0 |
 |---|---|
 | Fünf HotA-Kampagnen | 2.275 Textfelder mit Ereignissen, Dialogen, Missionszielen und Untertiteln in 26 Missionen und den Kampagnenbeschreibungen |
-| Stimmen | 40 Vor- und Abspänne mit 39 unterschiedlichen Aufnahmen, rund 23 Minuten. Dialogfenster auf der Karte bleiben stumm. |
+| HotA-Stimmen | 40 Vor- und Abspänne mit 39 unterschiedlichen Aufnahmen, rund 23 Minuten. Dialogfenster auf der Karte bleiben stumm. |
 | Oberfläche auf englischer Basis | 14 Menüelemente, 14 Texttabellen mit ausgewählten deutschen Einträgen und die Beschreibungen von 34 Zufallskartenvorlagen |
 | Städte | Deutsche Begriffe für Bucht, Fabrik und Bollwerk einschließlich der 22 aufgerüsteten Behausungen |
 | Bei installiertem Menüpatch 0.1.0 | Die vorhandenen Menüs und umfangreicheren Spieltexte bleiben erhalten. ESD ergänzt die Kampagnen und korrigiert 13 Hilfe- und Editorfelder. |
+| Armageddon’s Blade | 27 Missionen, Einleitungen, Ziele, Untertitel, Ereignisse und 33 eigene KI-Aufnahmen mit knapp zwölf Minuten Laufzeit. Dazu kommen 55 einzelne Karten, ausgewählte Artefakt- und Kreaturennamen und vier ergänzte Schriftzeichen. |
+| HotA-Szenarien | 69 mitgelieferte Einzelkarten sowie die Tutorialkarte. Einige zusätzliche Tutorialhinweise liegen außerhalb der Karte. |
 
-Teile der Spieloberfläche, Hilfen, Editoren, HD-Mod und einzelne Ereignisse bleiben englisch. KI-gestützte Übersetzungen und die Aussprache können Fehler enthalten. Die klassischen Kampagnen bleiben unverändert.
+**Umfang und Grenzen** · Restoration of Erathia und The Shadow of Death hatten deutsche Ausgaben. Deren Kampagnen, offizielle Vertonung und übrige Originalinhalte werden nicht mitgeliefert. Eine englische GOG-Installation bleibt dort englisch. Auch Teile der allgemeinen Oberfläche, einzelne Kartenereignisse, HD-Mod, Hilfen und Editoren können englisch bleiben. Die Übersetzung ist KI-gestützt. Anrede, Wortwahl und Aussprache können abweichen. Kein vollständiger Spieldurchlauf oder Test aller Textfenster.
 
-Der Patch ist ein inoffizielles Fanprojekt. Die Installer arbeiten offline und legen Sicherungen an. **Vor Spielupdates zuerst beide Pakete zurücksetzen**, danach gegebenenfalls den alten Menüpatch. Die eigenständige HD Edition ist nicht kompatibel.
+Alle Installer sind unsigniert, arbeiten offline und legen Sicherungen an. [Installation und Wiederherstellung](ANLEITUNG.md) · [Prüfung der Zusatzpakete](PRUEFUNG.md)
 
 ### Zwei Stimmen zum Reinhören
 
@@ -44,4 +49,4 @@ Passt ein Wort nicht ins Fenster oder bricht ein Satz zu früh ab? Melde [Fundor
 
 Dank an die **HotA Crew**, das **HD-Mod-Team**, **heroesiiifan** und die deutsche HoMM3-Community. [Mitwirkende und Quellen](QUELLEN.md) · [Quellcode](Installer) · [Änderungen](CHANGELOG.md)
 
-*Unofficial German translation patch for Heroes of Might and Magic 3 (HoMM3) – Horn of the Abyss 1.8.1. Includes optional German campaign text and AI voice acting. Requires the English mod and a copy of Heroes III Complete.*
+*Unofficial German translation and AI voice acting for Heroes of Might and Magic III Complete, Armageddon’s Blade and Horn of the Abyss 1.8.1. Includes campaign and standalone map patches. Requires your own game files.*

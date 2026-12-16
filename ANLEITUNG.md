@@ -2,13 +2,24 @@
 
 [Zurück zum Download](README.md) · [Prüfsummen und Pakete](https://github.com/Saryx22/heroes3-hota-deutsch/releases/tag/v1.0.0)
 
-## Voraussetzungen
+## Pakete auswählen
 
-- Windows, .NET Framework 4.7.2 oder neuer, beschreibbarer lokaler NTFS-Ordner.
-- Heroes III Complete von GOG mit englischem HotA 1.8.1. Die Installer prüfen die benötigten Dateiversionen per SHA-256. Steam und Mehrspieler wurden nicht getestet.
-- Für die eigenständige Installation genügen [Kampagnen und Menüs](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-HotA-1.8.1-Kampagnen.zip) und auf Wunsch [Stimmen](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-HotA-1.8.1-Sprachausgabe.zip). Die Sprachausgabe funktioniert auch allein.
+| Paket für Windows | Programm | Spiel auswählen |
+|---|---|---|
+| [HotA · 5 Kampagnen und Menüs](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-HotA-1.8.1-Kampagnen.zip) | Texte.exe | h3hota.exe |
+| [HotA · 40 vertonte Szenen](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-HotA-1.8.1-Sprachausgabe.zip) | Stimmen.exe | h3hota.exe |
+| [HotA · 69 Einzelkarten und Tutorialkarte](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-HotA-1.8.1-Szenarien.zip) | Szenarien.exe | h3hota.exe |
+| [Armageddon’s Blade · 6 Kampagnen, 33 vertonte Szenen und 55 Einzelkarten](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.0/ESD-1.0.0-Armageddons-Klinge.zip) | Klinge.exe | Heroes3.exe |
 
-Schließe alle Spielprogramme und sichere deine Spielstände. Entpacke jede ZIP vollständig in einen eigenen Ordner. Wähle in **Texte.exe** bzw. **Stimmen.exe** die **h3hota.exe** der gewünschten Installation aus. Die Programme arbeiten offline und sind unsigniert. Du findest den Quellcode und Bauen.cmd jeweils in der ZIP.
+**Bei gemeinsamer Installation von oben nach unten vorgehen. Klinge.exe kommt zuletzt.** Sichert eure Spielstände und schließt Spiel, Launcher und Editoren. Entpackt jede ZIP in einen eigenen Ordner. Öffnet den passenden Installer, wählt die angegebene Datei im Spielordner und bestätigt. Beginnt eine neue Karte oder Kampagne.
+
+Für Klinge genügt das englische Heroes III Complete von GOG. Die drei HotA-Pakete setzen zusätzlich das englische [HotA 1.8.1](https://h3hota.com/en/download) voraus. Für die offizielle HD Edition sind die Pakete ungeeignet. Vor Updates alle installierten Pakete in umgekehrter Reihenfolge zurücksetzen. Öffnet dafür jeweils denselben Installer erneut.
+
+Alle Installer benötigen Windows, .NET Framework ab 4.7.2 und einen beschreibbaren lokalen NTFS-Ordner. Sie arbeiten offline, sind unsigniert und prüfen die betroffenen Dateien per SHA-256. Quellcode und Bauen.cmd liegen jeder ZIP bei. Steam und Mehrspieler wurden nicht getestet.
+
+**Klinge schon installiert?** Texte.exe prüft die ursprüngliche H3bitmap.lod. Stellt erst mit Klinge.exe die gesicherten Dateien wieder her, installiert die HotA-Texte und danach erneut Klinge. Die Kombination mit aktivierten zusätzlichen HD-Sprachpaketen wie German kann Texte oder Ton überdecken. Nutzt dafür vorzugsweise eine separate, unveränderte Spielkopie. Spieler mit bereits übersetzten Karten sollten keine Dateien von Hand überschreiben.
+
+**Schon auf 1.0.0?** Die ursprünglichen Downloads für Texte und Stimmen sind unverändert. Wer diese bereits benutzt, kann direkt die fehlenden Zusatzpakete installieren. SHA256.txt gilt für die ersten beiden Pakete, SHA256-Zusatzpakete.txt für die neuen.
 
 ## Wechsel von einer früheren Ausgabe
 
@@ -23,9 +34,9 @@ Der [ältere Menüpatch](https://github.com/Saryx22/heroes3-hota-deutsch/release
 
 ## Zurücksetzen
 
-Öffne den jeweiligen Installer erneut, wähle dieselbe h3hota.exe und bestätige die Wiederherstellung. **Vor einem HotA-Update zuerst die Pakete aus 1.0.0, danach gegebenenfalls den alten Menüpatch zurücksetzen.** Nach einem Spielupdate keine alten Sicherungen einspielen.
+Öffne den jeweiligen Installer erneut, wähle dieselbe Spieldatei und bestätige die Wiederherstellung. **Vor einem HotA-Update zuerst die Pakete aus 1.0.0, danach gegebenenfalls den alten Menüpatch zurücksetzen.** Nach einem Spielupdate keine alten Sicherungen einspielen.
 
-Die Sicherungen heißen Erathia-Sicherung-Kampagnentexte-181 und Erathia-Sicherung-Sprachausgabe-181. Behalte sie im Spielordner. Der Installer prüft sowohl die gesicherten als auch die installierten Dateien und verweigert bei Abweichungen das Überschreiben.
+Die Sicherungen heißen Erathia-Sicherung-Kampagnentexte-181, Erathia-Sicherung-Sprachausgabe-181, Erathia-Sicherung-Szenarien-181 und Erathia-Sicherung-Klinge-GOG. Behalte sie im Spielordner. Der Installer prüft sowohl die gesicherten als auch die installierten Dateien und verweigert bei Abweichungen das Überschreiben.
 
 ## Was wird geändert?
 
@@ -42,6 +53,8 @@ Bei einer Versionsmeldung prüfe den Dateinamen und die installierte Patchversio
 ```bat
 Texte.exe check "D:\Spiele\Heroes III"
 Stimmen.exe check "D:\Spiele\Heroes III"
+Szenarien.exe check "D:\Spiele\Heroes III"
+Klinge.exe check "D:\Spiele\Heroes III"
 ```
 
 [Fehler melden](https://github.com/Saryx22/heroes3-hota-deutsch/issues/new/choose) · [Mitwirkende und Quellen](QUELLEN.md)

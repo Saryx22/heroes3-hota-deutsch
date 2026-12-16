@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.0.0 · Zwei zusätzliche Downloads
+
+- Armageddon’s Blade mit sechs Kampagnen, 27 Missionen, 33 synthetischen Sprachaufnahmen und 55 Einzelkarten.
+- 69 HotA-Szenarien und eine Tutorialkarte. Die bisherigen beiden ZIPs und ihre Prüfsummen sind unverändert.
+- [Prüfprotokoll und Beispiele für korrigierte Aufträge](PRUEFUNG.md). Den Quellcode der Ergänzungen findet ihr in den neuen ZIPs und im aktuellen Hauptzweig. Der ursprüngliche Tag bleibt bestehen.
+
 ## 1.0.0 · Eigenständige Kampagnen und deutsche Sprachausgabe
 
 - Direkt auf englischem HotA 1.8.1 installierbar. Der bisherige Menüpatch wird ebenfalls erkannt.
