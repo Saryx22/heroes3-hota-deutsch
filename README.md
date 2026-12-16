@@ -4,7 +4,7 @@
 
 Deutschpatch für **Heroes of Might and Magic III Complete** mit **Armageddon’s Blade**, **The Shadow of Death** und **Horn of the Abyss 1.8.1**. Inoffizielles Fanprojekt.
 
-**Neu in 1.0.4** · 17 neue Stimmen für die 73 Kampagnenszenen von Armageddon’s Blade und HotA. Auch die 68 klassischen Aufnahmen der Vollinstallation sind jetzt etwas lauter. Der Sprachpegel steigt gegenüber 1.0.3 um rund 1 dB.
+**Neu in 1.0.4** · 17 neue Stimmen für die 73 Kampagnenszenen von Armageddon’s Blade und HotA. Nur die neuen ESD-Stimmen sind rund 1 dB lauter als in 1.0.3. Die 68 klassischen Aufnahmen der Vollinstallation bleiben unverändert.
 
 1. [Heroes III Complete](https://www.gog.com/de/game/heroes_of_might_and_magic_3_complete_edition) und [HotA 1.8.1](https://www.gog.com/de/game/heroes_of_might_and_magic_iii_horn_of_the_abyss) auf Englisch installieren. Im Zielordner müssen `Heroes3.exe` und `h3hota.exe` liegen.
 2. Spielstände sichern. Spiel, Editor und Launcher schließen. **ESD-1.0.4-Setup.exe** öffnen und das Häkchen für die klassischen Kampagnen gesetzt lassen.
@@ -26,7 +26,7 @@ Der Installer bezieht einmalig rund **458 MB** von [HoMM3-German 1.10.3](https:/
 
 Windows 10/11 x64 mit .NET Framework 4.7.2 oder neuer, Windows-tar und beschreibbarem Spielordner auf NTFS. Die EXE ist nicht digital signiert. SHA-256 der EXE
 
-`3fd67269c9b6990fdd7781ee6b64e1c869ec82a3c6ff17bf9ed3b170690c346a`
+`461beb8e0ca10d46c9ea87efcb7516dc828c57605967fea135dd1236ae85ed9d`
 
 ![Deutsches Hauptmenü mit fünf übersetzten Schaltflächen](Medien/Hauptmenue.jpg)
 

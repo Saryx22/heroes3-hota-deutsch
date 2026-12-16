@@ -42,8 +42,6 @@ internal static class Ton {
     double factor=g[j]+(g[j+1]-g[j])*(i%block)/block;
     double x=samples[i]*factor/32768.0;
     if(Math.Abs(x)>ceiling*.80)x=Math.Sign(x)*ceiling*(.80+.20*Math.Tanh((Math.Abs(x)/ceiling-.80)*5));
-    // Preserve the dynamics of the original German recordings before peak protection.
-    if(classic)x*=1.12;
     w.Write((short)Math.Round(32768*x));
    }
    w.Write(new byte[2*end]);return m.ToArray();

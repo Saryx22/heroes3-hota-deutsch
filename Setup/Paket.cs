@@ -42,7 +42,7 @@ static class Paket {
  static void Unpack(){
   status("ESD-Daten prüfen ...");
   using(var s=Assembly.GetExecutingAssembly().GetManifestResourceStream("Inhalt")){
-   Check(Hash(s)=="d75778c7fc4f8378999027409492a97cc08035d2c5a30ed4613605102bb1fe97","ESD ist beschädigt. Bitte erneut herunterladen.");s.Position=0;
+   Check(Hash(s)=="7e9a2b436667adaeb8e8ca7570d20fc988133c8e0728a826221fb5fbb05505a7","ESD ist beschädigt. Bitte erneut herunterladen.");s.Position=0;
    using(var zip=new ZipArchive(s,ZipArchiveMode.Read)){
     foreach(var e in zip.Entries){
      string p=At(Path.Combine(temp,"D"),e.FullName);Directory.CreateDirectory(Path.GetDirectoryName(p));e.ExtractToFile(p);

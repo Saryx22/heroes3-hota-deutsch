@@ -6,7 +6,7 @@ Die Schriftanpassungen und die Trennstellen der Kreaturennamen stehen in `Schrif
 
 ~~~powershell
 $exe = Get-Item -LiteralPath .\ESD-1.0.4-Setup.exe
-if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "3fd67269c9b6990fdd7781ee6b64e1c869ec82a3c6ff17bf9ed3b170690c346a") { throw "Andere EXE" }
+if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "461beb8e0ca10d46c9ea87efcb7516dc828c57605967fea135dd1236ae85ed9d") { throw "Andere EXE" }
 $assembly = [Reflection.Assembly]::Load([IO.File]::ReadAllBytes($exe.FullName))
 $resource = $assembly.GetManifestResourceStream("Inhalt")
 $target = [IO.File]::Open((Join-Path $PWD 'Inhalt.zip'), [IO.FileMode]::CreateNew)
