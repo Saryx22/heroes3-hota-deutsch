@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.2.0 · Öffentlicher Test für HotA 1.8.1
+
+- Zwei getrennte Zusätze für die fünf HotA-Kampagnen. Der Menüpatch 0.1.0 bleibt verfügbar.
+- 2.275 Textfelder in den Kampagnen und ihren 26 Missionen. Hinzu kommen 13 Korrekturen in Hilfe und Karteneditor.
+- Deutsche KI-Stimmen für 40 Vor- und Abspänne, davon zwei mit demselben Schlusswort.
+- Beide Installationsreihenfolgen und die Wiederherstellung wurden unter Windows auf einer separaten GOG-Kopie geprüft. Die 26 Missionen wurden entpackt und mit der Referenz verglichen. Kein vollständiger Spieldurchlauf und kein Steam-Test.
+
 ## 0.1.0 · HotA 1.8.1
 
 Erste öffentliche Fassung für die englische Windows-Installation.

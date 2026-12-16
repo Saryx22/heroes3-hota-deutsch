@@ -8,4 +8,10 @@ Erathia spricht Deutsch ist ein unabhängiges Fanprojekt für HotA 1.8.1. Es bes
 - [Lizenzangaben des Basispakets](https://github.com/heroesiiifan/HoMM3-German#lizenz). Die dortige CC0-Erklärung betrifft die neu entstandenen Übersetzungen dieses Projekts. Für andere Inhalte gelten die jeweiligen Rechte.
 - Die ergänzenden Übersetzungen, Menügestaltung und der Installer wurden mit KI-Unterstützung entwickelt. Für Texte kamen unter anderem TranslateGemma und OPUS-MT zum Einsatz. Die zwei separaten Hörproben wurden mit Qwen3-TTS und eigens entworfenen Stimmen erstellt.
 
-Der öffentliche Patch enthält kein Spiel, keine Original-Tonspuren, keine Karten, keine vollständigen Spracharchive und kein Installationsprogramm von GOG oder der HotA Crew. Die Hörproben sind eigenständige Demonstrationen. Für Rückfragen zu einer Quelle oder einem Inhalt bitte ein [Issue eröffnen](https://github.com/Saryx22/heroes3-hota-deutsch/issues/new/choose).
+## Kampagnentexte und Sprachausgabe 0.2.0
+
+- Geschichten, Figuren und englische Vorlagen stammen aus den fünf Kampagnen der HotA Crew. Die deutsche Fassung greift auf Arbeit aus HoMM3-German zurück. Besonderer Dank gilt Darktobas für die Kampagnenarbeit und heroesiiifan für das Sprachpaket. Die [Frage zur Zuordnung einzelner Beiträge](https://github.com/heroesiiifan/HoMM3-German/issues/11) ist noch offen. Für die Kampagnen als Ganzes wird keine CC0-Freigabe behauptet.
+- Die deutschen Rollen wurden mit [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) anhand von Rollenbeschreibungen gestaltet und synthetisch gesprochen. Bei 13 Szenen ergänzt der Installer die vorhandenen Geräusche aus der lokalen Installation.
+- Dieses unabhängige Projekt hat keine offizielle Freigabe der HotA Crew. Die Kampagnenzusätze enthalten keine Originalaufnahmen, Musik, Karten oder Spielarchive. Die Installer setzen die Änderungen auf der Spielkopie des Nutzers ein.
+
+Für Rückfragen zu einer Quelle oder einem Inhalt bitte ein [Issue eröffnen](https://github.com/Saryx22/heroes3-hota-deutsch/issues/new/choose).

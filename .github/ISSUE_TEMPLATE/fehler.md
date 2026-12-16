@@ -4,7 +4,7 @@ about: Melde fehlende, falsche oder abgeschnittene Texte
 title: "[Text] "
 ---
 
-**Wo erscheint der Text?** (Stadt, Menü, Einheit oder Vorlage)
+**Wo erscheint der Text?** (z. B. Stadt, Menü, Kampagne und Mission)
 
 **Was steht dort und wie sollte es heißen?**
 
