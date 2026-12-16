@@ -10,6 +10,8 @@ Erathia spricht Deutsch ist ein unabhängiges Fanprojekt für Heroes III Complet
 
 ## Kampagnentexte und Sprachausgabe
 
+Für 1.0.4 wurden die 17 Stimmen mit [Qwen3-TTS VoiceDesign](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign) entworfen. Als Referenzen für die weiteren Sätze mit [Qwen3-TTS Base](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base) dienten diese synthetischen Hörproben. Die 68 klassischen Aufnahmen werden wie bisher erst bei der Installation aus HoMM3-German eingebunden.
+
 - Geschichten, Figuren und englische Vorlagen stammen aus den fünf Kampagnen der HotA Crew. Die frühere Fassung 0.2.0 griff auf Arbeit aus HoMM3-German zurück. Besonderer Dank gilt Darktobas für die Kampagnenarbeit und heroesiiifan für das Sprachpaket. Die [Frage zur Zuordnung einzelner Beiträge](https://github.com/heroesiiifan/HoMM3-German/issues/11) ist noch offen. Für die Kampagnen als Ganzes wird keine CC0-Freigabe behauptet.
 - Für 1.0.0 wurden 190 Felder an der englischen Vorlage neu bearbeitet. 179 Texte änderten sich. Elf kurze Titel blieben erhalten. Frühere Übersetzungen und die vertrauten deutschen Spielbegriffe haben die Entwicklung mitgeprägt. Die eigenständige Installation benötigt das andere Sprachpaket nicht. Die Herkunft einzelner Formulierungen lässt sich nicht durchgehend trennen.
 - Die deutschen Rollen wurden mit [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) anhand von Rollenbeschreibungen gestaltet und synthetisch gesprochen. Bei 13 Szenen ergänzt der Installer die vorhandenen Geräusche aus der lokalen Installation.

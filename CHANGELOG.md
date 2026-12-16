@@ -1,5 +1,12 @@
 # Änderungen
 
+## 1.0.4 · Neue Kampagnenstimmen
+
+- 17 neu besetzte Rollen für 33 Szenen in Armageddon’s Blade und 40 Szenen in Horn of the Abyss. Die beiden Wege der fünften Fabrikmission teilen sich den Abspann. Damit ergeben sich 72 unterschiedliche Aufnahmen.
+- Ein gemeinsamer Erzähler führt durch die ersten drei HotA-Kampagnen. In den Dialogen sprechen Dargem und Casmetra selbst. In den übrigen Kampagnen erzählen die jeweiligen Figuren aus ihrer Perspektive.
+- Gegenüber 1.0.3 liegt der Sprachpegel je Szene um rund 1 dB höher. Die 68 klassischen Aufnahmen der Vollinstallation behalten ihre Sprecher. Musikdateien und Lautstärkeregler bleiben unverändert.
+- Die Änderungen gelten für das Ein-Datei-Setup. Die alten Einzelpakete enthalten weiterhin die damaligen Stimmen. Karten, Spielwerte, Untertitel und die Schriftkorrekturen aus 1.0.3 bleiben unverändert.
+
 ## 1.0.3 · Lesbare Heldenwerte und Kreaturennamen
 
 - Im Heldenfenster passen „Verteidigung“ und „Zauberkraft“ durch etwas schmalere Buchstaben in die Zeile. „Zauberpunkte“ und die Fertigkeit „Zauberei“ behalten ihre Bezeichnungen.

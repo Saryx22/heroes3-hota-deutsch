@@ -1,5 +1,14 @@
 # Prüfung des Ein-Datei-Setups
 
+## Nachprüfung zu 1.0.4
+
+- Die Offline- und die Vollinstallation mit lokalem Spracharchiv wurden jeweils frisch und nach dem Zurücksetzen von 1.0.3 getestet. Die beiden Installationswege ergaben pro Variante dieselben 273 Dateien. Nach der Wiederherstellung entsprachen alle Prüfsummen wieder der englischen Grundlage.
+- Gegenüber 1.0.3 änderten sich ausschließlich die drei Tonarchive. Auf Ebene der einzelnen Archiveinträge wurden 72 neue Aufnahmen in der Offline-Fassung und zusätzlich 68 neu ausgesteuerte klassische Aufnahmen in der Vollversion geprüft. Alle übrigen Einträge blieben unverändert.
+- Die Sprachausgabe für 73 Szenen wurde in 241 Abschnitten vorbereitet. Wortlaut und Rollen wurden mit automatischer Spracherkennung und Stimmvergleich geprüft. Die Prüfung umfasst die Zuordnung der 17 synthetischen Stimmen, Pausen, Pegel und überabgetastete Spitzen. Zwei Wege der Fabrik-Kampagne verwenden dieselbe Schlussaufnahme.
+- Zwei Erkennungsmodelle (Whisper und Wav2Vec2) prüften den Wortlaut der 241 ausgewählten Abschnitte. Nach der Abmischung wurden alle 72 fertigen Aufnahmen noch einmal mit Whisper abgeglichen.
+- Der Sprachpegel stieg gegenüber 1.0.3 um 0,95 bis 0,98 dB, was einer Anhebung um rund 12 % entspricht. Für die 13 Szenen mit lokalen Hintergrundgeräuschen wurde der Sprachanteil zum Vergleich getrennt gemessen. Die höchste mit vierfacher Abtastrate gemessene Spitze lag bei −1,26 dBTP.
+- Die Spracherkennung ist bei Eigennamen und kurzen Rufen unsicher. Ein vollständiger Hörtest im Spiel und ein Durchlauf aller Missionen stehen aus. Der automatische Abruf des klassischen Spracharchivs wurde für 1.0.4 nicht erneut getestet.
+
 ## Nachprüfung zu 1.0.3
 
 - Die Offline-Installation und die vollständige Installation mit lokal vorliegendem Spracharchiv wurden getrennt geprüft. Der automatische Abruf des Spracharchivs wurde für diese Version nicht erneut getestet.

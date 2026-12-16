@@ -5,8 +5,8 @@ Einstiegspunkt ist Paket.cs. Die übrigen C#-Dateien enthalten die einzelnen Ins
 Die Schriftanpassungen und die Trennstellen der Kreaturennamen stehen in `Schrift.tsv` für die Offline-Installation und in `SchriftPlus.tsv` für die Installation mit dem klassischen Sprachpaket. Beide Dateien enthalten die Änderungen für die jeweilige Ausgangsfassung.
 
 ~~~powershell
-$exe = Get-Item -LiteralPath .\ESD-1.0.3-Setup.exe
-if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "1cf3ef38c15e0e07ca2eedaa333357b45334ca8fe31e9bff178b12eeb2857c57") { throw "Andere EXE" }
+$exe = Get-Item -LiteralPath .\ESD-1.0.4-Setup.exe
+if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "3fd67269c9b6990fdd7781ee6b64e1c869ec82a3c6ff17bf9ed3b170690c346a") { throw "Andere EXE" }
 $assembly = [Reflection.Assembly]::Load([IO.File]::ReadAllBytes($exe.FullName))
 $resource = $assembly.GetManifestResourceStream("Inhalt")
 $target = [IO.File]::Open((Join-Path $PWD 'Inhalt.zip'), [IO.FileMode]::CreateNew)
