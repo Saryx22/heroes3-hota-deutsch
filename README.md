@@ -42,6 +42,10 @@ Dank an die **HotA Crew**, das **HD-Mod-Team**, **heroesiiifan** und die deutsch
 
 *Unofficial German translation and AI voice acting for Heroes of Might and Magic III Complete, Armageddon’s Blade and Horn of the Abyss 1.8.1. Includes campaign and standalone map patches. Requires your own game files.*
 
-## ☕ Unterstützung
+## ⚔️ Die königliche Kaffeekasse
 
-Der Deutschpatch ist kostenlos. Wenn dir die Rückkehr nach Erathia auf Deutsch Spaß macht, kannst du mir [auf Ko-fi einen Kaffee spendieren](https://ko-fi.com/saryx22). Vielen Dank!
+Auch die tapfersten Helden brauchen gelegentlich eine Rast. Wenn Ihr dazu beitragen möchtet, dass Erathia auch weiterhin Deutsch spricht, freut sich der königliche Übersetzer über einen Kaffee.
+
+[☕ Die Schatzkammer füllen](https://ko-fi.com/saryx22)
+
+*Die Bevölkerung zeigt sich dankbar. Moral +1.*
