@@ -1,0 +1,18 @@
+*
+!*/
+!/.gitignore
+!/.gitattributes
+!/*.md
+!/Bauen.cmd
+!/Erathia.cs
+!/Daten/Deutsch.txt
+!/Daten/Quellen.txt
+!/Daten/Eingang.tsv
+!/Daten/Ziele.tsv
+!/Daten/Schriftzug.gz
+!/Medien/Hauptmenue.jpg
+!/Medien/Freibeuter.wav
+!/Medien/Abenteurerin.wav
+!/.github/ISSUE_TEMPLATE/*.md
+!/Lies mich.txt
+

@@ -1,0 +1,22 @@
+﻿ERATHIA SPRICHT DEUTSCH
+Heroes of Might and Magic III – Horn of the Abyss 1.8.1
+Inoffizieller Deutschpatch 0.1.0 für Windows
+
+1. Englisches HotA 1.8.1 installieren. Spiel, Launcher und Editor schließen.
+2. Basispaket HoMM3DE_RELEASE.7z von heroesiiifan herunterladen.
+   https://github.com/heroesiiifan/HoMM3-German/releases/tag/v1.10.3
+3. Erathia.exe doppelklicken. Im Spielordner h3hota.exe wählen,
+   dann das heruntergeladene 7z-Archiv auswählen und bestätigen.
+4. HotA wie gewohnt starten.
+
+Zum Zurücksetzen Erathia.exe erneut öffnen. Bitte vor Updates zurücksetzen.
+Die Sicherung liegt unter Erathia-Sicherung-181 im Spielordner.
+
+Das 7z-Archiv lässt sich nicht öffnen? Mit 7-Zip entpacken und im Installer
+_out\HoMM3DE_HotA.zip auswählen. Diese ZIP selbst bleibt gepackt.
+
+Der Patch übersetzt Menüs und Spieltexte. Kampagnen und Ton bleiben
+unverändert. Die zwei WAV-Dateien unter Medien sind separate Hörproben.
+
+Anleitung, Quellcode, Updates und Fehlermeldungen
+https://github.com/Saryx22/heroes3-hota-deutsch

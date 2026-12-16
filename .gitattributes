@@ -1,0 +1,6 @@
+Daten/** -text
+*.cmd text eol=crlf
+*.cs text eol=lf
+*.jpg binary
+*.wav binary
+

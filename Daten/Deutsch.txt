@@ -1,0 +1,2598 @@
+Leitgürteltier
+Leitgürteltiere
+Wächterautomat
+Wächterautomaten
+Kobolde
+Koboldaufseher
+Bergwidder
+Schneeelf
+Schneeelfen
+Stahlelf
+Stahlelfen
+Yetis
+Yeti-Runenmeister
+Großschamane
+Großschamanen
+Mammut
+Mammuts
+Kriegsmammut
+Kriegsmammuts
+Jötun
+Jötune
+Jötun-Kriegsherr
+Jötun-Kriegsherren
+Sekundärfähigkeits-Bonus: Balliste
+Pro Heldenstufe steigt die Wirkung von Offensive um 5%.
+Angriff und Verteidigung steigen um 20% je 6 Heldenstufen (aufgerundet).
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 20% je 4 Heldenstufen (aufgerundet).
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 20% je 2 Heldenstufen (aufgerundet).
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 20% je 3 Heldenstufen (aufgerundet).
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 10% je Heldenstufe (aufgerundet).
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 20% je 5 Heldenstufen (aufgerundet).
+Pro Heldenstufe steigt die Wirkung von Zauberei um 5%.
+Der Zauberschaden steigt um 10% je n Heldenstufen. Dabei ist n die Stufe der Zielkreatur.
+Die Zahl der betroffenen Kreaturen steigt um 10% je n Heldenstufen. Dabei ist n die Stufe der Zielkreatur.
+Die Wirkung steigt um 10% je (8 - n) Heldenstufen. Dabei ist n die Stufe der Zielkreatur.
+Die Wirkung steigt um 10% je n Heldenstufen. Dabei ist n die Stufe der Zielkreatur.
+Kann Piraten oder Korsaren zu Seebären aufwerten.
+{Nix und Nix-Krieger}
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 20% je 6 Heldenstufen (aufgerundet).
+Mit Navigation erhält der Held pro Stufe 5% mehr Bewegungspunkte auf See.
+Pro Heldenstufe steigt die Wirkung von Lernen um 5%.
+Angriff und Verteidigung steigen um 30% je 5 Heldenstufen (aufgerundet).
+Pro Heldenstufe steigt die Wirkung von Interferenz um 5%.
+Pro Heldenstufe steigt die Wirkung von Diplomatie um 5%.
+Pro Heldenstufe steigt die Wirkung von Erste Hilfe um 5%.
+Pro Heldenstufe steigt die Wirkung von Waffenschmied um 5%.
+{Gürteltiere und Leitgürteltiere}
+Kreaturen-Bonus: Automaten
+{Automaten und Wächterautomaten}
+Der Angriffsbonus steigt um 10% je n Heldenstufen. Dabei ist n die Stufe der Zielkreatur.
+Zusätzliche Wirkung: +4 auf Stufe 1-2, +6 auf Stufe 3-4, +8 auf Stufe 5-6, +10 auf Stufe 7.
+Der Explosionsschaden steigt pro Heldenstufe um 5% (aufgerundet).
+Pro Heldenstufe steigt die Wirkung von Bogenschießen um 5%.
+Kreaturenbonus: Schneeelfen
+{Schneeelfen und Stahlelfen}
+Erhöht das Tempo dieser Einheiten um 1 und ihren Angriff und ihre Verteidigung um 20% je 3 Heldenstufen (aufgerundet).
+Fähigkeitsbonus: Diplomatie
+Bei einer Kapitulation erhöht sich der Diplomatiebonus um 5% pro Heldenstufe.
+Fähigkeitsbonus: Bogenschießen
+Erhöht den Bonus durch Bogenschießen um 5% pro Heldenstufe.
+Kreaturenbonus: Bergwidder
+{Bergwidder und Argali}
+Erhöht das Tempo dieser Einheiten um 1 und ihren Angriff und ihre Verteidigung um 20% je 2 Heldenstufen (aufgerundet).
+Kreaturenbonus: Mammuts
+{Mammuts und Kriegsmammuts}
+Erhöht das Tempo dieser Einheiten um 1 und ihren Angriff und ihre Verteidigung um 20% je 6 Heldenstufen (aufgerundet).
+Kreaturenbonus: Yetis
+{Yetis und Yeti-Runenmeister}
+Erhöht das Tempo dieser Einheiten um 1 und ihren Angriff und ihre Verteidigung um 20% je 4 Heldenstufen (aufgerundet).
+Kreaturenbonus: Kobolde
+{Kobolde und Koboldaufseher}
+Erhöht das Tempo dieser Einheiten um 1 und ihren Angriff und ihre Verteidigung um 10% pro Heldenstufe (aufgerundet).
+Pfadfinden
+Fähigkeitsbonus: Pfadfinden
+{Pfadfinden}
+Dank Pfadfinden sinken die Bewegungskosten in schwierigem Gelände um weitere 10%.
+Kreaturenbonus: Schamanen
+{Schamanen und Großschamanen}
+Erhöht das Tempo dieser Einheiten um 1 und ihren Angriff und ihre Verteidigung um 20% je 5 Heldenstufen (aufgerundet).
+Frostring
+Zauberbonus: Frostring
+{Frostring}
+Bei Frostring steigt der Schaden um 10% je n Heldenstufen. Dabei entspricht n der Stufe der Zielkreatur.
+Eisstrahl
+Zauberbonus: Eisstrahl
+{Eisstrahl}
+Bei Eisstrahl steigt der Schaden um 10% je n Heldenstufen. Dabei entspricht n der Stufe der Zielkreatur.
+Zauberbonus: Schild
+{Schild}
+Bei Schild steigt die Wirkung um 5% je n Heldenstufen. Dabei entspricht n der Stufe der Zielkreatur.
+Fähigkeitsbonus: Erste Hilfe
+Erhöht die zusätzlichen Trefferpunkte des Erste-Hilfe-Zelts um 5% pro Heldenstufe.
+Blutdurst
+Zauberbonus: Blutdurst
+{Blutdurst}
+Der Angriffsbonus steigt bei Kreaturen der Stufen 1-2 um 10, bei Stufen 3-4 um 8, bei Stufen 5-6 um 6 und bei Stufe 7 um 4.
+Fähigkeitsbonus: Zauberei
+Erhöht den Bonus durch Zauberei um 5% pro Heldenstufe.
+Fähigkeitsbonus: Navigation
+Mit Navigation erhält der Held pro Stufe 5% zusätzliche Bewegungspunkte auf See.
+Nymphenfall
+Matrosenhütte
+Sturmvogelnest
+Aufg. Nymphenfall
+Aufg. Matrosenhütte
+Aufg. Sturmvogelnest
+Aufg. Mahlstrom
+Hier könnt Ihr Nymphen anwerben.
+Hier könnt Ihr Matrosen anwerben.
+Hier könnt Ihr Piraten anwerben.
+Hier könnt Ihr Sturmvögel anwerben.
+Hier könnt Ihr Seehexen anwerben.
+Hier könnt Ihr Nixe anwerben.
+Hier könnt Ihr Seeschlangen anwerben.
+Hier könnt Ihr Ozeaniden anwerben.
+Hier könnt Ihr Seeleute anwerben.
+Hier könnt Ihr Korsaren anwerben.
+Hier könnt Ihr Assiden anwerben.
+Hier könnt Ihr Zauberinnen anwerben.
+Hier könnt Ihr Nixenkrieger anwerben.
+Hier könnt Ihr Aspide anwerben.
+Pulvermagazin
+Vogelhorst
+In der Kneipe kommen jede Woche 4 Matrosen hinzu.
+In der Kneipe kommen jede Woche 4 Seeleute hinzu.
+Im Pulvermagazin könnt Ihr Seebären anwerben.
+Dank der Diebesgilde erfahrt Ihr in der Taverne mehr über Eure Gegner.
+In der Grotte könnt Ihr Kreaturen oder Artefakte opfern, um Erfahrung zu sammeln.
+Der Vogelhorst erhöht den wöchentlichen Zuwachs an Sturmvögeln um 3.
+Der Vogelhorst erhöht den wöchentlichen Zuwachs an Assiden um 3.
+Der Leitstern erhöht den wöchentlichen Kreaturenzuwachs um 50% und bringt Euch täglich 5000 Gold zusätzlich. Für Kreaturen der Bucht gilt jedes Gelände als Heimatboden.
+Das Ressourcensilo liefert täglich +1 Schwefel.
+Halblingshaus
+Aufg. Halblingshaus
+Aufg. Serpentarium
+Hier könnt Ihr Halblinge anwerben.
+Hier könnt Ihr Mechaniker anwerben.
+Hier könnt Ihr Gürteltiere anwerben.
+Hier könnt Ihr Automaten anwerben.
+Hier könnt Ihr Sandwürmer anwerben.
+Hier könnt Ihr Revolverhelden anwerben.
+Hier könnt Ihr Couatl anwerben.
+Hier könnt Ihr Halbling-Grenadiere anwerben.
+Hier könnt Ihr Ingenieure anwerben.
+Hier könnt Ihr Leitgürteltiere anwerben.
+Hier könnt Ihr Wächterautomaten anwerben.
+Hier könnt Ihr Olgoi-Khorkhoi anwerben.
+Hier könnt Ihr Kopfgeldjäger anwerben.
+Hier könnt Ihr Karminrote Couatl anwerben.
+Gehege
+Aufg. Portalkran
+Hier könnt Ihr gegen eine geringe Gebühr Artefakte kaufen.
+Das Gehege erhöht den wöchentlichen Zuwachs an Gürteltieren um 3.
+Das Gehege erhöht den wöchentlichen Zuwachs an Leitgürteltieren um 3.
+Bei der Verteidigung der Stadt erhält der Garnisonsheld 20 zusätzliche Zauberpunkte. Sie verfallen, wenn er die Stadt verlässt.
+Die Bank leiht Euch sofort 2500 Gold. Dafür sinken die täglichen Einnahmen der Stadt für 5 Tage um 500 Gold.
+Hier könnt Ihr Dreadnoughts anwerben.
+Hier könnt Ihr Juggernauts anwerben.
+Der Blitzableiter erhöht den wöchentlichen Kreaturenzuwachs um 50% und bringt Euch täglich 5000 Gold zusätzlich. In der ersten Runde jedes Kampfes trifft ein Blitz alle Gegner Eures Helden. Der Schaden hängt von der Anzahl der Gebäude in der Stadt ab.
+Das Ressourcensilo liefert täglich +1 Kristall.
+Zeche
+Eisgrat
+Halle der Tapferen
+Gesandtenhaus
+Schamanentempel
+Mammutställe
+Frostheim
+Aufg. Zeche
+Aufg. Eisgrat
+Aufg. Halle der Tapferen
+Aufg. Gesandtenhaus
+Aufg. Schamanentempel
+Aufg. Mammutställe
+Aufg. Frostheim
+Hier könnt Ihr Kobolde anwerben.
+Hier könnt Ihr Bergwidder anwerben.
+Hier könnt Ihr Schneeelfen anwerben.
+Hier könnt Ihr Yetis anwerben.
+Hier könnt Ihr Schamanen anwerben.
+Hier könnt Ihr Mammuts anwerben.
+Hier könnt Ihr Jötune anwerben.
+Hier könnt Ihr Koboldaufseher anwerben.
+Hier könnt Ihr Argali anwerben.
+Hier könnt Ihr Stahlelfen anwerben.
+Hier könnt Ihr Yeti-Runenmeister anwerben.
+Hier könnt Ihr Großschamanen anwerben.
+Hier könnt Ihr Kriegsmammuts anwerben.
+Hier könnt Ihr Jötun-Kriegsherren anwerben.
+Futterkrippen
+Runenstein
+Runenaltar
+Geister der Ahnen
+Rohstofflager
+Der Jahrmarkt verbessert den Tauschkurs auf dem Marktplatz.
+Die Futterkrippen erhöhen den Zuwachs an Mammuts um 1 pro Woche.
+Die Futterkrippen erhöhen den Zuwachs an Kriegsmammuts um 1 pro Woche.
+Am Runenstein können einheimische Helden Runenkunde erlernen.
+Der Runenaltar verleiht Euren Einheiten zu Kampfbeginn 1 Runenstufe.
+Die Geister der Ahnen erhöhen den wöchentlichen Kreaturenzuwachs um 50% und bringen täglich 5000 Gold ein. Bei einer Belagerung erhält der verteidigende Held +20 auf Verteidigung.
+Das Rohstofflager liefert Euch täglich +1 Holz und +1 Erz.
+Häuptling
+Ältester
+Angriff auf %s (%s Angriffe, Schaden: %s, Tote: %s)
+%s angreifen und zurück (Schaden: %s, Tote: %s)
+%s angreifen und bleiben (Schaden: %s, Tote: %s)
+heilt: %s, Kreaturen: %s von %s
+Schuss auf %s (Schaden: %s, Tote: %s)
+"%d%% der Kreaturen schließen sich uns an ...
+für %d Gold."
+Kosten: %d Gold.
+Ihr betretet die Bank. Ein Bankier begrüßt Euch: ""Unser Angebot für Euch: ein Kredit über %d Gold für %d Tage. Ihr zahlt täglich %d Gold zurück"".
+%d Leichen verschlingen
+"{Bewegen}
+Bewegen, ohne Leichen zu verschlingen."
+%s wiederherstellen (Reparaturen: %d, TP: %s, Kreaturen: %s von %s)
+%s reparieren (Reparaturen: %d, TP: %s, Kreaturen: 0 von %s)
+Besucht das Objekt, auf dessen Eingang Euer Held steht."
+"{Luftschiff verlassen}
+Der Held steigt auf dem Nachbarfeld aus."
+Sie bestimmen, wie weit Euer Held ziehen kann. Ein Schritt auf ein Nachbarfeld kostet meist 100 Bewegungspunkte."
+Schuss auf %s (1 Schuss übrig, %s Angriffe, Schaden: %s, Tote: %s)
+"{Bei Tod explodieren}
+Die Einheit explodiert beim Tod. Dies lässt sich bis zum Ende des Kampfes nicht rückgängig machen."
+Die Einheit verschlingt nach der Bewegung Leichen."
+"{Maschinen reparieren}
+Die Einheit repariert mechanische Kreaturen auf dem Zielfeld, anstatt dorthin zu ziehen."
+Ihr habt weder Städte noch Helden. Ihr habt verloren!
+Andernorts soll sich aus solchen Teilen ein mächtiges Artefakt zusammensetzen lassen. Hier ist dies unmöglich.
+Andernorts soll man solche Artefakte zerlegen können. Hier ist dies unmöglich.
+Dieses Artefakt lässt sich in seine Bestandteile zerlegen.
+Dieses Teil gehört zum zusammengesetzten Artefakt %s.
+Andernorts soll sich dieses Artefakt mit anderen zu %s vereinen lassen. Hier ist dies unmöglich.
+Springer
+"Das Szenario enthält ein ungültiges Objekt %s vom Untertyp %d bei (%d, %d, %d). Um einen Absturz zu vermeiden, ersetzt das Spiel es durch den Untertyp %d. Das Szenario wird dadurch wahrscheinlich unspielbar.
+Es wurde mit besonderen Werkzeugen für bestimmte Modifikationen erstellt. Wir raten davon ab, es in HotA zu spielen."
+Schuss auf %s (%d Schüsse übrig, %s Angriffe, Schaden: %s, Tote: %s)
+Schuss auf %s (%s Angriffe, Schaden: %s, Tote: %s)
+%s angreifen und zurück (%s Angriffe, Schaden: %s, Tote: %s)
+%s angreifen und bleiben (%s Angriffe, Schaden: %s, Tote: %s)
+Aktuelle Zahl, Zahl zu Kampfbeginn, Kreatur
+Aktuelle/anfängliche Zahl und Kreatur
+(Schlüsselmeister besucht)
+(Schlüsselmeister aufsuchen)
+Angriff auf %s (Treffer: %d%%, Schaden: %s, Ziel-TP: %d/%d)
+Angriff auf %s (%d Angriffe, Treffer: %d%%, Schaden: %s, Ziel-TP: %d/%d)
+Kriegsmaschine. 1-2 Mauerschaden. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Zweimal 1-2 Mauerschaden. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Zweimal 2 Mauerschaden. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Schießt. 50% Chance auf +100% Schaden. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Schießt zweimal. 75% Chance auf +100% Schaden. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Schießt zweimal. +100% Schaden. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Heilt 40-50 TP. Verbündete: +5% max. TP. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Heilt 60-75 TP. Verbündete: +10% max. TP. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Heilt 80-100 TP. Verbündete: +15% max. TP. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Schießt. 1-2 Mauerschaden. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Schießt. +100% Schaden. 1-2 Mauerschaden. Verliert je Treffer höchstens 40% der TP.
+Kriegsmaschine. Schießt. +200% Schaden. 2 Mauerschaden. Verliert je Treffer höchstens 40% der TP.
+%s * (Angr. + %d)
+%s erlernt %s durch Adlerauge.
+Feindliche Zauber bis Stufe %d anzeigen
+Das gegnerische Adlerauge verbirgt die Zauber.
+Der Schreiber hebt eine Braue. "Der Unterricht in %s %s kostet %d Gold und %d %s."
+%s %s kostet %d Gold und %d %s
+%s %s für %d Gold und %d %s erlernen.
+{Aktueller Bonus und Zauberschaden}
+"{Bonus für %s}
++%d Angriff, +%d Verteidigung, +1 Tempo"
++%d Angriff, +%d Verteidigung"
++%d%% auf Stufe {%d}, Schaden {%d}
+{Aktueller Bonus und Zauberwirkung}
++%d%% auf Stufe {%d}, Wirkung {%d}
+{Aktueller Schadensbonus}
+{+%d%%} für Stufe {%d}
+{+%d%%} auf Stufe {%d}
++%d%% auf Stufe {%d}, Wirkung {%d%%}
++%d%% auf Stufe {%d}, Angriff {+%d%%} der Verteidigung
++%d%% auf Stufe {%d}, lähmt {%d%%} des Trupps
+Aktueller Bonus: {+%d%%}
+"Aktueller Bonus: +%d%%
+{Gesamtwirkung}
++%d%% max. Zauberpunkte"
++%d Glück"
++%d Moral"
+%d%% Skelette"
+%d%% Zauberpunkte täglich, mind. %d Pkt."
+"Aktueller Bonus: +%d
++%d Sichtweite"
++%d%% Fernkampfschaden"
++%d%% Nahkampfschaden"
+-%d%% Schaden durch Gegner"
++%d Gold täglich"
+%d%% Chance, einen Zauber zu lernen"
+-%d%% Kapitulationskosten"
+%d%% Zauberresistenz"
++%d%% Erfahrung"
++%d%% Trefferpunkte"
+{Gesamteffekt}
++%d%% Bewegungspunkte auf See"
++%d%% Bewegungspunkte an Land"
++%d%% Zauberschaden"
+-%d%% gegnerische Zauberkraft"
+Eigene Zauber
+Zu den eigenen Zaubern wechseln
+Feindliche Zauber bis Stufe %d
+Zu feindlichen Zaubern bis Stufe %d wechseln
+"Ihr habt HotA %d.%d.%d. Diese Karte wurde für HotA %d.%d.%d erstellt. Der Autor hat neuere Versionen ausgeschlossen, da die Partie damit unspielbar werden könnte.
+Eine ältere Fassung von HotA findet Ihr unter
+"Ihr habt HotA %d.%d.%d. Diese Kampagne wurde für HotA %d.%d.%d erstellt. Der Autor hat neuere Versionen ausgeschlossen, da die Partie damit unspielbar werden könnte.
+"{Aktueller Bonus}
++10 für Stufe {1}-{2}
++8 für Stufe {3}-{4}
++6 für Stufe {5}-{6}
++4 für Stufe {7}"
++4 für Stufe {1}-{2}
++6 für Stufe {3}-{4}
++8 für Stufe {5}-{6}
++10 für Stufe {7}"
++3 für Stufe {1}-{4}
++2 für Stufe {5}-{6}
++1 für Stufe {7}"
++20 für Stufe {1}-{2}
++16 für Stufe {3}-{4}
++12 für Stufe {5}-{6}
++8 für Stufe {7}"
+Schützen der Stufe %d
+Nahkämpfer der Stufe %d
+Der Wächter mustert Euer Schiff durch ein Fernrohr und hisst ein Verbotssignal. Offenbar hat ihm niemand Eure Ankunft angekündigt. Sucht das Zelt eines Schlüsselmeisters auf.
+Der Wächter mustert Euer Schiff durch ein Fernrohr und winkt Euch heran. Offenbar hat er vom Schlüsselmeister erfahren, dass Ihr passieren dürft. Wollt Ihr weitersegeln?
+"{Verlassene Mine}
+Ihr übernehmt eine verlassene Goldmine. Sie liefert Euch täglich %s."
+eine Einheit Quecksilber
+zwei Einheiten Erz
+eine Einheit Schwefel
+eine Einheit Kristall
+eine Einheit Edelsteine
+{Verbleibende Tage: %d}
+Klicken, um den Ort auf der Karte zu sehen
+Im Umkreis gibt es kein gültiges Ziel für den Zauber %s.
+Hier gibt es für Euch offenbar nichts mehr zu holen. Ihr zieht weiter.
+Seher%s
+Frist abgelaufen in Monat %d, Woche %d, Tag %d.
+(Frist abgelaufen in Monat %d, Woche %d, Tag %d)
+Tutorialhinweise
+"{Tutorialhinweise}
+Zeigt alle bisherigen Hinweise zum Tutorial an."
+Ihr könnt einem Raum nur über das Hauptmenü oder die Online-Lobby beitreten. Kehrt zum Hauptmenü zurück und versucht es erneut.
+Monster- und Pestwochen zulassen
+Alle Monster besiegen
+Für eine bestimmte Zeit überleben
+Monolith / Portal (Eingang)
+Portal / Monolith (Eingang)
+Monolith / Portal (Ausgang)
+Portal / Monolith (Ausgang)
+Zweiweg-Monolith / Portal
+Name der Sprite:
+Objekt-Panel
+Zellbreite:
+Leuchtturm, Mystic Pond, Bibliothek, Brimstone Stormclouds, Cover of Darkness, Mana Vortex, Escape Tunnel, Cage of Warlords, Magic University, Dief's Guild or Fair.
+Brotherhood of the Sword, Fountain of Fortune, Wall of Knowledge, Castle Gate, Necromancy Amplifier, Portal der Beschwörung, Freelancer's Guild, Glyphen der Angst, Vault of Ashes, Grotto oder Sieidi of the Runes.
+Stabile, Treasury, Aussichtsturm, Orden des Feuers, Skelett Transformer, Battle Scholar Academy, Ballista Yard, Blut Obelisk, Gunpowder Warehouse oder Altar der Runen.
+Saal von Walhalla.
+Dieses Kartenformat wird nicht unterstützt. Diese Karte kann für eine neuere HotA-Version entwickelt werden.
+Schatzartefakt
+Kleines Artefakt
+Wichtigstes Artefakt
+Reliktes Artefakt
+Schatzgegenstände
+Kleine Artefakte
+Wichtige Artefakte
+Relikte
+Inhalt der Behausung
+Aufgerüsteter Stack
+Rückgabe nicht vor einem Datum
+Damit ein Spieler ein Quest abschließen kann, muss das Quest-Zeitlimit größer sein als das Quest-Datum.
+Eine leere Suche kann nicht abgeschlossen werden und blockiert Seer's Hut weitere Arbeit.
+Suche nach der Seherhütte
+Mehrere Aufgaben
+Erzieltes Niveau
+Erreichen des primären Qualifikationsniveaus
+Held besiegen
+Rückkehr mit Artefakten
+Rückgabe mit Ressourcen
+Sei ein spezieller Held
+Warten Sie bis zu einem bestimmten Datum
+Ein Kampfplatz kann nur auf einer Arenakarte platziert werden.
+Eine Arena-Karte ist eine Karte für einen einzigen Kampf von zwei Helden mit einer vorläufigen Vorbereitung. Diese Karte muss mindestens einen Kampfplatz enthalten.
+Der Arena-Modus wird für die Karte eingeschaltet werden. Die Karte wird für einen einzigen Kampf von zwei Helden mit einer vorläufigen Vorbereitung konzipiert werden. Es wird unmöglich, diese Karte für einen klassischen Stil Spiel. Der Sieg und Verlust Bedingungen werden zurückgesetzt werden. Sind Sie sicher, dass Sie fortfahren wollen?
+Der Arena-Modus wird für die Karte ausgeschaltet. Alle Kampfplätze werden gelöscht. Sind Sie sicher, dass Sie fortfahren möchten?
+Begrenzung der Kampfrunde:
+Erlauben Sie &human, Ereignis auszulösen
+&Precise Einrichtung:
+Nur für Geld mitmachen
+Verbundene Monster Prozentsatz der Gesamtzahl:
+Aufgerüsteter Stack:
+Stapelzahl:
+Noch eins.
+Nichts.
+Standard (100-200 Troglodyte)
+Personalisieren
+Zufällig (400-600 Gold und 4-6 jede Ressource außer Gold)
+Zufällig (1-4 jede Ressource außer Gold)
+Zufällig (1500-4000 Gold und Schatz oder kleines Artefakt)
+Zufällig (4-6 Hauptgenies)
+Schwierigkeitsgrade verfügbar für den Spieler zu wählen
+Hinzufügen von Fähigkeiten für Helden Start-Level
+Hero kann keine Erfahrung sammeln
+Schatz oder kleines Artefakt
+Artefakt auswählen
+4 zufällige Fähigkeiten außer Fraktionskompetenzen
+Navigation und 2 zufällige Fähigkeiten außer Fraktion Fähigkeiten
+Zulässige Fähigkeiten angeben
+Bonus zum Bewegungspunkt:
+Nullieren
+Festlegen
+Veränderung
+Artefakt:
+Besondere Artefakt-Abholbedingungen
+Kampf mit Monstern
+Anwerben von Helden verbieten
+Zweite Stufe 7 Kreatur Generator
+Upg. Zweite Stufe 7 Kreatur Generator
+Ermöglicht Ihnen, zweiten Level 7 Kreaturen zu rekrutieren.
+Ermöglicht Ihnen, zweite Upgraded Level 7 Kreaturen zu rekrutieren.
+Stufe 7 Kreatur Horde
+Damit ein Spieler eine Seer Hut, Quest Guards oder Quest Gate Quest abschließen kann, muss das Objekt der Quest (die zugehörige Zauberrolle) auf der Karte vorhanden sein, mit einem Helden, in einem Ereignis, in einer Pandoraâ s Box oder als Belohnung von einer anderen Seerâ s Hut.
+Die Generation wurde unterbrochen."
+Verboten
+Alle zulassen
+Es wird empfohlen, eine Straße unter der Brücke zu haben.
+Es wurden veraltete Objekte gefunden:
+Überholte Objekte
+Wenn alle Gebäudezellen blockiert sind, kann der Spieler die Luftschiffe nicht bauen.
+Wenn alle Gebäudezellen blockiert sind, kann der Spieler die Schiffe nicht bauen.
+Auf Schwierigkeitsstufe vorhanden
+Karteneigenschaften
+Auf neutrale Städte anwenden
+Kombinationsartefakte
+Artefakte, die zusammengebaut und zerlegt werden können
+Erlauben Sie das Kommen von geebneten Helden zu Taverne
+&Königin
+Verschiedenes
+Verbotener Start in neueren Versionen
+Die Kartenversion wird aktualisiert und es wird unmöglich sein, die Karte in älteren Versionen des HotA Karteneditors zu öffnen. Möchten Sie die Karte wirklich speichern?
+Sie können nicht mehr als 64500 Objekte auf der Karte platzieren.
+Kreatur 7b
+Kreatur 7b Upgrade
+Zufällig (300-500 Gold, oder 3-5 Gremlins oder Kobold)
+Stufe 6 Kreatur Horde
+Spezialität
+Name des Sehers
+Diese Struktur erhöht die wöchentliche Produktion von Level 6 Kreaturen.
+Die Summe der lokalen Ereignisse und Pandora-Boxen darf 20000 nicht überschreiten.
+(neue Veranstaltung)
+(neue Variable)
+Meldung zum Timeout
+"Altar des Opfers
+Gute Fraktionshelden können Artefakte für Erfahrung opfern.
+Böse Fraktion Helden können Kreaturen für Erfahrung opfern.
+Neutrale Fraktion Helden können Artefakte oder Kreaturen für Erfahrung opfern."
+Die Entscheidung des Spielers, +2 dem Angriff oder der Verteidigung des Gasthelden hinzuzufügen."
+"Pandora-Box
+Alles oder alles kann in Pandora's Box gesteckt werden."
+"Schwarzmarkt
+Artefakte können auf dem Schwarzmarkt erworben werden (bei der Effizienz von 5 Märkten)."
+Ermöglicht es dem Helden, sich durchs Wasser zu bewegen."
+"Buche
+Der Besuch einer Buoy gibt einen Helden +1 Moral bis zur nächsten Schlacht."
+"Lagerfeuer
++400-600 Gold.
++4-6 zufällige Ressource außer Gold."
+"Kartograph
+Es gibt drei verschiedene Kartographen: Land, Ozean oder Unterwelt.
+Ein Held zahlt 10000 Gold, um das Grabtuch aus dem Land, dem Meer oder der Unterwelt zu entfernen."
+"Schwanenteich
++2 Glück bis zur nächsten Schlacht.
+Verlieren Sie alle aktuellen Bewegungen."
+"Deckmantel der Dunkelheit
+Regeneriert das Grabtuch für feindliche Helden, für einen 20-tile Radius."
+"Verfluchter Boden
+Alle bis auf die erste Stufe Zaubersprüche können nicht während auf Cursed Ground geworfen werden.
+Einheimisches Terrain, Glück und Moral haben keine Wirkung."
+"Korps
+"Marletto-Turm
++1 Verteidigung."
+"Zerstörtes Schiff
+"Drachen-Utopie
+"Ereignis
+Veranstaltungen sind User Created Experiences.
+Ereignisse auf der Karte können nur von Helden ausgelöst werden."
+"Auge der Könige
+Nicht interaktiv, Eyes of the Magi erhellen verhüllte Bereiche, wenn ein Held eine Hütte der Magi besucht."
+"Färberring
++1 Glück bis zur nächsten Schlacht."
+"Quelle des Glücks
+-1 bis +3 Glück bis zur nächsten Schlacht."
+"Jungbrunnen
++1 Moral bis zur nächsten Schlacht.
++400 Abenteuerbewegung bis zum Ende des Tages."
+"Garten der Offenbarung
++1 Wissen."
+"Hügel Fort
+Aufrüsten von Kreaturen der Basisklasse."
+"Gral
+Anpassbar.
+Begrabenes Artefakt, gefunden über die Puzzle Map.
+Das Setzen dieses Objekts bestimmt die Position des Grals.
+Andernfalls wird ein zufälliger Ort gewählt, wenn ein Obelisk platziert wird."
+"Hütte der Magi
+Der Besuch einer Hütte der Magi beleuchtet Orte um ein Auge der Magi."
+"Idol des Glücks
++1 Glück bis zur nächsten Schlacht, an ungeraden Tagen der Woche nicht Tag 7.
++1 Moral bis zum nächsten Kampf, an geraden Wochentagen.
++1 Glück und Morale bis zur nächsten Schlacht, am 7. Tag."
+"Lehne dich an
++1-4 jeder anderen Ressource als Gold."
+"Bibliothek der Aufklärung
+Möglicherweise gibt Besuch Held +2 Angriff, +2 Verteidigung, +2 Macht, +2 Wissen."
+"Leuchtturm
++500 Meeresmobilität für Ihre Schiffe für jeden Leuchtturm, den Sie besitzen."
+"Magische Ebenen
+Alle Abenteuer- und Kampfzauber werden auf Experten-Kompetenz ausgerichtet."
+"Schule der Magie
+Zahle 1000 Gold, um die Macht oder das Wissen deines Helden um +1 zu erhöhen."
+"Magischer Frühling
+Ergänzt Zauberpunkte, dann verdoppelt sich der Betrag.
+Ergänzt an Tag 1 jeder Woche."
+"Zauberhafter Brunnen
+Ergänzt Zauberpunkte."
+"Zeitmarkt
+Nicht verwendet."
+"Söldnerlager
+Hero erhält +1 Angriff."
+"Meerjungfrauen
++1 Glück bis zum nächsten Kampf."
+"Mystischer Garten
+"Oase
++800 Bewegung bis zum Ende des Tages."
+Zeigt Teil der Puzzle-Karte."
+"Redwood-Observatorium
+Grabtuch wird von allen Fliesen innerhalb von 20 Fliesen des Observatoriums entfernt."
+"Meeresflasche
+Handelt wie ein Zeichen, aber auf dem Wasser."
+"Säule des Feuers
+Grabtuch wird von allen Fliesen innerhalb von 20 Fliesen entfernt."
+"Sternachse
+Hero erhält +1 Macht."
+"Gefängnis
+Befreien Sie einen bestimmten Helden. Begleitet Sie kostenlos."
+"Pyramide
+Besiege 40 Gold Golems und 20 Diamant Golems für einen zufälligen Zauber der 5. Stufe.
+Wenn der Held nicht die Weisheit hat, den Zauber zu lernen, ist der Zauber verloren.
+Der Besuch der Pyramide nach der Niederlage der Wächter führt zu -2 Glück bis zum nächsten Kampf."
+"Rallye-Flagge
++1 Glück und Morale bis zur nächsten Schlacht.
+"Zufälliges Artefakt
+Platziert ein zufälliges Artefakt auf der Adventure Map. Artefakt kann Schatz, Klein oder Major sein."
+"Zufallliches Schatz-Artefakt
+Platziert ein zufälliges Artefakt der Schatzklasse auf der Adventure Map."
+"Zufälliges kleines Artefakt
+Platziert ein zufälliges Artefakt der Minor-Klasse auf der Adventure Map."
+"Zufälliges wichtiges Artefakt
+Platziert ein zufälliges Artefakt der Major-Klasse auf der Adventure Map."
+"Zufälliges Relikt
+Platziert ein zufälliges Relic-Klasse-Artefakt auf der Adventure Map."
+"Zufälliger Held
+Zu Beginn des Spiels wird aus allen Klassen ein zufälliger Held ausgewählt.
+Wenn eine Stadtausrichtung gewählt wird, sind die Wahlmöglichkeiten auf die Klassen beschränkt, die mit der Stadtausrichtung verbunden sind."
+"Zufälliges Monster
+Zu Beginn des Spiels wird dieses Objekt durch ein zufälliges Monster ersetzt, das aus allen möglichen Monstern ausgewählt wird."
+"Zufälliges Monster 1
+Zu Beginn des Spiels wird dieses Objekt durch einen zufälligen Level 1Monster ersetzt, der aus allen möglichen Level 1 Monstern ausgewählt wird."
+"Zufälliges Monster 2
+Zu Beginn des Spiels wird dieses Objekt durch ein zufälliges Monster der Stufe 2 ersetzt, das aus allen möglichen Monstern der Stufe 2 ausgewählt wird."
+"Zufälliges Monster 3
+Zu Beginn des Spiels wird dieses Objekt durch ein zufälliges Monster der Stufe 3 ersetzt, das aus allen möglichen Monstern der Stufe 3 ausgewählt wird."
+"Zufälliges Monster 4
+Zu Beginn des Spiels wird dieses Objekt durch ein zufälliges Monster der Stufe 4 ersetzt, das aus allen möglichen Monstern der Stufe 4 ausgewählt wird."
+"Zufällige Ressource
+Zu Beginn des Spiels wird dieses Objekt durch einen der sieben Ressourcentypen ersetzt."
+"Zufällige Stadt
+Mit diesem Objekt kann ein Spieler einen bestimmten Stadttyp wählen, oder lassen Sie es den Computer für sie wählen."
+"Flüchtlingslager
+Alle sieben Tage könnt Ihr hier einen zufällig ausgewählten Kreaturentyp anwerben."
+"Schutzgebiet
+Hero, der hier wohnt, kann nicht angegriffen werden."
+"Gelehrter
+Lerne 1 Zauberspruch, eine sekundäre Fähigkeit oder eine primäre Fähigkeit.
+Der Gelehrte verschwindet dann."
+"Seetruhe
+"Seherhütte
+Helden können ein Seher's Quest für eine Belohnung abschließen.
+Map Makers muss die Suche angeben."
+"Krypta
+-1 Morale, wenn Sie die Krypta besuchen und die Wächter sind bereits besiegt worden."
+"Schiffbruch
+"Schiffbrüchiger Überlebender
+Erhalten Sie 1 zufälliges Artefakt.
+Kauf ein Schiff."
+"Schrein der Zauberbeschwörung
+Lerne Level 1 Zauberspruch."
+"Schrein der magischen Gesten
+Lerne Level 2 Zauberspruch."
+"Schrein des magischen Gedankens
+Lerne Level 3 Zauber."
+"Zeichen
+Zeigt eine Nachricht an, wenn sie besucht wird.
+Anpassbar."
+"Sirenen
+"Spruchrolle
+Diese Schriftrolle enthält einen Zauber, der in das Zauberbuch eines Helden aufgenommen wird, solange Sie die Schriftrolle tragen."
+"Stallungen
++300 Bewegung jeden Tag bis zum Ende der Woche.
+Cavaliers werden automatisch zu Champions aufgerüstet."
+"Schnittlauch
+Rekrutieren Helden. Hören Sie sich Gerüchte an."
+"Tempel
++2 Morale bis zur nächsten Schlacht, am 7. Tag."
+"Höhle der Diebe
+Gibt vollständige Informationen über die Zunft der Diebe."
+"Handelsplatz
+Handel Ressourcen an der Effizienz von 5 Märkten."
+"Stein lernen
++1000 Erlebnispunkte."
+"Schatzkiste
+"Baum der Erkenntnis
+"Unterirdisches Tor
+Wenn Sie das unterirdische Tor betreten, gelangen Sie gegebenenfalls zur unterirdischen Karte."
+"Hochschule
+Zahle 2000g für eine 'neue' Sekundarbildung von vier Lehrern."
+"Wagen
+"Kriegsschule
+Zahle 1000 Gold, um den Angriff oder die Verteidigung des Besuchshelden um +1 zu erhöhen."
+"Kriegergrab
+Ransack Grab für 1 zufälliges Artefakt und -3 Moral.
+Im Falle von leeren Grab Held bekommt -3 Moral sowieso."
+"Wasserrad
+Woche 1 gibt 500 Gold.
+Jede weitere Woche wird 1000 Gold geben."
+"Gießloch
+"Windmühle
++3-6 einer beliebigen zufälligen Ressource außer Holz oder Gold."
+"Hexenhütte
+Random Secondary Skill außer Leadership, Necromancy oder Runes."
+"Pinsel
+Dekoration."
+"Busch
+"Kaktus
+"Schlucht
+"Krater
+"Verstorbene Vegetation
+"Blumen
+"Gefrorener See
+"Heck
+"Hügel
+"Bohrung
+"Lavastrom
+"Lavasee
+"Pilze
+"Protokoll
+"Moos
+"Hound
+"Berg
+"Eichen
+"Auskriechen
+"Kiefernbäume
+"Anlage
+"Flussdelta
+"Felsen
+"Sanddüne
+"Sandgrube
+"Strauch
+"Schädel
+"Stumpf
+"Bäume
+"Wein
+"Vulkanisches Vent
+"Vulkan
+"Weidebäume
+"Yucca-Bäume
+"Rindfleisch
+"Zufälliges Monster 5
+Zu Beginn des Spiels wird dieses Objekt durch ein zufälliges Monster der Stufe 5 ersetzt, das aus allen möglichen Monstern der Stufe 5 ausgewählt wird."
+"Zufälliges Monster 6
+Zu Beginn des Spiels wird dieses Objekt durch ein zufälliges Monster der Stufe 6 ersetzt, das aus allen möglichen Monstern der Stufe 6 ausgewählt wurde."
+"Zufälliges Monster 7
+Zu Beginn des Spiels wird dieses Objekt durch ein zufälliges Monster der Stufe 7 ersetzt, das aus allen möglichen Monstern der Stufe 7 ausgewählt wurde."
+"Wüstenhügel
+"Grashügel
+"Unterirdische Felsen
+"Sumpf Belaubung
+"Freiberuflergilde
+Auf diese Weise können Sie Truppen gegen Ressourcen austauschen (bei der Effizienz von 5 Märkten)."
+"Crossover Hero Platzhalter
+Dies ermöglicht es Ihnen, einen Helden Crossover von einem Szenario einer Kampagne zu einem anderen haben."
+Üblicherweise an Choke Points platzieren, muss ein Held eine Suche abschließen, um vorbeizugehen."
+"Zufällige Behausungen
+Kann mit bestimmten Städten verbunden werden."
+"Kleefeld
+Gibt allen Neutral ausgerichteten Truppen +2 Glück."
+"Böser Nebel
+Gibt alle bösen ausgerichteten Truppen +1 Morale, und gute Truppen -1 Morale."
+"Günstige Winde
+"Feurige Felder
+Führt dazu, dass alle Feuerzauber auf Expertenebene geworfen werden."
+"Heiliger Boden
+Gibt allen gut ausgerichteten Truppen +1 Morale und bösen Truppen -1 Morale."
+"Glückliche Pools
+Verursacht, dass alle Wasserzauber auf Expertenebene geworfen werden."
+"Zauberwolken
+Führt dazu, dass alle Luftzauber auf Expertenebene geworfen werden."
+"Berggebiete
+Verursacht, dass alle Erdzauber auf Expertenebene geworfen werden."
+"Zentaur-Axt
+Klasse: Schatz.
+Diese rechtshändige Waffe erhöht Ihre Angriffsfähigkeit um +2."
+"Blackshard des toten Ritters
+Klasse: Klein.
+Diese rechtshändige Waffe erhöht Ihre Angriffsfähigkeit um +3."
+"Großer Gnollschimmer
+Diese rechtshändige Waffe erhöht Ihre Angriffsfähigkeit um +4."
+Klasse: Major.
+Diese rechtshändige Waffe erhöht Ihre Angriffsfähigkeit um +5."
+"Schwert des Höllenfeuers
+Diese rechtshändige Waffe erhöht Ihre Angriffsfähigkeit um +6."
+"Titans Gladius
+Klasse: Relikt.
+Mit der rechten Hand gehalten, erhöht diese massive Reliquie Ihre Angriffsfähigkeit um +12, reduziert aber Ihre Verteidigungsfähigkeit um -3."
+"Schild der Zwergenherren
+Dieser linkshändige Artikel erhöht Ihre Verteidigungsfähigkeit um +2."
+"Schild der gähnenden Toten
+Dieser linkshändige Artikel erhöht Ihre Verteidigungsfähigkeit um +3."
+"Buckler des Gnoll-Königs
+Dieser linkshändige Artikel erhöht Ihre Verteidigungsfähigkeit um +4."
+"Targ des Rampaging Ogre
+Dieser linkshändige Artikel erhöht Ihre Verteidigungsfähigkeit um +5."
+"Schild der Verdammten
+Dieser linkshändige Artikel erhöht Ihre Verteidigungsfähigkeit um +6."
+"Sentinels Schild
+Mit der linken Hand gehalten, erhöht diese Reliquie Ihre Abwehrfähigkeit um +12, reduziert aber Ihre Angriffsfähigkeit um -3."
+"Helm des Alabaster Einhorns
+Auf dem Kopf getragen, erhöht dieser Artikel Ihre Wissensfähigkeit um +1."
+"Schädelhelm
+Auf dem Kopf getragen, erhöht dieser Artikel Ihre Wissensfähigkeit um +2."
+"Helm des Chaos
+Auf dem Kopf getragen, erhöht dieser Artikel Ihre Wissensfähigkeit um +3."
+"Die Krone der höchsten Könige
+Auf dem Kopf getragen, erhöht dieser Artikel Ihre Wissensfähigkeit um +4."
+Auf dem Kopf getragen, erhöht dieser Artikel Ihre Wissensfähigkeit um +5."
+Wenn du getragen wirst, erhöht diese Reliquie deine Wissensfertigkeit um +10, reduziert aber deine Kraftfertigkeit um -2."
+"Brustplatte aus versteinertem Holz
+Auf dem Rumpf getragen, erhöht dieser Artikel Ihre Leistungsfähigkeit um +1."
+"Rippenkäfig
+Auf dem Rumpf getragen, erhöht dieser Artikel Ihre Leistungsfähigkeit um +2."
+"Waagen der größeren Basilisk
+Auf dem Rumpf getragen, erhöht dieser Artikel Ihre Leistungsfähigkeit um +3."
+"Tunik des Zyklopenkönigs
+Auf dem Rumpf getragen, erhöht dieser Artikel Ihre Leistungsfähigkeit um +4."
+"Brustplatte aus Brimstone
+Auf dem Rumpf getragen, erhöht dieser Artikel Ihre Leistungsfähigkeit um +5."
+"Titans Cuirass
+Wenn du getragen wirst, erhöht diese massive Reliquie deine Kraftfähigkeit um +10, reduziert aber deine Wissensfähigkeit um -2."
+"Rüstung des Wunders
+Auf dem Rumpf getragen, erhöht die Rüstung des Wunders alle vier primären Fähigkeiten um +1."
+"Sandalen des Heiligen
+Auf den Füßen getragen, erhöhen die Sandalen des Heiligen alle vier primären Fähigkeiten um +2."
+"Himmlische Halskette der Glückseligkeit
+Genervt um den Hals, erhöht die Himmlische Halskette von Bliss alle vier primären Fähigkeiten um +3."
+"Löwenschild des Mutes
+Mit der linken Hand gehalten, erhöht der Lion's Shield of Courage alle vier primären Fähigkeiten um +4."
+"Schwert des Gerichts
+Mit der rechten Hand gehalten, erhöht das Schwert des Urteils alle vier primären Fähigkeiten um +5."
+"Helm der himmlischen Aufklärung
+Auf dem Kopf getragen, erhöht der Helm der Himmlischen Aufklärung alle vier primären Fähigkeiten um +6."
+"Ruhiges Auge des Drachen
+Am Finger getragen, erhöht dieser Artikel Ihre Angriffs- und Abwehrfähigkeiten um +1."
+"Rote Drachenflamme Zunge
+Mit der rechten Hand gehalten, erhöht dieser Artikel Ihre Angriffs- und Abwehrfähigkeiten um +2."
+"Drachenwaage Schild
+Mit der linken Hand gehalten, erhöht dieser Artikel Ihre Angriffs- und Abwehrfähigkeiten um +3."
+"Dragon Scale Rüstung
+Auf einem Torso getragen, erhöht dieser Artikel Ihre Angriffs- und Abwehrfähigkeiten um +4."
+"Drachenknochen-Grieße
+An den Füßen getragen, erhöht dieser Artikel Ihr Wissen und Ihre Fähigkeiten um +1."
+Auf den Schultern getragen erhöht dieser Artikel Ihr Wissen und Ihre Fähigkeiten um +2."
+"Halskette der Drachentiere
+Genervt über den Hals, erhöht dieser Artikel Ihr Wissen und Ihre Fähigkeiten um +3."
+"Krone des Drachenzahns
+Auf dem Kopf getragen, erhöht dieser Artikel Ihr Wissen und Ihre Fähigkeiten um +4."
+"Immer noch Auge des Drachen
+Am Finger getragen, erhöht dieser Artikel Ihr Glück und Ihre Moral um +1."
+"Klee des Glücks
+Der Klee des Glücks erhöht dein Glück um +1."
+"Karten der Prophezeiung
+Die Karten der Prophezeiung erhöhen Ihr Glück um +1."
+"Marienkäfer des Glücks
+Der Marienkäfer des Glücks erhöht Ihr Glück um +1."
+"Zeichen des Mutes
+Das Abzeichen des Mutes erhöht Ihre Moral um +1."
+"Wappen von Valor
+Das Wappen von Valor erhöht deine Moral um +1."
+"Glyphe von Gallantry
+Die Glyphe von Gallantry erhöht Ihre Moral um +1."
+"Spekulum
+Das Speculum erhöht Ihren Scouting-Radius um +1."
+Die Spyglass erhöht Ihren Scouting-Radius um +1."
+"Amulett des Undertakers
+"Die Kuh des Vampirs
+"Stiefel von Toten
+"Garnitur der Störung
+"Mantel des Gegengifts
+"Stiefel der Polarität
+"Bogen aus Elven Cherrywood
+"Bowstring der Einhorn-Mane
+"Engel Federpfeile
+"Vogel der Wahrnehmung
+"Stoischer Wächter
+"Emblem der Erkenntnis
+"Medaille des Staatsmanns
+"Diplomatenring
+"Botschafter-Sash
+"Ring des Wanderers
+Wenn dieser Ring auf den Finger gelegt wird, erhöht er die Kampfgeschwindigkeit aller Einheiten um +1."
+"Pferdehandschuhe
+An den Händen getragen, erhöhen diese Handschuhe die Bewegungsrate Ihres Helden über Land um 200 Punkte."
+"Halskette der Ocean Guidance
+Diese um den Hals getragene Kette erhöht die Bewegungsrate Ihres Helden auf See um 1000 Punkte."
+"Engel Flügel
+Diese um die Schultern getragenen Flügel erlauben es dir zu fliegen."
+"Charme von Mana
+Dieser Charme hilft Ihnen, 1 zusätzlichen Zauberpunkt pro Tag zu erholen."
+"Talisman von Mana
+Dieser Talisman hilft Ihnen, 2 zusätzliche Zauberpunkte pro Tag zu erholen."
+"Mystische Kugel von Mana
+Diese Kugel hilft Ihnen, 3 zusätzliche Zauberpunkte pro Tag zu erholen."
+"Kollar der Beschwörung
+Genervt über den Hals, erhöht dieser Artikel die Dauer aller Zaubersprüche um 1."
+"Ring der Beschwörung
+An einem Finger getragen, erhöht dieser Artikel die Dauer aller Zaubersprüche um 2."
+"Kap der Beschwörung
+Dieser Gegenstand, der um die Schultern getragen wird, erhöht die Dauer aller Zaubersprüche um 3."
+"Kugel des Firmaments
+"Kugel aus Silt
+"Kugel des tempestuous Feuers
+"Kugel des fahrenden Regens
+"Recanters Umhang
+Während Sie diesen Mantel tragen, werden weder Sie noch Ihr Gegner in der Lage sein, Level 3 oder höhere Zaubersprüche während des Kampfes zu werfen."
+"Geist der Unterdrückung
+Dieser Artikel negiert alle Moral Boni während des Kampfes für Sie und Ihren Gegner."
+"Stundenglas der bösen Stunde
+Dieser Artikel negiert alle Glücksboni während des Kampfes für Sie und Ihren Gegner."
+"Tome des Feuerzaubers
+Dieses schwere Buch enthält alle Zaubersprüche in der Zauberschule des Feuers. Es muss ausgestattet sein, damit die Zaubersprüche verfügbar sind."
+"Tome von Air Magic
+Dieses schwere Buch enthält alle Zaubersprüche in der Schule der Luftmagie. Es muss ausgestattet sein, damit die Zaubersprüche verfügbar sind."
+"Tome des Wasserzaubers
+Dieses schwere Buch enthält alle Zaubersprüche in der Schule der Wassermagie. Es muss ausgestattet sein, damit die Zaubersprüche verfügbar sind."
+"Tome der Magie der Erde
+Dieses schwere Buch enthält alle Zaubersprüche in der Magie der Schule der Erde. Es muss ausgestattet sein, damit die Zaubersprüche verfügbar sind."
+"Stiefel von Levitation
+Wenn diese Stiefel getragen werden, können Sie über Wasser gehen."
+"Goldener Bogen
+Wenn der Goldene Bogen ausgeübt wird, können Ihre Truppen durch jedes Hindernis oder in jedem Bereich ohne Strafe schießen."
+"Sphäre der Dauerhaftigkeit
+Diese Kugel macht eure Einheiten immun gegen den Zauberspruch der Zerstreuung."
+"Kugel der Schwachstelle
+Im Kampf hebt die Kugel die natürliche Magieimmunität und Zauberresistenz aller Einheiten auf, ebenso den Schutz des Schlafwächters vor Geisteszaubern. Der Schutz anderer Artefakte und die in Zauberbeschreibungen genannten Einschränkungen bleiben bestehen."
+"Ring der Vitalität
+Dieser Artikel erhöht die Gesundheit aller Ihrer Einheiten um +1."
+"Ring des Lebens
+"Durchstechflasche mit Lebensblut
+Dieser Artikel erhöht die Gesundheit aller Ihrer Einheiten um +2."
+"Halskette der Schnelligkeit
+Diese um den Hals getragene Kette erhöht die Kampfgeschwindigkeit aller Einheiten um +1."
+"Stiefel von Geschwindigkeit
+Auf den Füßen getragen, erhöhen diese Stiefel die Bewegungsrate Ihres Helden über Land um 400 Punkte."
+"Kap der Velocity
+Dieser um die Schultern getragene Umhang erhöht die Kampfgeschwindigkeit aller Einheiten um +2."
+"Anhänger der Leidenschaft
+Das Tragen dieses Gegenstandes macht Ihre Einheiten immun gegen den Berserk Zauber."
+"Anhänger der zweiten Sicht
+Das Tragen dieses Gegenstandes macht Ihre Einheiten immun gegen den Blinden Zauber."
+"Anhänger der Heiligkeit
+Das Tragen dieses Gegenstandes macht Ihre Einheiten immun gegen den Fluchzauber."
+"Anhänger des Lebens
+Das Tragen dieses Gegenstandes macht Ihre Einheiten immun gegen den Tod Ripple Zauber."
+"Anhänger des Todes
+Das Tragen dieses Gegenstandes macht Ihre Einheiten immun gegen den Zerstören Untoten Zauber."
+"Anhänger des freien Willens
+Das Tragen dieses Gegenstandes macht Ihre Einheiten immun gegen den Hypnotize Zauber."
+"Anhänger der Negativität
+Das Tragen dieses Artikels macht Ihre Einheiten immun gegen die Blitzbolzen und Kettenblitzzauber."
+"Anhänger von Total Recall
+Das Tragen dieses Gegenstandes macht Ihre Einheiten immun gegen den Vergesslichkeitszauber."
+"Anhänger des Mutes
+Wenn getragen, verleiht dieser Artikel +3 Glück und Moral an die Truppen Ihres Helden."
+"Immer fließender Kristall Umhang
+Wenn dieser Mantel getragen wird, erhöht er Ihre Kristallproduktion um +1 pro Tag."
+"Ring aus unendlichen Edelsteinen
+Wenn dieser Ring getragen wird, erhöht er Ihre Edelsteinproduktion um +1 pro Tag."
+"Immerwährende Durchstechflasche von Merkur
+Wenn diese Durchstechflasche ausgestattet ist, erhöht sie Ihre Quecksilberproduktion um +1 pro Tag."
+"Unerschöpflicher Erzkarren
+Dieser Warenkorb versorgt Sie mit einem zusätzlichen +1 Erz pro Tag."
+"Immer rauchender Ring aus Schwefel
+Wenn dieser Ring getragen wird, erhöht er Ihre Schwefelproduktion um +1 pro Tag."
+"Unerschöpfliches Holzkarren
+Dieser Warenkorb bietet Ihnen zusätzlich +1 Holz pro Tag."
+"Endloser Sack aus Gold
+Wenn Sie ausgerüstet sind, erhöht der Endless Sack of Gold Ihr Einkommen um 1000 Gold pro Tag."
+"Endlose Tasche aus Gold
+Wenn Sie ausgerüstet sind, erhöht der Endless Bag of Gold Ihr Einkommen um 750 Gold pro Tag."
+"Unendliche Geldbörse des Goldes
+Wenn die Endless Purse of Gold ausgestattet ist, erhöht sich Ihr Einkommen um 500 Gold pro Tag."
+"Legionsbeine
+Dieser Artikel, wenn von einem Helden in einer Stadt ausgestattet, erhöht das Wachstum Ihrer 2. Ebene Einheiten (in dieser Stadt) um 5 pro Woche."
+"Legionsbündnisse
+Dieser Artikel, wenn er von einem Helden in einer Stadt ausgestattet wird, erhöht das Wachstum Ihrer 3. Ebene Einheiten (in dieser Stadt) um 4 pro Woche."
+"Torso der Legion
+Dieser Artikel, wenn von einem Helden in einer Stadt ausgestattet, erhöht das Wachstum Ihrer 4. Ebene Einheiten (in dieser Stadt) um 3 pro Woche."
+"Legionsarmee
+Dieser Artikel, wenn von einem Helden in einer Stadt ausgestattet, erhöht das Wachstum Ihrer 5. Ebene Einheiten (in dieser Stadt) um 2 pro Woche."
+"Leiter der Legion
+Dieser Artikel, wenn von einem Helden in einer Stadt ausgestattet, erhöht das Wachstum Ihrer 6. Ebene Einheiten (in dieser Stadt) um 1 pro Woche."
+"Hüte des Seekapitäns
+Wenn dieser Hut getragen wird, erhöhen Sie Ihre Bewegung auf See um 500 Punkte, ermöglichen es Ihnen, Boote zu beschwören und zu zerstören und schützt Sie vor Whirlpools."
+"Zauberbindermütze
+Wenn getragen, ermöglicht dieser Hut Ihnen, alle 5. Ebene Zaubersprüche zu werfen."
+"Kriegsschläge
+Wenn diese Fesseln im Kampf zwischen zwei Helden gehandhabt werden, dürfen weder Sie noch Ihr Gegner sich zurückziehen oder aufgeben."
+"Kugel der Hemmung
+Diese mächtige Kugel verhindert, dass alle Zaubersprüche im Kampf gegossen werden."
+"Durchstechflasche des Drachenblutes
+Klasse: Relikt
+Diese leistungsstarke Durchstechflasche gibt allen Drachen unter Ihrem Kommando +5 Attack und +5 Defense."
+"Harmagedons Klinge
+Dieses mächtige Schwert gibt deinem Helden + 3 Attacke. + 3 Verteidigung. + 6 Wissen. + 3 Macht. Setzt den Experten Harmagedon Zauber in das Zauberbuch deines Helden. Alle alliierten Kreaturen werden immun gegen Harmagedon"
+"Angelische Allianz
+Zählende Komponenteneffekte Die Angelic Alliance verleiht Helden +21 allen primären Fähigkeiten und gewährt jeder Spielerarmee gute und neutrale Stadtbewohner ohne Moralstrafe zu mischen. Zu Beginn jedes Kampfes wird die Angelic Alliance das Expertengebet für 10 Runden durchführen.
+Benötigt die folgenden Artefakte zu erstellen: 
++Helm der himmlischen Aufklärung
++Kelestielle Halskette der Glückseligkeit
++Wort des Gerichts
++Armor des Wunders
++Sandalen des Heiligen
++Lion's Schild des Mutes"
+"Umhang des untoten Königs
+Grundlegend: Zombies
+Fortgeschritten: Wights
+Sachverständiger: Likes
+Benötigt die folgenden Artefakte zu erstellen:
++Amulett des Undertakers
++Die Kuh des Vampirs
++Tote Männerstiefel"
+"Elixier des Lebens
++Ring des Lebens
++Vial des Lebensblutes
++Ring der Vitalität"
+"Rüstung der Verdammten
+Zählende Komponenteneffekte die Rüstung der Verdammten gibt Helden +3 Angriff, +3 Verteidigung, +2 Macht und +2 Wissen. Wirf diese Zaubersprüche auf Expertenebene zu Beginn des Kampfes auf alle Kreaturen deines Gegners für 50 Runden: Langsam, Fluch, Schwäche und Misserfolg.
++ Schädelhelm 
++ Schwarzschwanz des toten Ritters 
++Schild der gähnenden Toten"
+"Statue der Legion
++Legen der Legion
++ Legionsverluste
++ Torso der Legion
++ Legionsarmee
++Leiter der Legion"
+"Macht des Drachenvaters
+Zählende Komponenteneffekte Die Macht des Drachenvaters verleiht dem Helden +16 allen primären Fähigkeiten und +1 der Moral und dem Glück. Die Truppen des Helden werden immun gegen alle Level 1-4 Zaubersprüche außer Dispel.
++Necklace von Dragonteeth
++Rote Drachenflammenzange
++Ruhiges Auge des Drachen
++Still Auge des Drachen
++Drachenknochen
++Drachenwaage Rüstung"
+"Titans Donner
+Zählende Komponenteneffekte der Titan Thunder gibt Helden +9 Angriff, +9 Verteidigung, +8 Macht und +8 Wissen. Gibt dem Helden den Blitzzauber des Titans, der 600 Punkte Schaden verursacht und keine Zauberpunkte kostet. Wenn der Held kein Zauberbuch hat, wird man dauerhaft hinzugefügt.
++Titans Gladius
++Titans Cuirass
++Sentinelschild"
+"Admiralshut
+Zählende Komponenteneffekte Admirals Hut erhöht Ihre Bewegung auf See um 1500 Punkte, ermöglicht es Ihnen, Boote zu beschwören und zu zerstören, und schützt Sie vor Whirlpools. Darüber hinaus wird der Hut entfernen die Boarding-und Unboarding-Schiff Strafe, Umwandlung der Helden Bewegungspunkte zwischen Land und Wasser.
++Seekapitänmütze
+"Bogen des Scharfschützen
++Bug von Elven Cherrywood
++Bowstring der Einhorn-Mane
++Angel Federpfeile"
+"Der Zauberer ist gut
+Regeneriert jeden Tag alle Zauberpunkte.
++Orb von Mana
++ Talisman von Mana
++Charm von Mana"
+"Ring der Könige
+Einschließlich seiner Einzelteile verlängert der Ring die Zauberdauer um 56 Runden.
++Sprecher der Beschwörung
++Ring der Beschwörung
++Kapitän der Beschwörung"
+"Maisrohr
+Zählende Komponenteneffekte dieses Element erzeugt +5 Merkur, Schwefel, Kristalle und Edelsteine, jeden Tag.
++Ausgießflasche von Merkur
++Ever Smoke Ring aus Schwefel
++Ring der unendlichen Edelsteine"
+"Grenzschutz: Hellblau
+Normalerweise an Choke-Punkten platziert, muss ein Held ein Keymaster Zelt der zugehörigen Farbe für das Passwort besuchen."
+"Grenzschutz: Grün
+"Grenzschutz: Rot
+"Grenzschutz: Blau
+"Grenzschutz: Tan
+"Grenzschutz: Lila
+"Grenzschutz: Weiß
+"Grenzschutz: Schwarz
+"Keymasters Zelt: Hellblau
+Damit ein Held eine Grenzwache passieren kann, muss der Held das Zelt des Keymasters der zugehörigen Farbe besuchen."
+"Zelt des Schlüsselmeisters: Grün
+"Zelt des Schlüsselmeisters: Rot
+"Zelt des Schlüsselmeisters: Blau
+"Zelt des Schlüsselmeisters: Tan
+"Zelt des Schlüsselmeisters: Lila
+"Zelt des Schlüsselmeisters: Weiß
+"Keymaster Zelt: Schwarz
+"Zwergen Schatzamt
+"Griffin Konservatorium
+"Imp-Cache
+"Medusa-Lager
+"Drachenfliegen-Hive
+Basilisk wohnt."
+Behemoth wohnt."
+"Säule der Augen
+Siehe, da ist eine schöne Wohnstatt."
+"Halle der Dunkelheit
+Black Knight wohnt."
+Knochendrache wohnen."
+"Ausbildungsstätten
+Hier könnt Ihr Kavalleristen anwerben."
+"Zentaur-Stabile
+Hier könnt Ihr Zentauren anwerben."
+"Luftaltar
+Hier könnt Ihr Luftwesen anwerben."
+"Portal der Herrlichkeit
+Angel wohnt."
+"Höhle der Zyklopen
+Zyklopen wohnen."
+"Verlassener Palast
+Der Teufel wohnt."
+"Schlange fliegen Hive
+Serpent Fly wohnt."
+"Zwerghütte
+Hier könnt Ihr Zwerge anwerben."
+"Altar der Erde
+Hier könnt Ihr Erdwesen anwerben."
+"Feuersee
+Hier könnt Ihr Efreet anwerben."
+"Gehöft
+Hier könnt Ihr Waldelfen anwerben."
+"Feueraltar
+Hier könnt Ihr Feuerwesen anwerben."
+"Parapete
+Stone Gargoyle wohnt."
+"Altar der Wünsche
+Genie wohnt."
+"Wolfsstift
+Wolf Rider wohnt."
+"Gnollhütte
+Hier könnt Ihr Gnolle anwerben."
+"Goblin-Baracken
+Goblin wohnt."
+Hier könnt Ihr Gogs anwerben."
+Gorgon wohnt."
+"Drachenklippen
+Hier könnt Ihr Grüne Drachen anwerben."
+"Griffin Turm
+Griffin wohnt."
+Hier könnt Ihr Harpyien anwerben."
+"Zwinger
+Höllenhund-Wohnstätte."
+"Hydra Teich
+Hier könnt Ihr Hydren anwerben."
+"Unfassbar
+Wohnen."
+"Eidechse
+Lizardman wohnt."
+"Magierturm
+Hier könnt Ihr Magier anwerben."
+Hier könnt Ihr Manticoren anwerben."
+"Kapelle der Stillen Stimmen
+Medusa wohnt."
+Hier könnt Ihr Minotauren anwerben."
+"Monastry
+Monk wohnt."
+"Goldener Pavillon
+Naga wohnt."
+"Dämonentor
+Hier könnt Ihr Dämonen anwerben."
+Ogre-Wohnen."
+Orc-Wohnen."
+"Höllenloch
+Hier könnt Ihr Grottenteufel anwerben."
+"Drachenhöhle
+Roter Drache wohnt."
+Hier könnt Ihr Rocs anwerben."
+Gremlin wohnt."
+"Wolkentempel
+Hier könnt Ihr Giganten anwerben."
+Dendroid Guard wohnt."
+Hier könnt Ihr Troglodyten anwerben."
+"Altar des Wassers
+Hier könnt Ihr Wasserwesen anwerben."
+"Grab der Seelen
+Hier könnt Ihr Geister anwerben."
+Wyvern wohnt."
+"Verzauberter Frühling
+Pegasus wohnt."
+"Einhorn-Glade
+Hier könnt Ihr Einhörner anwerben."
+Lich wohnt."
+"Nachlass
+Hier könnt Ihr Vampire anwerben."
+"Verfluchter Tempel
+Skeleton wohnt."
+"Friedhof
+Hier könnt Ihr Wandelnde Tote anwerben."
+"Wache
+Pikeman wohnt."
+"Bogenschützenturm
+Archer wohnt."
+"Baracken
+Swordsman wohnt."
+"Blume des Lebens
+Pixie Wohnen."
+"Altar des Denkens
+Hier könnt Ihr PsyElementale anwerben."
+"Pyrenäen
+Hier könnt Ihr Feuervögel anwerben."
+"Gefrorene Gipfel
+Azure Dragon Wohnen."
+"Kristallhöhle
+Crystal Dragon Wohnen."
+"Zauberwald
+Faerie Dragon Wohnen."
+"Schwefelhaltige Lair
+Rust Dragon Wohnen."
+"Verführer-Hohle
+"Baumkronenturm
+Hier könnt Ihr Scharfschützen anwerben."
+"Strohhütte
+Hier könnt Ihr Halblinge anwerben."
+Hier könnt Ihr Bauern anwerben."
+"Bohrung Glen
+Boar Dwelling. - Was ist los?"
+"Grab der Fluche
+Mummy Dumling."
+"Nomad Zelt
+Nomad Wohnen."
+"Versteckte Höhle
+Rogue Dwelling. - Nein."
+"Trollbrücke
+Trolle Dwelling."
+"Elementarer Konflux
+Wohnen für Luft, Erde, Feuer und Wasserelemente."
+"Golem Fabrik
+Hier könnt Ihr Stein-, Eisen-, Gold- und Diamantgolems anwerben."
+"Garnison
+Ort für die Lagerung von Truppen an einem Choke Point."
+"Antimagische Garnison
+Ort für die Lagerung von Truppen an einem Choke Point.
+Zauber können nicht im Kampf geworfen werden."
+"Springer
+Castle könnte ein Held sein."
+"Kleriker
+Schloss-Magierheld."
+Rampart könnte ein Held sein."
+"Druiden
+Rampart magischer Held."
+Tower könnte ein Held sein."
+"Assistent
+Turm-Magierheld."
+Inferno könnte ein Held sein."
+"Ketzerisch
+Inferno magischer Held."
+"Todesritter
+Nekropolis könnte ein Held sein."
+"Nekromanten
+Nekropolis magischer Held."
+"Oberherr
+Dungeon könnte ein Held sein."
+"Hexenmeister
+Dungeon magischer Held."
+"Barbarisch
+Festung könnte ein Held sein."
+"Kampfmage
+Festungszauberheld."
+"Hexe
+Der magische Held der Festung."
+Conflux könnte ein Held sein."
+"Elementarist 
+Konfux magischer Held."
+"Blauer Monolith Einweg Eingang
+Teleports Held ein Weg zu einem bestimmten Kartenort."
+"Rosa Monolith Einweg Eingang
+"Orange Monolith Einweg Eingang
+"Gelber Monolith Einweg Eingang
+"Lila Portal One Way Eingang
+"Orange Portal One Way Eingang
+"Rote Portal One Way Eingang
+"Cyan Portal One Way Eingang
+"Türkis Monolith Einweg Eingang
+"Violetter Monolith Einweg Eingang
+"Chartreuse Monolith Einweg Eingang
+"White Monolith One Way Eingang
+"Blauer Monolith Einweg-Ausgang
+Ausgangspunkt für einen Helden teleportiert durch einen Monolith One Way Eingang."
+"Gelber Monolith Einweg-Ausgang
+"Lila Portal One Way Exit
+Ausgangspunkt für einen Helden teleportiert durch einen Portal One Way Eingang."
+"Rotes Portal Einweg-Ausgang
+"Türkis Monolith Einweg-Ausgang
+Ausgangspunkt für einen Helden, der durch einen Monolyth One Way Eingang teleportiert wird."
+"Grün Zwei Wege Monolith
+Teleportiert einen Helden zu einem anderen Two Way Monolith, mit der Fähigkeit, zum Tor des Ursprungs zurückzukehren."
+"Braun Zwei Wege Monolith
+"Violett Zwei Wege Monolith
+"Orange Zwei Wege Monolith
+"Rosa Zwei Wege Monolith
+"Türkis Zwei Wege Monolith
+"Gelb Zwei Wege Monolith
+"Schwarz Zwei Wege Monolith
+"Blauer Zweiweg-Monolith
+"Rot Zwei Wege Monolith
+"Grünes Portal mit zwei Wegen
+Teleportiert einen Helden zu einem anderen Two Way Portal, mit der Fähigkeit, zum Tor des Ursprungs zurückzukehren."
+"Gelbes Portal mit zwei Wegen
+"Rotes Portal auf zwei Wegen
+"Cyan Zwei Wege Portal
+"Chartreuse Zwei Wege Portal
+"Türkis zwei Wege Portal
+"Violet Zwei Wege Portal
+"Orange Zwei Wege Portal
+"Rosa Zwei Wege Portal
+"Blaues Portal auf zwei Wegen
+Teleportiert einen Helden zu einem anderen Two Way Sea Portal, mit der Fähigkeit, zum Tor des Ursprungs zurückzukehren."
+"Rote Zwei Wege Meer Portal
+"Blau Zwei Wege Meer Portal
+"Chartreuse Zwei Wege Meer Portal
+"Gelb Zwei Wege Meer Portal
+"Sägewerk
+Produziert 2 Holz pro Tag."
+"Das Labor des Alchemisten
+Produziert täglich 1 Quecksilber."
+"Erzgrube
+Produziert 2 Erz pro Tag."
+"Schwefeldüne
+Produziert 1 Schwefel pro Tag."
+"Kristallhöhlen
+Produziert jeden Tag 1 Kristall."
+Produziert jeden Tag 1 Edelstein."
+"Goldmine
+Produziert täglich 1000 Gold."
+"Verlassene Mine
+Kampf gegen 100-200 Troglodyten, um die Mine wieder in Produktion zu bringen."
+Level 1 Castle-Kreatur.
+Menge: 20-50."
+Aufgerüstet Level 1 Castle Kreatur.
+Menge: 20-30."
+"Bogenschütze
+Level 2 Castle-Kreatur.
+Menge: 16-30."
+Menge: 16-25."
+Level 3 Castle-Kreatur.
+Menge: 12-25."
+"Königlicher Griffin
+Aufgerüstet Level 3 Castle Kreatur.
+Menge: 12-20."
+"Schwertkämpfer
+Level 4 Castle-Kreatur.
+Menge: 10-20."
+"Kreuzritter
+Aufgerüstet Level 4 Castle Kreatur.
+Menge: 10-16."
+Level 5 Castle-Kreatur.
+Menge: 8-16."
+Aufgerüstet Level 5 Castle Kreatur.
+Menge: 8-12."
+Level 6 Castle-Kreatur.
+Menge: 5-12."
+Aufgerüstet Level 6 Castle Kreatur.
+Menge: 5-10."
+"Engel
+Level 7 Castle-Kreatur.
+Menge: 4-10."
+"Erzengel
+Aufgerüstet Level 7 Castle Kreatur.
+Menge: 3-8."
+"Zentaur
+Stufe 1 Rampart-Kreatur.
+"Hauptmann von Centaur
+Aufgerüstet Stufe 1 Rampart Kreatur.
+"Zwerg
+Stufe 2 Rampart-Kreatur.
+"Kampfzwerg
+Stufe 2 Ramart-Kreatur.
+"Holz Elfe
+Stufe 3 Rampart-Kreatur.
+"Große Elfe
+Aufgerüstet Stufe 3 Rampart Kreatur.
+Stufe 4 Rampart-Kreatur.
+"Silber Pegasus
+Aufgerüstet Ebene 4 Rampart Kreatur.
+"Dendroidengarde
+Stufe 5 Rampart-Kreatur.
+"Dendroid Soldat
+Aufgerüstet Stufe 5 Rampart Kreatur.
+"Einkorn
+Stufe 6 Rampart-Kreatur.
+"Kriegseinhorn
+Aufgerüstet Stufe 6 Rampart Kreatur.
+"Grüner Drache
+Stufe 7 Rampart-Kreatur.
+"Golddrache
+Aufgerüstet Ebene 7 Rampart Kreatur.
+"Herr Gremlin
+Aufgerüstete Level 1 Tower Kreatur.
+"Stein Gargoyle
+Stufe 2 Turm-Kreatur.
+"Stein Golem
+Stufe 3 Turm-Kreatur.
+"Eisen Golem
+Aufgerüstet Level 3 Tower Kreatur.
+"Magier
+Stufe 4 Turm-Kreatur.
+"Bogenmage
+Aufgerüstet Level 4 Tower Kreatur.
+Stufe 5 Turm-Kreatur.
+"Meister Genie
+Aufgerüstet Level 5 Tower Kreatur.
+Stufe 6 Turm-Kreatur.
+"Naga Königin
+Aufgerüstete Level 6 Tower Kreatur.
+"Riesen
+Stufe 7 Turm-Kreatur.
+Aufgerüstet Level 7 Tower Kreatur.
+Stufe 1 Inferno-Kreatur.
+"Bekannt
+Aufgerüstet Stufe 1 Inferno Kreatur.
+Stufe 2 Inferno-Kreatur.
+Aufgerüstet Level 2 Inferno Kreatur.
+"Höllenhund
+Stufe 3 Inferno-Kreatur.
+"Zerberus
+Aufgerüstet Stufe 3 Inferno Kreatur.
+"Dämon
+Stufe 4 Inferno-Kreatur.
+"Gehörnter Dämon
+Aufgerüstet Stufe 4 Inferno Kreatur.
+Stufe 5 Inferno-Kreatur.
+"Pit Herr
+Aufgerüstet Stufe 5 Inferno Kreatur.
+Stufe 6 Inferno-Kreatur.
+"Sultan befreien
+Aufgerüstet Stufe 6 Inferno Kreatur.
+"Teufel
+Stufe 7 Inferno-Kreatur.
+"Arche Teufel
+Aufgerüstet Stufe 7 Inferno Kreatur.
+"Skelett
+Nekropolis-Kreatur der Stufe 1.
+"Skelett-Krieger
+Aufgerüstet Stufe 1 Nekropolis Kreatur.
+"Zu Fuß tot
+Ebene 2 Nekropolis Kreatur.
+Aufgerüstet Ebene 2 Nekropolis Kreatur.
+"Wählt
+Ebene 3 Nekropolis Kreatur.
+"Geistig
+Aufgerüstet Ebene 3 Nekropolis Kreatur.
+Ebene 4 Nekropolis Kreatur.
+"Vampire Herr
+Aufgerüstet Ebene 4 Nekropolis Kreatur.
+Ebene 5 Nekropolis Kreatur.
+"Leistung Lich
+Aufgerüstet Ebene 5 Nekropolis Kreatur.
+"Schwarzer Ritter
+Ebene 6 Nekropolis Kreatur.
+"Schwertritter
+Aufgerüstet Ebene 6 Nekropolis Kreatur.
+"Knochendrache
+Ebene 7 Nekropolis Kreatur.
+"Geisterdrache
+Aufgerüstet Ebene 7 Nekropolis Kreatur.
+Stufe 1 Dungeon Kreatur.
+Aufgerüstet Stufe 1 Dungeon Kreatur.
+"Harpyie
+Ebene 2 Dungeon Kreatur.
+"Harpyische Hage
+Aufgerüstet Level 2 Dungeon Kreatur.
+"Seher
+Ebene 3 Dungeon Kreatur.
+"Böses Auge
+Aufgerüstet Stufe 3 Dungeon Kreatur.
+Ebene 4 Dungeon Kreatur.
+"Medusa Königin
+Aufgerüstet Stufe 4 Dungeon Kreatur.
+"Minotaurus
+Ebene 5 Dungeon Kreatur.
+"Minotauruskönig
+Aufgerüstet Stufe 5 Dungeon Kreatur.
+"Mantikore
+Stufe 6 Dungeon Kreatur.
+"Skorpicore
+Aufgerüstet Stufe 6 Dungeon Kreatur.
+"Roter Drache
+Ebene 7 Dungeon Kreatur.
+"Schwarzer Drache
+Aufgerüstet Stufe 7 Dungeon Kreatur.
+Stufe 1 Festungswesen.
+Aufgerüstet Level 1 Stronghold Kreatur.
+Stufe 2 Stronghold Kreatur.
+Aufgerüstet Level 2 Stronghold Kreatur.
+"Ork
+Stufe 3 Festungs-Kreatur.
+Aufgerüstet Level 3 Stronghold Kreatur.
+Stufe 4 Festungswesen.
+"Ogermage
+Aufgerüstet Level 4 Stronghold Kreatur.
+Stufe 5 Festungswesen.
+Aufgerüstet Level 5 Stronghold Kreatur.
+"Zyklopen
+Stufe 6 Festungswesen.
+"Zyklopen König
+Aufgerüstet Level 6 Stronghold Kreatur.
+Stufe 7 Festungswesen.
+"Altes Behemoth
+Aufgerüstet Level 7 Stronghold Kreatur.
+Aufgerüstet Stufe 1 Festung Kreatur.
+Stufe 2 Festung Kreatur.
+"Eidechsenkrieger
+Aufgerüstet Level 2 Festung Kreatur.
+"Mächtiger Gorgon
+Aufgerüstet Level 5 Festung Kreatur.
+"Schlangenfliege
+Stufe 3 Festung Kreatur.
+"Drachenfliege
+Aufgerüstet Level 3 Festung Kreatur.
+"Großer Basilisk
+Aufgerüstet Stufe 4 Festung Kreatur.
+Aufgerüstet Level 6 Festung Kreatur.
+Aufgerüstet Stufe 7 Festung Kreatur.
+"Luft Elementar
+Stufe 2-Konflux-Kreatur.
+"Elementarer Boden
+Stufe 5 Konflux-Kreatur.
+"Elementares Feuer
+Stufe 4 Konflux-Kreatur.
+"Wasser Elementar
+Stufe 3 Konflux-Kreatur.
+Stufe 5 Neutrale Kreatur.
+"Diamant Golem
+Stufe 6 Neutrale Kreatur.
+Stufe 1 Konflux-Kreatur.
+Stufe 1 Upgrade Conflux Kreatur.
+"Psychisch elementar
+Stufe 6 Konflux-Kreatur.
+"Zauberhaft Elementar
+Stufe 6 Upgrade Conflux Kreatur.
+"Eiselementar
+Stufe 3 Upgrade Conflux Kreatur.
+"Magma Elementar
+Level 5 Upgrade Conflux Kreatur.
+"Sturm Elementar
+Stufe 2 Upgrade Conflux Kreatur.
+Menge: 6-12."
+"Energie Elementar
+Stufe 4 Upgrade Conflux Kreatur.
+"Feuervogel
+Stufe 7 Konflux-Kreatur.
+"Phönix
+Stufe 7 Upgrade Conflux Kreatur.
+"Azure Drache
+Stufe 7 Neutrale Kreatur.
+Menge: 1-3."
+"Kristalldrache
+"Feendrache
+"Zauberer
+"Scharfschütze
+Stufe 4 Neutrale Kreatur.
+"Halbierung
+Stufe 1 Fabrik-Kreatur.
+"Erbsen
+Stufe 1 Neutrale Kreatur.
+Stufe 2 Neutrale Kreatur.
+"Mami
+Stufe 3 Neutrale Kreatur.
+"Holz
+Diese Schätze geben 5-10 Holz."
+"Quecksilber
+Diese Schätze geben 3-6 Quecksilber."
+"Erz
+Diese Schätze geben 5-10 Erz."
+"Schwefel
+Diese Schätze geben 3-6 Schwefel."
+"Kristall
+Diese Schätze geben 3-6 Kristall."
+"Edelsteine
+Diese Schätze geben 3-6 Edelsteine."
+Diese Schätze geben 500-1000 Gold."
+"Schloss
+Schlossstadt."
+Rampart Stadt."
+"Turm
+Turmstadt."
+Inferno-Stadt."
+"Nekropole
+Nekropolenstadt."
+Dungeon Stadt."
+Festungsstadt."
+"Festung
+"Konflux
+Conflux Stadt."
+"Kriegsmaschinenfabrik
+Kaufen Sie eine der drei Kriegsmaschinen: Ballista, Erste Hilfe Zelt und Munition Cart."
+"Grenztor: Hellblau
+Normalerweise an Choke-Punkten platziert, muss ein Held den Keymaster der zugehörigen Farbe besuchen, um das Passwort zu erhalten. Jeder Spieler muss den Keymaster besuchen, da das Border Gate nicht verschwindet, nachdem der erste Spieler es besucht."
+"Grenztor: Grün
+"Grenztor: Rot
+"Grenztor: Blau
+"Grenztor: Tan
+"Grenztor: Lila
+"Grenztor: weiß
+"Grenztor: Schwarz
+"Zufällige Behausungen 1
+Zufällige Behausung der Stufe 1."
+"Zufällige Behausungen 2
+Zufällige Behausung der Stufe 2."
+"Zufällige Behausungen 3
+Zufällige Level-3-Kreaturbehausung."
+"Zufällige Behausungen 4
+Zufällige Ebene 4 Kreatur Behausung."
+"Zufällige Behausungen 5
+Zufällige Ebene 5 Kreatur Behausung."
+"Zufällige Behausungen 6
+Zufällige Behausung der Stufe 6."
+"Zufällige Behausungen 7
+Zufällige Ebene 7 Kreatur Behausung."
+"Zufällige Behausung (Schloss)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Schloss ersetzt."
+"Zufällige Behausung (Schutzwall)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Schutzwall ersetzt."
+"Zufällige Behausung (Turm)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Turm ersetzt."
+"Zufällige Behausung (Inferno)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Inferno ersetzt."
+"Zufällige Behausung (Necropolis)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Necropolis ersetzt."
+"Zufällige Behausung (Dungeon)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Dungeon ersetzt."
+"Zufällige Behausung (Burg)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Burg ersetzt."
+"Zufällige Behausung (Festung)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Festung ersetzt."
+"Zufällige Behausung (Konflux)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Konflux ersetzt."
+"Der Mantel des Diplomaten
++Staatsmedaille
++Diplomatenring
++Botschafter-Sash"
+"Anhänger der Reflexion
++Garniture of Interferenz
++Ummantelung des Gegengifts
++Boote der Polarität"
+"Ironfist des Ogre
+Zählende Komponenteneffekte Der Ironfist des Ogre gibt dem Helden +5 Angriff, +5 Verteidigung, +4 Macht und +4 Wissen. Wirft diese Zaubersprüche auf Experten-Ebene zu Beginn des Kampfes auf alle Ihre Kreaturen für 50 Runden: Hast, Bloodlust, Feuerschild und Gegenschlag.
++Crown der Supremen Könige
++ Tunika des Zyklopenkönigs
++Targ des Rampaging Ogre"
+"Dreizack des Dominion
+Diese rechtshändige Waffe erhöht Ihre Angriffsfähigkeit um +7."
+"Schild der Naval Glory
+Dieser Linkshänder erhöht Ihre Verteidigungsfähigkeit um +7."
+"Königliche Rüstung von Nix
+Dieser Artikel, der auf dem Rumpf getragen wird, erhöht deine Powerfähigkeit um +6."
+"Die Krone der Fünf Meere
+Auf dem Kopf getragen, erhöht dieser Artikel Ihre Wissensfähigkeit um +6."
+"Wanderstiefel
+"Runen von Imminenz
+Verringern Sie das Glück des Feindes um 1."
+"Pferdeschuh des Dämons
+Erniedrigt das Glück des Feindes um 1."
+"Schamanenpuppe
+Verringert das Glück des Feindes um 2."
+"Versteckte Maske
+Erniedrigt die Moral des Feindes um 1."
+"Ring der Unterdrückung
+Dieser Ring, der am Finger getragen wird, verringert die Moral des Feindes um 1."
+"Anhänger des Untergangs
+Dieser Gegenstand, der um den Hals getragen wird, verringert die Moral des Feindes um 2."
+"Ring der Vergessenheit
+Am Finger getragen, macht dieser Gegenstand alle Verluste im Kampf unwiderruflich: Verlorene Kreaturen in einer Einheit können auf keinen Fall wiederhergestellt werden, und Leichen verschwinden direkt nach dem Tod der Einheit."
+"Kap der Stille
+Während Sie dieses Cape tragen, werden weder Sie noch Ihr Gegner in der Lage sein, Level 1-2 Zaubersprüche während des Kampfes zu werfen."
+"Goldene Gans
+Zählende Komponenteneffekte Die Goldene Gans erhöht Ihr Einkommen um 7000 Gold pro Tag.
++ Endloser Sack aus Gold
++ Endlose Tasche aus Gold
++ Endlose Geldbörse des Goldes"
+Wird ein Trupp lebender Kreaturen vernichtet, entstehen Fangarme, die nach der Schlacht in Eurer Armee bleiben. Sie haben insgesamt die Hälfte der Lebenspunkte der Gefallenen, ihre Anzahl beträgt höchstens die Hälfte der getöteten Kreaturen. Der Tod von Fangarmen löst das Horn nicht aus."
+"Charme der Eclipse
+"Siegel des Sonnenuntergangs
+"Platte des sterbenden Lichts
+"Schlafwächter
+Gibt Ihren Einheiten Geisteszauber Immunität."
+Ermöglicht es dem Helden, über Wasser und Hindernisse zu fliegen."
+"Das Heiligtum der Seher
+"Tempel des Meeres
+"Piratenhöhlen
+"Wohnanlage
+"Spucke
+"Roter Turm
+"Schwarzer Turm
+"Elfenbeinturm
+"Kirchhof
+Kämpfen 90 Zombies für 2500 Gold und 1 Minor Artifact.
+"Experimenteller Shop
+"Ruinen
+Wenn Ruinen bereits besucht werden, wird das Grabtuch sowieso entfernt."
+"Mahlstrom
+Hier könnt Ihr Seeschlangen anwerben."
+"Nymphenfall
+Hier könnt Ihr Nymphen anwerben."
+"Matrosenhütte
+Hier könnt Ihr Matrosen anwerben."
+"Fregatte
+Hier könnt Ihr Piraten anwerben."
+"Sturmvogelnest
+Hier könnt Ihr Sturmvögel anwerben."
+"Turm der Meere
+Hier könnt Ihr Seehexen anwerben."
+"Nix-Festung
+Hier könnt Ihr Nixe anwerben."
+"Weinberg
+Hier könnt Ihr Satyrn anwerben."
+"Zikkurat
+Hier könnt Ihr Fangarme anwerben."
+"Schankhaus
+Hier könnt Ihr Leprechauns anwerben."
+"Halblingshaus
+"Gießerei
+Hier könnt Ihr Mechaniker anwerben."
+Hier könnt Ihr Gürteltiere anwerben."
+"Manufaktur
+Hier könnt Ihr Automaten anwerben."
+"Katakomben
+Hier könnt Ihr Sandwürmer anwerben."
+"Wachturm
+Hier könnt Ihr Revolverhelden anwerben."
+Hier könnt Ihr Couatl anwerben."
+"Portalkran
+Hier könnt Ihr Dreadnoughts anwerben."
+"Zeche
+Hier könnt Ihr Kobolde anwerben."
+"Eisgrat
+Hier könnt Ihr Bergwidder anwerben."
+"Halle der Tapferen
+Hier könnt Ihr Schneeelfen anwerben."
+"Gesandtenhaus
+Hier könnt Ihr Yetis anwerben."
+"Schamanentempel
+Hier könnt Ihr Schamanen anwerben."
+"Mammutställe
+Hier könnt Ihr Mammuts anwerben."
+"Frostheim
+Hier könnt Ihr Jötune anwerben."
+"Kapitän
+Kriegerheld der Bucht."
+Magieheld der Bucht."
+"Söldner
+Kriegerheld der Fabrik."
+"Kunsthandwerker
+Magieheld der Fabrik."
+"Häuptling
+Kriegerheld des Bollwerks."
+"Ältester
+Magieheld des Bollwerks."
+Upgrade Basisgrad von Level 1-5 Kreaturen für doppelte Kosten."
+"Kampfplatz
+Ort des Endkampfs auf einer Arenakarte. Steht der Verteidiger bei Rundenende auf keinem Kampfplatz, wird er auf einen zufälligen versetzt. Der Angreifer erscheint links neben dem Verteidiger und greift sofort an. Sein Startfeld bleibt bis zum Kampf gesperrt."
+Ort des Endkampfs auf einer Arenakarte. Steht der Verteidiger bei Rundenende auf keinem Kampfplatz, wird er auf einen zufälligen versetzt. Der Angreifer erscheint auf dem Feld des Verteidigers und greift sofort an. Sein Startfeld bleibt bis zum Kampf gesperrt."
+Ort des Endkampfs auf einer Arenakarte. Steht der Verteidiger bei Rundenende auf keinem Kampfplatz, wird er auf einen zufälligen versetzt. Der Angreifer erscheint rechts neben dem Verteidiger und greift sofort an. Sein Startfeld bleibt bis zum Kampf gesperrt."
+"Seebär
+Zweite Aufwertung der Kreatur der Stufe 3 (Bucht).
+"Nymphe
+Kreatur der Stufe 1 (Bucht).
+"Ozeanide
+Verbesserte Kreatur der Stufe 1 (Bucht).
+"Matrose
+Kreatur der Stufe 2 (Bucht).
+"Seemann
+Verbesserte Kreatur der Stufe 2 (Bucht).
+Kreatur der Stufe 3 (Bucht).
+"Korsar
+Verbesserte Kreatur der Stufe 3 (Bucht).
+"Sturmvogel
+Kreatur der Stufe 4 (Bucht).
+"Assida
+Verbesserte Kreatur der Stufe 4 (Bucht).
+"Seehexe
+Kreatur der Stufe 5 (Bucht).
+"Zauberin
+Verbesserte Kreatur der Stufe 5 (Bucht).
+Kreatur der Stufe 6 (Bucht).
+"Nixenkrieger
+Verbesserte Kreatur der Stufe 6 (Bucht).
+"Seeschlange
+Kreatur der Stufe 7 (Bucht).
+"Aspid
+Verbesserte Kreatur der Stufe 7 (Bucht).
+Neutrale Kreatur der Stufe 4.
+Neutrale Kreatur der Stufe 5.
+Neutrale Kreatur der Stufe 2.
+"Stahlgolem
+"Halbling-Grenadier
+Verbesserte Kreatur der Stufe 1 (Fabrik).
+"Mechaniker
+Kreatur der Stufe 2 (Fabrik).
+"Ingenieur
+Verbesserte Kreatur der Stufe 2 (Fabrik).
+"Gürteltier
+Kreatur der Stufe 3 (Fabrik).
+"Leitgürteltier
+Verbesserte Kreatur der Stufe 3 (Fabrik).
+Kreatur der Stufe 4 (Fabrik).
+"Wächterautomat
+Verbesserte Kreatur der Stufe 4 (Fabrik).
+"Sandwurm
+Kreatur der Stufe 5 (Fabrik).
+Verbesserte Kreatur der Stufe 5 (Fabrik).
+"Revolverheld
+Kreatur der Stufe 6 (Fabrik).
+"Kopfgeldjäger
+Verbesserte Kreatur der Stufe 6 (Fabrik).
+Kreatur der Stufe 7 (Fabrik).
+"Karminroter Couatl
+Verbesserte Kreatur der Stufe 7 (Fabrik).
+Kreatur der Stufe 1 (Bollwerk).
+"Koboldaufseher
+Verbesserte Kreatur der Stufe 1 (Bollwerk).
+"Bergwidder
+Kreatur der Stufe 2 (Bollwerk).
+Verbesserte Kreatur der Stufe 2 (Bollwerk).
+"Schneeelf
+Kreatur der Stufe 3 (Bollwerk).
+"Stahlelf
+Verbesserte Kreatur der Stufe 3 (Bollwerk).
+Kreatur der Stufe 4 (Bollwerk).
+"Yeti-Runenmeister
+Verbesserte Kreatur der Stufe 4 (Bollwerk).
+"Schamane
+Kreatur der Stufe 5 (Bollwerk).
+"Großschamane
+Verbesserte Kreatur der Stufe 5 (Bollwerk).
+"Mammut
+Kreatur der Stufe 6 (Bollwerk).
+"Kriegsmammut
+Verbesserte Kreatur der Stufe 6 (Bollwerk).
+"Jötun
+Kreatur der Stufe 7 (Bollwerk).
+"Jötun-Kriegsherr
+Verbesserte Kreatur der Stufe 7 (Bollwerk).
+"Beobachtungsturm
+Deckt die Karte im Umkreis von 20 Feldern auf."
+"Heldenlager
+Ein bestimmter Held schließt sich Euch kostenlos an."
+"Luftschiffwerft
+Hier könnt Ihr ein Luftschiff kaufen."
+"Schrein des magischen Geheimnisses
+Hier erlernt Ihr einen Zauber der Stufe 4."
+"Bucht
+Stadt der Fraktion Bucht."
+"Fabrik
+Stadt der Fraktion Fabrik."
+"Bollwerk
+Stadt der Fraktion Bollwerk."
+"Kanonenwerft
+Hier könnt Ihr eine Kanone kaufen."
+"Kiste
+"Kisten
+"Fässer
+"Seil
+"Frosch
+"Frösche
+"Huhn
+"Hahn
+"Seetang
+"Gequetscht aufbewahren
+"Gebrändeter Brunnen
+"Schwein
+"Alter Altar
+"Verlassenes Boot
+"Zäune
+"Wasserfälle
+"Feuer
+"Zerkleinertes Edifice
+"Fleischfressende Pflanze
+"Brücke
+"Knochen
+"Säcke
+"Pfützen
+"Rumpeln
+"Kalksteinpfützen
+"Säulen
+"Pflaumen
+"Brennende Struktur
+"Stein
+"Palmen
+"Eisformationen
+"Pile von Steinen
+"Schneehügel
+"Barchandünen
+"Fichten
+"Kalksteinsee
+"Wand
+"Treppen
+"Prädatorien
+"Ahornbäume
+"Natürlicher Bogen
+"Gletscher
+"Gekratztes Eis
+Gibt allen Truppen -5 Verteidigung."
+"Dünen
+Auf dem Schlachtfeld befinden sich 15 bis 20 unsichtbare Quicksand-Spots. Nach dem Betreten eines Hex mit einem Quicksand-Sspot hält die Einheit an und der Spot wird für beide Spieler sichtbar."
+"Bereiche der Herrlichkeit
+Gibt allen Truppen -2 Glück."
+"Lagerhaus aus Holz
++10 Holz einmal pro Woche."
+"Lagerhaus von Merkur
++6 Merkur einmal pro Woche."
+"Lagerhaus von Ore
++10 Ore einmal pro Woche."
+"Lagerhaus von Schwefel
++6 Schwefel einmal pro Woche."
+"Lagerhaus des Kristalls
++6 Kristall einmal pro Woche."
+"Warenhaus von Gem
++6 Edelsteine einmal pro Woche."
+"Warenhaus aus Gold
++2000 Gold einmal pro Woche."
+"Tempel der Treue
+Gemischte Fraktion Moral Strafe negiert bis zum nächsten Turn."
+"Skeletttransformator
+Dies ermöglicht es Ihnen, jede Kreatur in ein Skelett zu verwandeln."
+"Kolosseum der Könige
+Die Entscheidung des Spielers, +2 zu der Zauberkraft oder dem Wissen des Gasthelden hinzuzufügen."
+"Gießplatz
++1000 Bewegung am nächsten Tag.
+"Mineralische Quelle
++1 Glück bis zum nächsten Kampf.
++600 Abenteuerbewegung bis zum Ende des Tages."
+"Eremit's Shack
+Verbessert eine zufällige Sekundärfähigkeit des Besuchshelden."
++2000 Erfahrungspunkte für 1000 Gold."
+Hier könnt Ihr Artefakte zum Kurs von sieben Märkten verkaufen. Zauberschriftrollen sind ausgeschlossen."
+"Warlocks Labor
+Ermöglicht den Austausch von Merkur, Schwefel, Kristall und Edelsteinen im Verhältnis von einem zu einem."
+"Prospektor
+"Antike Lampe
+Ermöglicht Ihnen, 4-6 Master Genie einmal zu rekrutieren."
+"Seebarrel
+"Durchstechflasche von Mana
+Bewilligt 30-60 Zauberpunkte. Wenn die resultierende Menge an Mana-Punkten die normale Obergrenze für den Helden überschreiten soll, wird nur die Hälfte der Extrapunkte gewährt."
+"Seefahrtsakademie
+Pay 2000g für das Studium oder die Verbesserung der sekundären Fähigkeiten von drei gelehrt. Navigation ist immer einer dieser drei."
+"Beobachtungsnetz
++2 Scouting Radius bis zum Ende der Woche."
+"Altar von Mana
+Helden können Kreaturen für Zauberpunkte opfern, bis zu 4x die normale Kappe."
+"Stadttor
+Ermöglicht es dem Besuch des Helden, in jede verbündete Stadt zu teleportieren."
+Besiege 25 Haspids für das Horn des Abgrunds."
+"Suchtor
+Normalerweise an Choke-Punkten platziert, muss ein Held eine Suche abschließen, um zu passieren. Die Quest muss jedes Mal beendet werden, wenn das Quest Gate übergeben wird, da sie nicht nach dem ersten Spieler verschwindet."
+"Grab
+Digging gibt 1500-4000 Gold, einen zufälligen Schatz des kleinen Artefakts, und -3 Moral bis zur nächsten Schlacht."
+"Zufällige Behausung (Bucht)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Bucht ersetzt."
+"Zufällige Behausung (Fabrik)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Fabrik ersetzt."
+"Zufällige Behausung (Bollwerk)
+Wird bei Spielbeginn durch eine zufällige Behausung der Fraktion Bollwerk ersetzt."
+Zikkurat
+Kriegsmaschine. Schießt. Verursacht 0-2 Mauerschaden.
+Erzeugt täglich 1 Gold.
+Immun gegen Eis. Angrenzende Gegner erleiden +20% Zauberschaden.
+Schießt. Kein Nahkampfabzug.
+Schießt auch neben Gegnern. Kein Nahkampfabzug.
+Schüttelt negative Effekte nach einer Runde ab.
+Schüttelt negative Effekte nach einer Runde ab. Beherrscht Runen.
+Schießt. Wirkt Luftschild.
+Schießt. Wirkt Luftschild. Frostschuss.
+Erhält beim Verteidigen +100% Verteidigung.
+Teleportiert Verbündete einmal pro Kampf. Tempo feindlicher Flieger -1.
+Teleportiert Verbündete beliebig oft. Tempo feindlicher Flieger -2.
+discord.gg/mvKnkVp — HotA-Community
+h3hota.com — Offizielle Projektseite
+HotA-Version: %s
+Die Schmiede versorgt Eure Armeen mit Erste-Hilfe-Zelten.
+Stoßzähne
+Bollwerk
+{Diplomatenmantel}
+Mit allen Teilen sinken die Kapitulationskosten um 30%. Ihr könnt auch vor Gegnern ohne Helden kapitulieren. Rückzug und Kapitulation sind auch bei der Stadtverteidigung oder nach einem eigenen Zauber in der ersten Angriffsrunde möglich. Neutrale Truppen und die Diebesgilde schätzen Eure Armeestärke 3-mal so hoch ein.
+Mit allen Teilen steigt die Chance, feindlichen Zaubern zu widerstehen, um 50%.
+Mit allen Teilen +5 Angriff, +5 Verteidigung, +4 Zauberkraft und +4 Wissen. Wirkt zu Kampfbeginn für 50 Runden Eile, Blutdurst, Feuerschild und Gegenschlag auf Meisterstufe auf alle eigenen Kreaturen.
+Auf einem schmalen Pfad begegnet Ihr einem zerlumpten Wanderer. Er bietet Euch seine alten Stiefel im Tausch gegen Euren Umhang an. Widerwillig stimmt Ihr zu. Erst als er am Horizont verschwindet, erkennt Ihr, welch guten Tausch Ihr gemacht habt.
+Diese Stiefel heben den Bewegungsabzug für schwieriges Gelände auf. Die Bewegung kostet auf jedem Gelände 100%.
+{Schamanen-Marionette}
+Senkt das Glück des Gegners um 2.
+{Abscheuliche Maske}
+Senkt die Moral des Gegners um 1.
+Tragt Ihr diesen Ring, sind alle Verluste im Kampf endgültig. Gefallene Kreaturen lassen sich auf keine Weise zurückholen. Die Leichen vernichteter Einheiten verschwinden sofort.
+Mit allen Teilen steigt Euer Einkommen um 7000 Gold pro Tag.
+{Platte des sterbendes Lichts}
+Als Rüstung getragen senkt dieser Gegenstand die Zauberkraft des gegnerischen Helden im Kampf um 25%.
+{Schlafwächter}
+Schützt Eure Einheiten vor Geisteszaubern.
+Runenkunde
+"{Runenkunde einfach}
+Die Truppen des Helden können im Kampf bis zu 3 Runenstufen erreichen. Jede Stufe verleiht der Einheit einen Bonus.
+{1} +2 Angriff, {2} +2 Verteidigung, {3} +1 Tempo.
+Alle Boni addieren sich. Die Einheit erhält beim Angriff +1 Runenstufe, bei erlittenem Schaden +2 Runenstufen und beim Verteidigen +3 Runenstufen."
+"{Runenkunde verbessert}
+Die Truppen des Helden können im Kampf bis zu 6 Runenstufen erreichen. Jede Stufe verleiht der Einheit einen Bonus.
+{4} +2 Angriff, {5} +2 Verteidigung, {6} +1 Tempo.
+"{Runenkunde meisterhaft}
+Die Truppen des Helden können im Kampf bis zu 9 Runenstufen erreichen. Jede Stufe verleiht der Einheit einen Bonus.
+{7} +2 Angriff, {8} +2 Verteidigung, {9} +1 Tempo.
+Alles oder nichts
+Aktionsfolge
+Bedingung (Wenn / Dann / Sonst wenn ...)
+Variable je nach Bedingung setzen
+Variable ändern
+Aktuelles Objekt entfernen
+Nachricht mit Belohnung
+Auftragsaktion
+Stadtgebäude errichten
+Auftragshinweis und Bucheintrag setzen
+Frage
+Bedingung (Wenn / Dann / Sonst)
+Anwerbbare Kreaturen hinzufügen
+Primärfähigkeiten
+Ereignis ausführen
+Kriegsgerät
+Zauberbuch
+Ereignis deaktivieren
+Schleife
+Nachricht anzeigen
+Reihenfolge der Maßnahmen
+Bedingung (wenn / dann / sonst wenn...)
+Ressourcen ändern
+Quest-Stufe
+Geben/nehmen von Kreaturen
+Artefakt geben/nehmen
+Quest-Hinweis und Protokolleintrag setzen
+Zustand (wenn / dann / sonst)
+Zauberpunkte ändern
+Bewegungspunkte ändern
+Geben / nehmen Sie Kriegsmaschine
+Schreibbuch geben/einnehmen
+Wahrheitswert
+Oder
+Kleiner als
+Größer als
+Gleich
+Held besitzt Artefakt
+Größer oder gleich
+Kleiner oder gleich
+Ungleich
+Zugehörigkeit des Helden
+Held gehört einer bestimmten Klasse an
+Spieler besiegt Monster
+Spieler besiegt Helden
+Held hat Sekundärfähigkeit
+Spieler besiegt
+Spieler kontrolliert Stadt
+Menschlicher Spieler
+Startstadt des Spielers
+ID des aktuellen Helden
+Boolescher Wert
+(Und)
+(oder)
+Weniger als
+(Nicht)
+Mehr als gleich oder gleich
+Weniger als oder gleich
+Nicht gleich
+Aktuelle Stadt ist neutral
+Ganzzahl
+Variablenwert
+Vorzeichen umkehren
+Subtrahieren
+Multiplizieren
+Dividieren
+Kreaturenzahl
+Aktueller Schwierigkeitsgrad
+Aktuelles Datum
+Erfahrung des Helden
+Stufe des Helden
+Primärfähigkeit
+Zufallszahl
+Anzahl der Artefakte
+Integer-Wert
+Invert-Zeichen
+(Hinzufügen)
+(Abzug)
+(Multiplizieren)
+(Teilen)
+Derzeitiger Schwierigkeitsgrad
+Laufendes Datum
+Heros aktuelle Erfahrung
+Heros aktuelles Niveau
+Rohstoffe (+)
+Spielerflagge
+Gold (+, kleines Bild)
+Rohstoffe (-)
+Rohstoffe (pro Tag)
+Spruchrolle
++1 Stufe
+Kreaturen (einfach)
+Rohstoffe (einfach)
+Primärfähigkeit (+)
+Gold (-, kleines Bild)
+Gold (kleines Bild)
+Gold (pro Tag, kleines Bild)
+Vollständige Suche nach Objekt
+Erhöhung
+Rückgang
+Anzahl der Kreaturen in der Behausung der Stufe 7b erhöhen
+Bekämpfung (behindert)
+Ereignis ausführen (nichts)
+(Ausdrücke)
+Falsch
+Helden besiegen (kein Held)
+Besiege Monster (kein Monster)
+Zufälligen Helden besiegen
+Kontrollstadt (keine Stadt)
+Erweiterte Veranstaltungen
+Neuer Event
+Variablenname:
+In der Kampagne speichern
+Ursprünglicher Wert
+Import von vorherigen Karten
+Rückgängig
+Wiederherstellen
+Wenn-dann Zweig einfügen
+Ereignisname:
+Ereignissystem
+Heldenereignisse
+Spielerereignisse
+Veranstaltungen der Stadt
+Quest-Ereignisse
+Variablen
+Ereignistyp
+Duplizieren
+Neuer Ereignisname
+Neuer Variablenname
+Neues Bild
+Auswahl der Bilder:
+Mit Nachricht anzeigen
+Ausdruck hinzufügen/entfernen
+Subtrakt
+Bearbeiten
+Nachricht:
+Zusätzliche Erfahrungen:
+Typ des Bildes anzeigen:
+Keine Bilder in der Nachricht
+Auswahlbilder (kann nicht beendet werden)
+Auswahlbilder (kann beendet werden)
+Bilder angeben
+Stimmt:
+Falsch:
+Vorschlag
+Fortschritte
+Eintrag für Suchprotokolle festlegen
+Spielerfarbe:
+Klasse:
+Persönlichkeit:
+Ort:
+Spieler besiegen:
+Held:
+Kein Held
+Ebene:
+Fähigkeit:
+Spieler:
+Zuerst:
+Zweitens:
+Von:
+Zu (einschließlich):
+Veränderlich
+Quest-Antwort (leerer String: nicht ändern)
+Eintrag für Objektprotokolle
+Sekundarbereich:
+Hauptqualifikation:
+Stufe der Kreatur
+Stufe 7b
++1 Ebene
+Aktueller Held
+Irgendwo für aktuelle Spieler
+Ausdruck
+Dann...
+Sonst...
+Ja/Erstes
+Nr./Zweite
+Reihenfolge
+Belohnungen
+Es gibt schon einen Eintrag mit einem solchen Namen
+Kein Monster
+Geben
+Nehmen Sie
+Jeder Spieler
+Kriegsmaschine:
+Neue Veranstaltung
+Neue Variable
+Wenn...
+Oder wenn...
+Skript
+Mit anderen Objekten mit demselben Ereignis synchronisieren
+Neu erstellen
+Bearbeiten...
+Kopieren erstellen...
+Möchten Sie wirklich alle Ereignisse löschen? Sie werden nicht in der Lage sein, sie wiederherzustellen!
+Möchten Sie dieses Ereignis wirklich löschen? Sie werden es nicht wiederherstellen können!
+Erweiterte Veranstaltung
+Ressource:
+Mindestens:
+Höchstmenge:
+Ereignis:
+Zauberpunkte:
+Anzahl:
+Schwierigkeitsgrad:
+Eingabebilder im Protokoll
+Bilder
+Hero auf der Karte
+Höhe des Helden
+Suche im Protokoll anzeigen
+Tipp
+Leerer Hinweis ändert den aktuellen Hinweis nicht
+Ereignisse können beim Bearbeiten eines Objekts nicht entfernt werden.
+Pandora's Box entfernen oder Ereignis nach dem aktuellen Besuch absagen
+Quest beenden
+Standardereignis
+Ausführbares Ereignis:
+Möchten Sie diesen Ausdruck wirklich löschen?
+(Alle Kreaturen)
+Kreaturenzahl jeder Art in der Armee des Helden
+Ereignisliste
+Verschiedene Arten von Ereignissen unterstützen verschiedene Aktionen. Nach der Änderung werden unangemessene Aktionen entfernt. Möchten Sie wirklich fortfahren?
+Aktuelle Stadt
+Anzahl der aktuellen Spieler
+Aktueller Held gehört zu bestimmten Spieler
+Aktuelle Stadt gehört zu bestimmten Spieler
+Aktuelles Ereignis wird von anderen Ereignissen aufgerufen und kann nicht konvertiert werden
+Aktueller Spieler hat eine bestimmte Anzahl
+Ereignisse können beim Bearbeiten eines Objekts nicht konvertiert werden.
+Variable (nur gelesen)
+Alle Veranstaltungen
+Kreaturenzahl jeder Art in der Garnison der Stadt
+Stadt auf der Karte
+Überprüfen Sie die Bedingung und wenden Sie Aktionen je nach Ergebnis an. Anweisung. Mehr Wenn-Dann Zweige mit \\Add Branch\\ Option hinzugefügt werden können
+Einen der Werte je nach Ergebnis aufzeichnen
+Wert der Variablen ändern
+Ressourcen des Spielers ändern
+Bewegen Sie sich durch Quest Guard oder Quest Gates, oder vervollständigen Sie die Seer's Hut Quest
+Geben Sie Spieler Belohnungen und zeigen Sie Nachricht darüber mit automatisch ausgewählten Bildern
+Quest-Phase mit Abschlussfrage. Bis Quest abgeschlossen ist, werden keine weiteren Aktionen ausgeführt.
+Geben oder nehmen Sie Kreaturen
+Geben oder nehmen Sie Artefakt
+Bau eines Stadtgebäudes
+Hinweis für die aktuelle Suche
+Stellt Fragen mit verschiedenen Aktionen für unterschiedliche Antworten
+Bedingung überprüfen und unterschiedliche Aktionen je nach Ergebnis anwenden
+Erhöhen Sie die Anzahl der zur Miete verfügbaren Kreaturen
+Gebt dem Helden Zauber
+Gib dem Helden Erfahrung
+Anzahl der Zauberpunkte ändern
+Menge der Bewegungspunkte ändern
+Grundfertigkeiten vermitteln
+Sekundarbildung
+Glück ändern
+Moral ändern
+Kampf mit spezifizierten Monsterstapeln
+Ausführen anderer Ereignisse. Kann sich nicht selbst nennen
+Geben oder nehmen Sie Kriegsmaschine
+Zauberbuch geben oder nehmen
+Aktuelle Veranstaltung deaktivieren. Weitere Aufrufe dieser Veranstaltung haben keine Wirkung
+Ausführen von Sequenzen für jeden Wert von Variablen im Bereich. Innerhalb der Schleife kann diese Variable nicht verändert werden
+Meldung mit angegebenen Bildern anzeigen
+Boolesche Konstante: Wahr oder falsch
+Prüfen, ob der erste Wert weniger als der zweite Wert ist
+Prüfen, ob der erste Wert größer als der zweite ist
+Prüfen, ob der erste Wert dem zweiten Wert entspricht
+Hero hat bestimmte Artefakte oder Kriegsmaschine
+Prüfen, ob der erste Wert größer oder gleich dem zweiten Wert ist
+Prüfen, ob der erste Wert kleiner oder gleich dem zweiten Wert ist
+Prüfen, ob der erste Wert nicht dem zweiten Wert entspricht
+Aktueller Spieler ist ein bestimmter Spieler
+Spezifische Held gehört zu bestimmten Spieler
+Aktuelle Heldenklasse ist bestimmte Klasse
+Spezifisches Monster wird von bestimmten Spielern besiegt
+Spezifischer Held wird von bestimmten Helden besiegt
+Aktueller Held hat sekundäre Fähigkeiten des spezifischen Niveaus
+Spezifische Spieler ist besiegt
+Spezifische Stadt wird von bestimmten Spielern kontrolliert
+Aktueller Spieler ist menschlich
+Der Starttyp des aktuellen Spielers ist der bestimmte Stadttyp
+Der aktuelle Held ist ein bestimmter Held
+Integerkonstante
+Wert der spezifischen Variablen
+Zeichen des Ausdrucks umkehren
+Summe des ersten und zweiten Wertes
+Differenz von zwei Werten
+Der aktuelle Ressourcenbetrag des Spielers
+Multiplikation des ersten Wertes durch Sekunde
+Aufteilung des ersten Wertes nach Sekunden
+Rest eines Teilungsvorgangs
+Kreaturenzahl in der aktuellen Armee
+Wert, der mit dem derzeitigen Schwierigkeitsgrad verglichen werden kann
+Anzahl des aktuellen Tages, beginnend mit 1
+Die aktuelle Erfahrung des Helden
+Das aktuelle Heldenniveau
+Wert der primären Fähigkeit des aktuellen Helden
+Zufällige Zahl im Bereich von Minimum bis Maximum, inklusive
+Artefakte zählen im Inventar des Helden
+Einfrieren
+Nur ein besuchender Held kann dieses Gebäude nutzen (%s).
+Soll %s die Runenkunde erlernen?
+%s beherrscht die Runenkunde bereits.
+%s versucht vergeblich, die Runenkunde zu erlernen. %s beherrscht bereits zu viele Fähigkeiten.
+%s kann die Runen nicht entziffern. Diese Kunst ist wohl den Einheimischen und kundigen Gelehrten vorbehalten.
+Runenstufe %d (+%d Angriff)
+Runenstufe %d (+%d Angriff, +%d Verteidigung)
+Runenstufe %d (+%d Angriff, +%d Verteidigung, +%d Tempo)
+%s erreicht Runenstufe %d
+%s erreichen Runenstufe %d
+%s und %s erreichen eine neue Runenstufe.
+Einheiten erreichen eine neue Runenstufe.
+Der Runenaltar verleiht den Einheiten eine erste Runenstufe.
+Kreaturen (Spezial)
+Kreaturenaufwertung
+Automatenexplosion
+Zauberbonus
+Beim Wirken von %s steigt der Schaden um %d je n Heldenstufen. Dabei entspricht n der Stufe der Zielkreatur."
+"{Pikeniere und Hellebardiere}
+Erhöht das Tempo dieser Einheiten um 1 und ihren Angriff und ihre Verteidigung um 10% pro Heldenstufe (aufgerundet)."
+"{Zentauren und Zentaurenhauptleute}
+"{Gremlins und Meistergremlins}
+"{Medusen und Medusenköniginnen}
+Erhöht das Tempo dieser Einheiten um 1 und ihren Angriff und ihre Verteidigung um 20% je 4 Heldenstufen (aufgerundet)."
+Kreaturenbonus
+1deaL \tNur mit 200% Schwierigkeit und normalem Wasseranteil spielen. Keine Inseln! Fehlt am Start die Werft, ist am ersten Tag ein technischer Neustart möglich. Version 2.92 von Arthas.
+2sm2c(2)\tGröße M, für 200% Schwierigkeit. Die Startgebiete sind karg. Stoßt direkt zum Gegner vor oder erkundet die weglose Schatzregion. Die Partien sind meist kurz. Oft geben die gefundenen Zauber den Ausschlag.
+2sm4d(3)\tFrüher beliebte Vorlage für L+U. Die Schatzgebiete können Relikte enthalten. Frühe Begegnungen, ausgedehnte Erkundung und direkte Vorstöße gegen den Gegner sind gleichermaßen möglich. Die Computerspieler sind meist deaktiviert.
+6lm10a\tBeliebte und ausgewogene Vorlage für XL+U mit vielen Abzweigungen und weiten Gebieten. Beide Spieler können in Ruhe die Welt erkunden und Zauber erforschen. Der Wert der Schatzgebiete variiert.
+8mm6a\tXL+U mit häufigen Begegnungen. Jeder Spieler erreicht ein Computergebiet und ein Schatzgebiet in einer Ecke. In den 2 mittleren Schatzgebieten treffen die Spieler oft aufeinander. Die Beute ist mäßig. Frei liegende Relikte gibt es keine.
+8xm12a\tXL+U mit ausgedehnten Gebieten und verzweigten Straßen. Erkundung und Zauberforschung lohnen sich. Die Mitte birgt reiche Schätze samt Relikten, mehrere kleinere Gebiete bieten weniger Beute.
+Anarchy\tL+U mit sonst oft verbotenen Vorteilen wie dem Umhang des Untoten-Königs, Diplomatie, Kartografen, schwach bewachten Spruchrollen und Lücken in der Bewachung. Welche der 12 Vorlagen ausgelost wurde, müsst Ihr selbst herausfinden.
+Apocalypse\tL+U mit wenig Schätzen. Ihr beginnt unter der Erde. Oben trennen Computergebiete zwei große Sandflächen. Stärkere Wächter schützen die einzelnen Gebiete. Es gibt keine eigenen Schatzregionen, dafür überall mehr wertvolle Objekte.
+Black'n'Blue\tL+U mit ungewöhnlichen Objekten. Im Schnee warten alte Lampen, Steingolems und Drachenutopien, unter der Erde Skelette und Vampirfürsten. Ein großes, reiches Schatzgebiet verbindet die Spieler.
+Boomerang\tL+U mit vielen gewöhnlichen Gebieten und mehreren reichen Schatzgebieten in der Mitte. Auch Relikte sind möglich.
+Clash of Dragons\tXL+U ohne besondere Regeln, ähnlich wie Anarchy. Die wertvollsten Schatzgebiete enthalten neutrale Drachenbehausungen. Versucht, ihre Wächter mit Diplomatie anzuwerben.
+Conquest\tXH-U mit veränderten Objekten für rasche Erkundung und Zauberforschung. Andere Quellen ersetzen die üblichen Truppenlager. Ihr könnt einheimische Truppen gewinnen. Hast, Verlangsamung, Wiederbelebung und Implosion entfallen.
+Zufallskarte (alte Regeln)\tJe nach Größe und Spielerzahl wird eine von 56 Vorlagen gewählt. Alte Regeln erlauben den Umhang des Untoten-Königs, Resistenz, Sir Mullich, Galthran und kostenlosen Beitritt von Monstern. Störung und Zauberforschung entfallen.
+Zufallskarte (Standard)\tJe nach Kartengröße und Spielerzahl wird eine von 56 Vorlagen ausgelost. Diese Sammlung eignet sich für gemütliche Partien mit beliebig vielen Spielern. Für Turniere ist sie nur bedingt geeignet.
+Diamond\tAbwechslungsreiche Vorlage für L+U mit vielen Dörfern und Straßen. Computergebiete trennen die Schatzgebiete der Spieler. Die Beute reicht von Goldhaufen bis zu Relikten.
+Duel\t"Version 2.9a von MKC. Weitere Informationen unter https://www.h3templates.com/templates/duel"
+Firewalk\tXL+U mit 3 Städten und hochstufigen Behausungen am Start. Im Untergrund liegen Konfluxdörfer und Gold. Zwischen den Spielern liegen 3 reiche Gebiete mit Truppen, Drachenutopien und Sand. Die Kugel der Hemmung ist erlaubt.
+h3dm1\tAusgewogene Spiegelkarte für L+U. Vom Start gelangt Ihr über eine zweite Stadt zu den Schätzen. Die Schatzgebiete sind oft klein, aber reich an Beute. Relikte fehlen. Wie auf XL+U spielt Zauberforschung oft eine wichtige Rolle.
+Jebus Cross\tBeliebte, schnelle Vorlage für XL-U mit einfachem Aufbau und ungleicher Ausgangslage. Jeder beginnt in einem großen, reichen und schwach bewachten Gebiet. Überwindet möglichst früh den starken Wächter zur besonders reichen Mitte.
+Jebus Outcast\t"Version 3.01 von MKC. Aktuelle Fassung unter https://www.h3templates.com/templates/jebus-outcast"
+Kerberos\tXL+U für drei Spieler mit Erkundung und Zauberforschung. Jeder erreicht ein Computergebiet und ein Schatzgebiet in einer Ecke. In der Mitte liegen drei normale und 3 reiche Schatzgebiete, in denen Relikte möglich sind.
+Mini-Nostalgia\tL+U mit frühen Kämpfen gegen den Computer. Aus dessen Gebieten führen 3 Wege in kleine, reiche Schatzgebiete mit möglichen Relikten. Die Spieler trennt ein noch reicheres Gebiet mit starken Wächtern an den Zugängen.
+mt_Andromeda\tSpiegelkarte für XL+U mit langen Partien und wenigen Begegnungen. Erkundung und Zauberforschung stehen im Vordergrund. Relikte fehlen in den Schatzgebieten. Die Spiegelung vergrößert die nutzbare Fläche.
+mt_Antares\tGespiegelte L+U-Karte für frühe Begegnungen und schnelle Ausbreitung. Der Aufbau ähnelt mt_Andromeda, der Spielverlauf unterscheidet sich deutlich. Die kleinen Schatzgebiete bieten wenig Beute und keine Relikte.
+mt_Diamond\tGespiegelte Version von Diamond für L+U mit dichterem Straßennetz. Jeder Spieler erreicht Schatzgebiete, die durch Computergebiete voneinander getrennt sind. Die Beute reicht von Gold bis zu Relikten.
+mt_Firewalk\tGespiegelte Variante von Firewalk für XL+U. Ihr startet mit 3 Städten und hochstufigen Behausungen. In der Nähe liegen Konfluxdörfer und Gold. Es gibt Truppen, Drachenutopien und große Sandflächen. Die Kugel der Hemmung ist erlaubt.
+mt_Jebus Native\t"Weitere Informationen unter https://www.heroes3assist.com/mt-jebus-native - Version 1.08 von Xenofex"
+mt_Jebus\tGespiegelte Variante von Jebus Cross für L+U. Jeder beginnt in einem großen, reichen Gebiet. Starke Wächter sichern den Zugang zur besonders reichen Mitte. Unbewachte Portale verbinden ihre beiden Hälften auf den zwei Kartenebenen.
+mt_TeamJebus\tGespiegelte Variante von Jebus Cross für L+U und 2 gegen 2. Große, reiche Startgebiete umgeben die stark bewachte Schatzregion. Verbündete haben keine direkte Verbindung, können aber in den Tavernen des Partners Helden anwerben.
+Nine-day Wonder\tGröße M, für 200% Schwierigkeit. Besondere Objektverteilung. Ihr erreicht Grasland mit wenig Beute und Erdland mit Drachenfliegenstöcken und Wolfsreiterposten. Von dort führen Wege zu den Schätzen im Lavagebiet.
+Nostalgia\tXL+U mit einfachem Aufbau und wenig Kontakt. Erkundet Eure Kartenhälfte und erforscht Zauber. Nur wenige Schatzgebiete verbinden die Hälften. Alle bieten wertvolle Beute, doch nur die Mitte kann Relikte enthalten.
+Sapphire\tXL+U oder XH-U mit veränderten Objekten. Zwei Schatzgebiete verbinden die Spieler. Es gibt mehrere Quellen einheimischer Truppen. Die reichsten Schätze mit Relikten erreicht Ihr nur mit Fliegen oder dem Dimensionstor.
+Skirmish(M)\tGröße M, für 200% Schwierigkeit. Zwischen den kargen Spielergebieten liegen 3 lohnende Schatzgebiete. Oft verbinden mehrere Wege die Gebiete, teils mit Straßen. Meist entscheiden die gefundenen Zauber diese kurzen Partien.
+Spider\tXL+U mit eher wenig Beute, vielen Städten und schwach bewachten Übergängen. Erkundung und Zauberforschung lohnen sich. Die Schatzgebiete sind wertvoll, aber weglos und schwer bewacht. Relikte gibt es dort keine.
+"Die Astrologen verkünden die Woche von %s.
+%s: Wachstum %+d.
+In allen Behausungen wächst die Bevölkerung."
+Dieses Amulett erhöht Eure Nekromantie um 5%."
+Diese Kutte erhöht Eure Nekromantie um 10%."
+Diese Stiefel erhöhen Eure Nekromantie um 15%."
+Alle Drachen unter Eurem Befehl erhalten +5 Angriff und +5 Verteidigung."
++3 Angriff, +3 Verteidigung, +3 Zauberkraft, +6 Wissen. Fügt dem Zauberbuch Armageddon auf Meisterstufe hinzu. Alle verbündeten Kreaturen sind gegen Armageddon immun."
+Mit allen Teilen +21 auf alle Primärfähigkeiten. In all Euren Armeen können gute und neutrale Stadtkreaturen ohne Moralabzug gemeinsam kämpfen. Wirkt zu Kampfbeginn für 10 Runden Gebet auf Meisterstufe."
+Ohne Nekromantie erweckt Ihr 30% der gefallenen Gegner als Skelette. Mit Nekromantie steigt Eure Fähigkeit einschließlich aller Einzelteile um 30%. Je nach Stufe erhebt Ihr stärkere Untote.
+Einfach - Zombies
+Verbessert - Gespenster
+Meisterhaft - Liche"
+Mit allen Teilen +4 Trefferpunkte für alle Einheiten des Helden. Lebende Kreaturen erhalten zusätzlich 25% mehr Trefferpunkte und regenerieren pro Runde 50 Trefferpunkte."
+Mit allen Teilen +3 Angriff, +3 Verteidigung, +2 Zauberkraft und +2 Wissen. Wirkt zu Kampfbeginn für 50 Runden Verlangsamung, Fluch, Schwäche und Unglück auf Meisterstufe auf alle Gegner."
+Mit allen Teilen wachsen die Truppen der Stufen 2/3/4/5/6 in der Stadt des Helden um 5/4/3/2/1 weitere Einheiten. Alle Städte erhalten +50% Wachstum, einschließlich des Burgbonus, ohne externe Behausungen oder ähnliche Boni."
+Mit allen Teilen +16 auf alle Primärfähigkeiten sowie +1 auf Moral und Glück. Die Truppen des Helden sind gegen alle Zauber der Stufen 1-4 außer Zerstreuen immun."
+Mit allen Teilen +9 Angriff, +9 Verteidigung, +8 Zauberkraft und +8 Wissen. Der Blitz des Titanen verursacht 600 Schaden und kostet keine Zauberpunkte. Hat der Held kein Zauberbuch, erhält er eines und behält es."
+Mit allen Teilen +1500 Bewegungspunkte auf See. Ihr könnt Schiffe herbeirufen und zerstören und seid vor Strudeln geschützt. Beim Ein- und Ausschiffen werden die Bewegungspunkte ohne Abzug zwischen Land und See umgerechnet."
+Mit allen Teilen +30% auf Bogenschießen. Schützen dürfen auch neben Feinden schießen. Entfernung und Hindernisse mindern den Schaden nicht."
+Mit allen Teilen verlängert der Ring die Wirkungsdauer von Zaubern um 56 Runden."
+Mit allen Teilen erhaltet Ihr täglich je +5 Quecksilber, Schwefel, Kristalle und Edelsteine."
+"{Diplomatenmantel}
+Mit allen Teilen sinken die Kapitulationskosten. Ihr könnt auch vor Gegnern ohne Helden kapitulieren. Rückzug und Kapitulation sind auch bei der Stadtverteidigung oder nach einem eigenen Zauber in der ersten Angriffsrunde möglich. Neutrale Truppen und die Diebesgilde schätzen Eure Armeestärke höher ein."
+"{Anhänger der Reflexion}
+Mit allen Teilen steigt die Chance, feindlichen Zaubern zu widerstehen."
+Eisenfaust des Ogers
+"{Eisenfaust des Ogers}
+Mit allen Teilen steigen Angriff, Verteidigung, Zauberkraft und Wissen. Wirkt zu Kampfbeginn Eile, Blutdurst, Feuerschild und Gegenschlag auf Meisterstufe auf alle eigenen Kreaturen."
+Die Greifenbastion erhöht die Greifenprodktion um 3 pro Woche.
+Die Greifenbastion erhöht die Königsgreifenproduktion um 3 pro Woche.
+Das Geburtsbecken erhöht die Impproduktion um 8 pro Woche.
+Das Geburtsbecken erhöht die Vertrautenproduktion um 8 pro Woche.
+Die entweihten Gräber erhöhen die Skelett-Produktion um 6 pro Woche.
+Die entweihten Gräber erhöhen die Skelettkrieger-Produktion um 6 pro Woche.
+Die Pilzringe erhöhen die Troglodytenproduktion um 7 pro Woche.
+Die Pilzringe erhöhen die Infernotroglodytenproduktion um 7 pro Woche.
+Die Goblinmesse erhöht die Goblinproduktion um 8 pro Woche.
+Die Goblinmesse erhöht die Hobgoblinproduktion um 8 pro Woche.
+Das Hauptmanns-Quartier erhöht die Gnollproduktion um 6 pro Woche.
+Das Hauptmanns-Quartier erhöht die Gnollplündererproduktion um 6 pro Woche.
+Das Rohstoff-Silo liefert täglich 1 Quecksilber.
+Euer erster Held beginnt mit 1 Engel."
+Ihr beginnt mit 2 Erzengeln in der Garnison."
+Ihr beginnt mit 2 Titanen in der Garnison."
+Erhöht Eure Nekromantie um 10%."
+"{Totenstiefel}
+Erhöhen Eure Nekromantie um 15%."
+An Land erhält der Held 400 zusätzliche Bewegungspunkte."
+Programminformationen anzeigen
+Alle Szenariokarten dieser Kampagne aktualisieren
+Bauer
+Turm
+Dame
+König
+Spieler wählt die Spielstufe
+Erset&zen...
+Szenariokarten &aktualisieren
+Fliegt. +1 Moral. Hasst Teufel.
+Schießt. Greift Mauern an (einfach).
+Schießt. Greift Mauern an (verbessert).
+Kriegsmaschine. Verursacht 0-2 Mauerschaden.
+Kriegsmaschine. Heilt 20-25 Trefferpunkte.
+Das macht die Karte nicht unspielbar. Allerdings kann der letzte Held eines Spielers nicht länger als sieben Tage ohne eine Stadt existieren, dann verliert er.
+Kartenstufe: Schwierigkeit der Karte
+&Werkzeuge
+Strg+E
+%s, Ihr habt Eure letzte Stadt verloren. Erobert Ihr binnen einer Woche keine neue, scheidet Ihr aus.
+Videoqualität
+Wollt Ihr diesen Helden wirklich entlassen?
+Ziel des Zaubers wählen
+Ungültiges Teleportziel
+Angriff auf %s (Schaden: %s, Tote: %s)
+Schuss auf %s (1 Schuss, Schaden: %s, Tote: %s)
+Mindestens ein Held kann sich noch bewegen. Wollt Ihr den Zug trotzdem beenden?
+Wollt Ihr das Spiel wirklich beenden?
+Eine Kreatur (%s) stirbt unter dem schrecklichen Blick von %s.
+Angriff: %s. Schaden: {%d}-{%d}. Trefferpunkte: {%d} / {%d}.
+Schießt ohne Entfernungsabzug. Ignoriert die gegnerische Verteidigung."
+"Alle Kreaturen schließen sich uns an ...
+Kein Zugriff auf das CD-ROM-Laufwerk. Ohne Heroes 2-CD könnt Ihr im Mehrspielermodus nur als Gast teilnehmen.
+Schuss auf %s (%d Schüsse, Schaden: %s, Tote: %s)
+"Zeit
+gesamt"
+"Basis-
+punkte"
+Spielstufe
+"Gesamt-
+Kartenstufe:
+Der Wind über dem verfluchten Boden raubt Euch die Kraft. Hier wirken nur Zauber der ersten Stufe.
+Heldentempo
+Gegnertempo
+Scrolltempo
+An freie Helden erinnern
+Schnellkampf
+Videountertitel
+Im Zauberbuch blättern
+Als Ihr Euch dem Manastrudel nähert, durchströmt Euch neue Energie. Ihr habt jetzt doppelt so viele Zauberpunkte wie gewöhnlich.
+Noch 1 Sekunde für Euren Zug.
+Noch 1 Minute für Euren Zug.
+Fehler beim Öffnen der Datei *.snd.
+Auf verfluchtem Boden wirken nur Zauber der ersten Stufe.
+Im Kartenordner fehlt die Datei ""[HotA] Tutorial.tut"". Ohne sie lässt sich das Tutorial nicht starten.
+Der verfluchte Boden entzieht allen Zaubern über der ersten Stufe ihre Kraft.
+"{Mitwirkende}
+Die Mitwirkenden an HotA und dem Originalspiel."
+"{Spielstufe: Bauer}
+Ihr beginnt mit einem großen Rohstoffvorteil. Der Computer spielt schwach.
+Punktewertung: 80%."
+"{Spielstufe: Springer}
+Ihr beginnt mit einem kleinen Rohstoffvorteil. Der Computer spielt recht gut.
+Punktewertung: 100%."
+"{Spielstufe: Turm}
+Beide Seiten beginnen mit gleich vielen Rohstoffen. Der Computer spielt so gut er kann.
+Punktewertung: 130%."
+"{Spielstufe: Dame}
+Ihr beginnt mit weniger Rohstoffen. Der Computer spielt so gut er kann.
+Punktewertung: 160%."
+"{Spielstufe: König}
+Ihr beginnt ohne Rohstoffe. Der Computer spielt so gut er kann.
+Punktewertung: 200%."
+Hier bestimmt Ihr die Schwierigkeit der Partie.
+Zeigt den Wertungsfaktor für die gewählte Spielstufe.
+Die Kartenstufe gibt an, wie schwer das Szenario ist: leicht, normal, schwer, für Experten oder unmöglich.
+Ihr könnt mit oder ohne Stadt beginnen. Zur Wahl stehen Zufall, Schloss, Schutzwall, Turm, Inferno, Necropolis, Dungeon, Burg, Festung, Konflux, Bucht, Fabrik und Bollwerk.
+Beginnt Ihr ohne Stadt, kann diese Wahl die Herkunft Eures ersten Helden bestimmen.
+Pro Heldenstufe steigt die Wirkung von Bogenschießen um 5%."
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 20% je 2 Heldenstufen (aufgerundet)."
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 20% je 3 Heldenstufen (aufgerundet)."
+Mit Navigation erhält der Held pro Stufe 5% mehr Bewegungspunkte auf See."
+Pro Heldenstufe steigt die Wirkung von Grundbesitz um 5%."
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 20% je 4 Heldenstufen (aufgerundet)."
+Angriff und Verteidigung steigen um 30% je 5 Heldenstufen (aufgerundet)."
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 20% je 6 Heldenstufen (aufgerundet)."
+Erhöht die zusätzlichen Trefferpunkte des Erste-Hilfe-Zelts pro Heldenstufe um 5%."
+Der Schaden gesegneter Truppen steigt um 10% je n Heldenstufen. Dabei ist n die Stufe der Zielkreatur."
+Zusätzliche Wirkung: +4 auf Stufe 1-2, +6 auf Stufe 3-4, +8 auf Stufe 5-6, +10 auf Stufe 7."
+Der Zauberschaden steigt um 10% je n Heldenstufen. Dabei ist n die Stufe der Zielkreatur."
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 20% je 5 Heldenstufen (aufgerundet)."
+Pro Heldenstufe steigt die Wirkung von Adlerauge um 5%."
+Zusätzliche Wirkung: +3 auf Stufe 1-4, +2 auf Stufe 5-6, +1 auf Stufe 7."
+Pro Heldenstufe steigt die Wirkung von Schmied um 5%."
+Pro Heldenstufe steigt die Wirkung von Resistenz um 5%."
+Pro Heldenstufe steigt die Wirkung von Logistik um 5%."
+Zusätzliche Wirkung: +20 auf Stufe 1-2, +16 auf Stufe 3-4, +12 auf Stufe 5-6, +8 auf Stufe 7."
+Die Wirkung steigt um 10% je (8 - n) Heldenstufen. Dabei ist n die Stufe der Zielkreatur."
+Pro Heldenstufe steigt die Wirkung von Intelligenz um 5%."
+Pro Heldenstufe steigt der Trefferpunktebonus des Erste-Hilfe-Zelts um 5%."
+Der Zauber erhöht das Glück stets um 3."
+"{Quecksilber}
+Die Wirkung steigt um 10% je n Heldenstufen. Dabei ist n die Stufe der Zielkreatur."
+Pro Heldenstufe steigt die Wirkung von Mystik um 5%."
+Der Zauberschaden steigt um 5% je n Heldenstufen. Dabei ist n die Stufe der Zielkreatur."
+Geschwindigkeit +1. Angriff und Verteidigung steigen um 10% je Heldenstufe (aufgerundet)."
+"{Schwefel}
+Zusätzliche Wirkung: +10 auf Stufe 1-2, +8 auf Stufe 3-4, +6 auf Stufe 5-6, +4 auf Stufe 7."
+Pro Heldenstufe steigt die Wirkung von Zauberei um 5%."
+Pro Heldenstufe steigt die Wirkung von Nekromantie um 5%."
+Die Wirkung steigt um 5% je n Heldenstufen. Dabei ist n die Stufe der Zielkreatur."
+"{Kristall}
+Pro Heldenstufe steigt die Wirkung von Offensive um 5%."
+"{Edelsteine}
++5 Angriff und +5 Verteidigung."
++3 Angriff, +2 Verteidigung und +5 Schaden."
++3 Angriff, +4 Verteidigung und +2 Schaden."
++12 Angriff."
+Feuerwände verursachen 25% mehr Schaden."
+Der magische Pfeil verursacht 50% mehr Schaden."
+Der Strahl senkt die Verteidigung um weitere 10 Punkte."
+Erhöht die Geschwindigkeit aller verbündeten Kreaturen um 2."
+Feuerzauber verursachen 50% mehr Schaden."
+Behemoths und Ur-Behemoths erhalten +10 auf Angriff, Verteidigung und Schaden."
+Schwarze Ritter und Schreckensritter erhalten +10 auf Angriff, Verteidigung und Schaden."
+Alle Drachen erhalten +10 auf Angriff und Verteidigung."
+Teufel und Erzteufel erhalten +1 Geschwindigkeit sowie +10 Angriff und Verteidigung."
+"{Hilfe}
+Haltet die rechte Maustaste über einem Element gedrückt, um eine Erklärung zu erhalten.
+Über die Schaltfläche für Tutorialhinweise oben rechts könnt Ihr alle bisherigen Hinweise erneut lesen.
+"{Auftragsbuch}
+Das Auftragsbuch zeigt Euch alle laufenden Aufträge auf der Abenteuerkarte. Öffnet es mit der Schaltfläche in der rechten Leiste.
+"{Systemoptionen}
+Klickt rechts auf das Computersymbol, um die Systemoptionen zu öffnen. Hier könnt Ihr Einstellungen ändern, speichern, laden und das Spiel beenden.
+"{Niederlage}
+Wählt im Hauptmenü ""Spiel laden"" und dann ""Tutorial"". AUTOSAVE bringt Euch an das Ende des vorigen Zuges. Ihr könnt auch einen eigenen Spielstand laden.
+Wählt im Hauptmenü ""Spiel laden"" und dann ""Tutorial"". AUTOSAVE bringt Euch an das Ende des vorigen Zuges. Ihr könnt auch einen eigenen Spielstand laden. Ist die entsprechende HD-Option aktiv, könnt Ihr mit BATTLE den Stand vor dem Kampf laden.
+"{Helden wechseln}
+Rechts seht Ihr die Porträts Eurer Helden. Der grüne Balken links am Bild zeigt die übrigen Bewegungspunkte an. Ein goldener Rahmen kennzeichnet den gewählten Helden.
+Klickt auf ein anderes Porträt oder auf ""Nächster Held"", um zu wechseln.
+"{Missionsziel}
+Findet den Gral! Dieses mächtige Artefakt wird Eurem Reich unermesslichen Reichtum bringen. Gerüchten zufolge liegt er irgendwo in diesen Landen vergraben. Wo genau, weiß niemand. Euer Held Lord Haart ist bereit zum Aufbruch.
+"{Auf der Karte reisen}
+Auf der Abenteuerkarte führt Ihr Eure Helden durch die Welt. Euer Held ist bereits ausgewählt. Sein Bild rechts ist hervorgehoben. Unten rechts seht Ihr seine Werte.
+Über einem erreichbaren Ziel verwandelt sich der Mauszeiger in ein Pferd. Klickt mit der linken Maustaste auf das Ziel, um den Weg mit Pfeilen zu markieren. Klickt erneut auf das Ziel, um aufzubrechen.
+"{Objekte besuchen}
+Über einem Ort, den Euer Held besuchen kann, zeigt der Mauszeiger ein steigendes Pferd. Klickt mit der linken Maustaste darauf, um den Helden dorthin zu schicken.
+Nehmt die nahen Minen und das Sägewerk ein. Besucht danach Eure Stadt. Zielt dazu wie im Bild auf den Eingang zwischen den beiden Fahnen.
+"{Helden auswählen}
+Ihr habt neben den Stadteingang geklickt und damit die Stadt ausgewählt. Unten rechts werden jetzt ihre Daten angezeigt.
+Um weiterzureisen, wählt Euren Helden mit einem Linksklick auf sein Porträt in der rechten Leiste aus.
+"{Held in der Garnison}
+Euer Held ist jetzt Teil der Garnison und bleibt in der Stadt. So bringt Ihr ihn zurück auf die Abenteuerkarte.
+1. Öffnet die Stadt mit einem Doppelklick.
+2. Klickt unten auf das Porträt des Helden.
+3. Klickt in der unteren Reihe auf das Feld direkt unter seinem Porträt.
+"{Zug beenden}
+Das Spiel verläuft in Zügen. Eure Helden können pro Tag nur eine bestimmte Strecke zurücklegen. Die Bewegungspunkte sind aufgebraucht.
+Klickt rechts auf die Sanduhr, um Euren Zug zu beenden und den nächsten Tag zu beginnen.
+"{Stadt und Bauvorhaben}
+In der Stadt könnt Ihr Truppen anwerben, Zauber lernen und Handel treiben. Klickt dazu auf das jeweilige Gebäude. Über den Haken unten rechts verlasst Ihr die Stadt.
+Pro Stadt und Tag dürft Ihr ein Gebäude errichten. Klickt auf das Verwaltungsgebäude und wählt ein verfügbares Bauwerk aus.
+Ihr braucht einen Greifenturm, um Greife anzuwerben. Baut zuerst ein Fort. Es ist die Voraussetzung für den Turm.
+"{Truppen anwerben}
+In den beiden unteren Reihen des Baumenüs findet Ihr Kreaturenbehausungen. Ihr habt gerade den Greifenturm errichtet. Klickt in der Stadt auf den neuen Turm, um Greife anzuwerben. Ihr könnt auch das Fort öffnen und dort auf das Bild der Greife klicken.
+"{Stadtgarnison}
+Neue Truppen kommen in die Garnison. Ihr seht sie unten am Bildschirm in der oberen der beiden Reihen. Um die Greife oder andere Kreaturen zu übernehmen, muss Euer Held die Stadt besuchen.
+Der Held und seine Armee erscheinen in der unteren Reihe. Klickt zuerst auf die Truppe und dann auf das Zielfeld. Gleichartige Kreaturen lassen sich zu einer Truppe vereinen.
+"{Tägliche Bauvorhaben}
+Baut Eure Stadt möglichst jeden Tag aus. Euer Held muss dafür nicht anwesend sein.
+Doppelklickt ganz rechts auf das Stadtsymbol, um die Stadt zu öffnen.
+"{Besuchbare Felder}
+Bei manchen Objekten befindet sich der Zugang am linken oder rechten Rand. Bewegt den Mauszeiger über das Objekt und achtet auf das steigende Pferd.
+"{Greifenturm}
+Ihr seid am Greifenturm vorbeigezogen. Nehmt diese Behausung ein, um Greife anzuwerben und Eure Armee zu verstärken.
+"{Unterwelt}
+Durch das Tor seid Ihr in die Unterwelt gelangt. Die Abenteuerkarte kann 2 Ebenen haben, die Oberfläche und die Unterwelt. Mit der Schaltfläche rechts wechselt Ihr zwischen beiden.
+"{Kampfbildschirm}
+Die Angreifer stehen links, die Verteidiger rechts. In jeder Runde kommen die Truppen der Reihe nach zum Zug. Die aktive Truppe ist hervorgehoben.
+Klickt mit der linken Maustaste auf ein erreichbares Feld oder einen Gegner. Zielt beim Angriff auf das Feld zu Füßen der Kreatur.
+Haltet die rechte Maustaste gedrückt, um weitere Informationen zu erhalten.
+"{Werften und Schiffe}
+Euer Weg führt über das Wasser. In der Werft könnt Ihr für wenig Geld ein Schiff kaufen.
+Kauft das Schiff und setzt zum Ostufer über. Denkt daran, dass sowohl das Einsteigen als auch das Aussteigen alle übrigen Bewegungspunkte des Helden verbraucht.
+"{Puzzlekarte}
+Der Obelisk hat die Hälfte der Puzzlekarte enthüllt. Sie zeigt, wo der Gral liegt. Sucht und besucht einen zweiten Obelisken, um die übrige Hälfte aufzudecken.
+Mit der Schaltfläche rechts könnt Ihr die Puzzlekarte ansehen.
+"{Einen Helden anwerben}
+Späher haben nördlich der Stadt auf verfluchtem Boden einen zweiten Obelisken entdeckt. Untote bewachen ihn.
+Lord Haart bräuchte mehrere Tage für den Rückweg. Baut in der Stadt eine Taverne und werbt einen zweiten Helden an. Gebt ihm eine Armee mit, damit er die Wächter besiegen kann.
+"{Wöchentlicher Zuwachs}
+Eine neue Woche hat begonnen. In Städten und anderen Behausungen könnt Ihr wieder Kreaturen anwerben. Die übrigen Kreaturen der Vorwoche warten ebenfalls noch auf Euch.
+"{Nach dem Gral graben}
+Die Puzzlekarte ist vollständig! Der Gral liegt direkt vor der Stadt vergraben. Schickt Euren Helden auf das markierte Feld.
+Das Graben dauert einen ganzen Tag und erfordert alle Bewegungspunkte. Beendet nach der Ankunft Euren Zug. Klickt am nächsten Tag rechts auf die Schaltfläche zum Graben.
+"{Das Gralsgebäude errichten}
+Bringt den Helden mit dem Gral in die Stadt. Klickt auf das Verwaltungsgebäude, als wolltet Ihr das Baumenü öffnen. Ihr werdet gefragt, ob Ihr das Gralsgebäude errichten möchtet.
+"{Wie geht es weiter?}
+Glückwunsch! Ihr habt das Tutorial abgeschlossen. Versucht Euch nun an einer einfachen Karte wie {Schlüssel zum Sieg} oder {Der zweite Schlüssel zum Sieg}.
+Wählt im Hauptmenü ""Neues Spiel"", dann ""Einzelspieler"" und ""Verfügbare Szenarien"". Wählt links eine Karte und als Schwierigkeitsgrad den Bauern oder den Springer.
+Zeigt alle Rohstoffe. Bis zum Ende des Zuges könnt Ihr die Angaben auf der Weltkarte abrufen.
+Zeigt alle Rohstoffe und Minen. Bis zum Ende des Zuges könnt Ihr die Angaben auf der Weltkarte abrufen.
+Zeigt alle Rohstoffe und Minen sowie das gesamte Gelände. Bis zum Ende des Zuges könnt Ihr die Angaben auf der Weltkarte abrufen.
+Zeigt alle freien Artefakte. Bis zum Ende des Zuges könnt Ihr die Angaben auf der Weltkarte abrufen.
+Zeigt alle freien Artefakte und feindlichen Helden. Bis zum Ende des Zuges könnt Ihr die Angaben auf der Weltkarte abrufen.
+Zeigt alle freien Artefakte, feindlichen Helden und alle Städte. Bis zum Ende des Zuges könnt Ihr die Angaben auf der Weltkarte abrufen.
+Errichtet am gewählten Ort eine 3 Felder breite Feuerwand für 2 Runden. Wer sie durchquert, erleidet (Zauberkraft x 15 + 20) Schaden.
+Errichtet am gewählten Ort eine 3 Felder breite Feuerwand für 2 Runden. Wer sie durchquert, erleidet (Zauberkraft x 15 + 50) Schaden.
+Senkt die Geschwindigkeit der gewählten feindlichen Einheit auf den alten Wert x 0,75. Hebt Eile auf. Die Dauer in Runden entspricht der Zauberkraft.
+Erhöht die Angriffsstärke der gewählten befreundeten Einheit gegen Drachen, Behemoths, Hydras, Feuervögel, Seeschlangen, Couatl, Dreadnoughts, Jötune, Teufel, Engel und Titanen um 8. Der Zauber ist für eine Anzahl von Runden in Höhe der Zauberkraft des Helden aktiv.
+Ruft (Zauberkraft x 2,5) Feuerwesen an eine zufällige Stelle Eures Schlachtfeldrands. Sie dienen Euch bis zum Ende des Kampfes.
+Ruft (Zauberkraft x 3) Feuerwesen an eine zufällige Stelle Eures Schlachtfeldrands. Sie dienen Euch bis zum Ende des Kampfes.
+Ruft (Zauberkraft x 2,5) Erdwesen an eine zufällige Stelle Eures Schlachtfeldrands. Sie dienen Euch bis zum Ende des Kampfes.
+Ruft (Zauberkraft x 3) Erdwesen an eine zufällige Stelle Eures Schlachtfeldrands. Sie dienen Euch bis zum Ende des Kampfes.
+Steinblick
+Fesseln
+Krankheit
+Lähmung
+Altern
+Todeswolke
+Gute Zauber bannen
+Todesblick
+Säureatem
+Senkt die Bewegungskosten in schwierigem Gelände um 25% auf mindestens 95%."
+Senkt die Bewegungskosten in schwierigem Gelände um 50% auf mindestens 90%."
+Senkt die Bewegungskosten in schwierigem Gelände um 75% auf mindestens 85%."
+Verdoppelt die Bewegungspunkte des Helden auf See."
+Der Held regeneriert täglich 10% seiner maximalen Zauberpunkte, mindestens jedoch 5."
+Der Held regeneriert täglich 20% seiner maximalen Zauberpunkte, mindestens jedoch 10."
+Der Held regeneriert täglich 30% seiner maximalen Zauberpunkte, mindestens jedoch 15."
+Ihr steuert das Katapult. Es trifft Befestigungen mit höherer Wahrscheinlichkeit. Ein einzelner Angriff kostet höchstens 40% der Trefferpunkte."
+Ihr steuert das Katapult. Es schießt zweimal und trifft Befestigungen mit höherer Wahrscheinlichkeit. Ein einzelner Angriff kostet höchstens 40% der Trefferpunkte."
+Ihr steuert das Katapult. Es schießt zweimal, trifft Befestigungen sicher und verursacht maximalen Schaden. Ein einzelner Angriff kostet höchstens 40% der Trefferpunkte."
+Im Kampf seht Ihr Zauber der Stufen 1-3 des Gegners. Zu Beginn beträgt die Lernchance 30% für Zauber der Stufen 1-3 und beim Einsatz durch den Gegner 100%. Hebt eine Stufe des gegnerischen Adlerauges auf."
+Im Kampf seht Ihr Zauber der Stufen 1-4 des Gegners. Zu Beginn beträgt die Lernchance 40% für Zauber der Stufen 1-4 und beim Einsatz durch den Gegner 100%. Hebt zwei Stufen des gegnerischen Adlerauges auf."
+Im Kampf seht Ihr alle Zauber des Gegners. Zu Beginn beträgt die Lernchance 50% für alle Zauber und beim Einsatz durch den Gegner 100%. Hebt alle Stufen des gegnerischen Adlerauges auf."
+Vor dem Kampf könnt Ihr Eure Truppen in den ersten 3 Reihen aufstellen. Hebt eine Stufe der gegnerischen Taktik auf."
+Vor dem Kampf könnt Ihr Eure Truppen in den ersten 5 Reihen aufstellen. Hebt zwei Stufen der gegnerischen Taktik auf."
+Vor dem Kampf könnt Ihr Eure Truppen in den ersten 7 Reihen aufstellen. Hebt alle Stufen der gegnerischen Taktik auf."
+Ihr steuert Balliste, Türme und Kanone. Die Balliste hat eine Chance von 50% auf +100% Grundschaden. Die Kanone trifft Befestigungen häufiger. Balliste und Kanone verlieren je Angriff höchstens 40% ihrer Trefferpunkte."
+Ihr steuert Balliste, Türme und Kanone. Die Balliste schießt zweimal mit 75% Chance auf +100% Grundschaden. Die Kanone trifft Befestigungen häufiger und verursacht +100% Grundschaden an Kreaturen. Balliste und Kanone verlieren je Angriff höchstens 40% ihrer Trefferpunkte."
+Ihr steuert Balliste, Türme und Kanone. Die Balliste schießt zweimal mit +100% Grundschaden. Die Kanone trifft Befestigungen sicher mit maximalem Schaden und verursacht +200% Grundschaden an Kreaturen. Balliste und Kanone verlieren je Angriff höchstens 40% ihrer Trefferpunkte."
+Der Held erhält 20% mehr Erfahrung und steigt beim Erlernen dieser Fähigkeit um eine Stufe auf."
+Der Held erhält 40% mehr Erfahrung und steigt beim Verbessern dieser Fähigkeit um eine Stufe auf."
+Der Held erhält 60% mehr Erfahrung und steigt beim Verbessern dieser Fähigkeit um eine Stufe auf."
+Feindliche Truppen fügen Euren Truppen 5% weniger Schaden zu."
+Feindliche Truppen fügen Euren Truppen 10% weniger Schaden zu."
+Feindliche Truppen fügen Euren Truppen 15% weniger Schaden zu."
+Die Zauber des Helden verursachen im Kampf 10% mehr Schaden."
+Die Zauber des Helden verursachen im Kampf 20% mehr Schaden."
+Die Zauber des Helden verursachen im Kampf 30% mehr Schaden."
+Die Chance, einem feindlichen Zauber zu widerstehen, steigt um 5%."
+Die Chance, einem feindlichen Zauber zu widerstehen, steigt um 10%."
+Die Chance, einem feindlichen Zauber zu widerstehen, steigt um 20%."
+Ihr steuert das Erste-Hilfe-Zelt. Es heilt bei der ersten Kreatur eines Trupps 40-50 Schadenspunkte und verleiht allen Verbündeten +5% Trefferpunkte. Ein einzelner Angriff kostet höchstens 40% der Trefferpunkte."
+Ihr steuert das Erste-Hilfe-Zelt. Es heilt bei der ersten Kreatur eines Trupps 60-75 Schadenspunkte und verleiht allen Verbündeten +10% Trefferpunkte. Ein einzelner Angriff kostet höchstens 40% der Trefferpunkte."
+Ihr steuert das Erste-Hilfe-Zelt. Es heilt bei der ersten Kreatur eines Trupps 80-100 Schadenspunkte und verleiht allen Verbündeten +15% Trefferpunkte. Ein einzelner Angriff kostet höchstens 40% der Trefferpunkte."
+(+1 Moral bis zum nächsten Kampf und +400 Bewegungspunkte für einen Tag)
+(+1 Glück und Moral bis zum nächsten Kampf und +400 Bewegungspunkte für einen Tag)
+(+1 Glück und/oder +1 Moral bis zum nächsten Kampf)
+(+1 Moral bis zum nächsten Kampf und +800 Bewegungspunkte für einen Tag)
