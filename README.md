@@ -42,8 +42,10 @@ Dank an die **HotA Crew**, das **HD-Mod-Team**, **heroesiiifan** und die deutsch
 
 *Unofficial German translation and AI voice acting for Heroes of Might and Magic III Complete, Armageddon’s Blade and Horn of the Abyss 1.8.1. Includes campaign and standalone map patches. Requires your own game files.*
 
-## ⚔️ Die königliche Kaffeekasse
+## 🍺 Die Taverne
 
-Auch die tapfersten Helden brauchen gelegentlich eine Rast. Wenn Ihr dazu beitragen möchtet, dass Erathia auch weiterhin Deutsch spricht, freut sich der königliche Übersetzer über einen Kaffee.
+Holz, Erz, Quecksilber, Schwefel, Kristalle, Edelsteine und Gold sind reichlich vorhanden. Lediglich der Kaffee wird langsam knapp.
 
-[☕ Die Schatzkammer füllen](https://ko-fi.com/saryx22)
+Wenn Ihr dazu beitragen möchtet, dass Erathia auch weiterhin Deutsch spricht, freue ich mich über ein paar Goldstücke.
+
+[☕ Die Kaffeekasse auffüllen](https://ko-fi.com/saryx22)
