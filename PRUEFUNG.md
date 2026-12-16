@@ -1,5 +1,13 @@
 # Prüfung des Ein-Datei-Setups
 
+## Nachprüfung zu 1.0.3
+
+- Die Offline-Installation und die vollständige Installation mit lokal vorliegendem Spracharchiv wurden getrennt geprüft. Der automatische Abruf des Spracharchivs wurde für diese Version nicht erneut getestet.
+- In beiden Varianten wurde 1.0.2 mit dem neuen Setup zurückgesetzt und anschließend 1.0.3 installiert. Die 273 geprüften Dateien stimmten jeweils mit einer Neuinstallation von 1.0.3 überein. Nach der Wiederherstellung stimmten alle 273 Prüfsummen wieder mit der englischen Ausgangsfassung überein.
+- Das Setup lehnte eine doppelte Installation und die Wiederherstellung über einer nachträglich veränderten Datei ab.
+- Der Vergleich der entpackten Inhalte mit 1.0.2 ergab nur die vorgesehenen Schriftänderungen und acht geänderte Kreaturennamen in Einzahl und Mehrzahl. Karten, Ton und Spielwerte blieben gleich.
+- Die Sichtprüfung in der persönlichen Spielkopie beschränkte sich auf den Spielanfang. Ein vollständiger Spieldurchlauf steht aus.
+
 ## Nachprüfung zu 1.0.2
 
 - Die vollständige Installation mit lokalem Spracharchiv und die Offline-Variante wurden getrennt installiert und wieder zurückgesetzt. Alle 273 erfassten Eingabedateien hatten danach wieder die ursprünglichen Prüfsummen. Eine doppelte Installation und die Wiederherstellung über einer veränderten Datei wurden abgewiesen.

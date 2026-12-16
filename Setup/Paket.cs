@@ -14,7 +14,7 @@ using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
 static class Paket {
- const string Titel="Erathia spricht Deutsch  •  1.0.2", Stand="1.0.2", Asset="ESD-1.0.2-Setup.exe";
+ const string Titel="Erathia spricht Deutsch  •  1.0.3", Stand="1.0.3", Asset="ESD-1.0.3-Setup.exe";
  const string Quelle="https://github.com/heroesiiifan/HoMM3-German/releases/download/v1.10.3/HoMM3DE_RELEASE.7z";
  const string Releases="https://github.com/Saryx22/heroes3-hota-deutsch/releases/latest";
  const string PaketHash="e0eb968d32d193614849dd8e3e22db7b7a627673f1cff7d0f510f746e43e40d7";
@@ -42,7 +42,7 @@ static class Paket {
  static void Unpack(){
   status("ESD-Daten prüfen ...");
   using(var s=Assembly.GetExecutingAssembly().GetManifestResourceStream("Inhalt")){
-   Check(Hash(s)=="e87f701720f5447bc7a367c13e15123c76b5b3b9899240252cc894d3c486d0b8","ESD ist beschädigt. Bitte erneut herunterladen.");s.Position=0;
+   Check(Hash(s)=="c76284e0bcac12c7019a7122278f57b077be5df5ed4e50cd646fa15ad88d5a2e","ESD ist beschädigt. Bitte erneut herunterladen.");s.Position=0;
    using(var zip=new ZipArchive(s,ZipArchiveMode.Read)){
     foreach(var e in zip.Entries){
      string p=At(Path.Combine(temp,"D"),e.FullName);Directory.CreateDirectory(Path.GetDirectoryName(p));e.ExtractToFile(p);
@@ -51,7 +51,7 @@ static class Paket {
   }
  }
  static WebClient Client(){
-  var c=new WebClient();c.Headers["User-Agent"]="Erathia-spricht-Deutsch/1.0.2";return c;
+  var c=new WebClient();c.Headers["User-Agent"]="Erathia-spricht-Deutsch/1.0.3";return c;
  }
  static string Online(){
   using(var c=Client()){
@@ -314,6 +314,15 @@ static class Paket {
   status("Zauber, Hinweise und Spielbegriffe prüfen ...");
   if(plus){using(var z=ZipFile.OpenRead(hd))TexteEinsetzen(Rows("WortePlus.tsv"),z);}
   else TexteEinsetzen(Rows("Worte.tsv"),null);
+  status("Kreaturennamen und Heldenschrift anpassen ...");
+  var layout=Rows(plus?"SchriftPlus.tsv":"Schrift.tsv");
+  TexteEinsetzen(layout,null);
+  var entry=layout.Single(x=>x[0]=="P");
+  string path=At(stage,entry[1]);
+  CheckHash(path,entry[2]);
+  var updated=Edit(File.ReadAllBytes(path),layout.Where(x=>x[0]=="T"),null);
+  Check(Hash(updated)==entry[3],"Prüfung der Kreaturennamen fehlgeschlagen.");
+  File.WriteAllBytes(path,updated);
   status("Sprachlautstärke auf die Szenen abstimmen ...");
   Ton.Mischen(Path.Combine(stage,"Data"),Ordner("Pegel.tsv"),plus);
  }

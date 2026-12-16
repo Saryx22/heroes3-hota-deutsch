@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.0.3 · Lesbare Heldenwerte und Kreaturennamen
+
+- Im Heldenfenster passen „Verteidigung“ und „Zauberkraft“ durch etwas schmalere Buchstaben in die Zeile. „Zauberpunkte“ und die Fertigkeit „Zauberei“ behalten ihre Bezeichnungen.
+- In der Stadtvorschau können acht Namen am Bindestrich umbrechen. Das betrifft Bogen-Schütze, Schwert-Kämpfer, Dendroiden-Wache, Grotten-Teufel, Knochen-Drache, Echsen-Mensch, Schlangen-Fliege und Revolver-Held, jeweils in Einzahl und Mehrzahl.
+- Die Änderungen gelten mit und ohne klassisches Sprachpaket. Andere Fenster verwenden teilweise dieselben Schriften und Namen. Spielwerte, Karten und Ton bleiben gegenüber 1.0.2 unverändert.
+
 ## 1.0.2 · Catherines Vorstoß
 
 In „Catherines Vorstoß“, der ersten Mission von Armageddon’s Blade, wurden 44 Textfelder überarbeitet. Catherine wird durchgehend mit „Ihr“ angesprochen. Roland schreibt ihr in seinen Briefen mit „du“. Die Elitetruppe der Kreeganer heißt jetzt „Faust der unheiligen Macht“. Der Ereignistitel „Der Bot kehrt zurück“ wurde zu „Der Bote kehrt zurück“ korrigiert.

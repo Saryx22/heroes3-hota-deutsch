@@ -2,9 +2,11 @@
 
 Einstiegspunkt ist Paket.cs. Die übrigen C#-Dateien enthalten die einzelnen Installationsschritte. Die in der veröffentlichten EXE eingebetteten Übersetzungsdaten und synthetischen Aufnahmen heißen Inhalt. Um die Daten für einen lokalen Neubau zu übernehmen, legt die geprüfte EXE in diesen Ordner. Führt in Windows PowerShell die folgenden Befehle aus.
 
+Die Schriftanpassungen und die Trennstellen der Kreaturennamen stehen in `Schrift.tsv` für die Offline-Installation und in `SchriftPlus.tsv` für die Installation mit dem klassischen Sprachpaket. Beide Dateien enthalten die Änderungen für die jeweilige Ausgangsfassung.
+
 ~~~powershell
-$exe = Get-Item -LiteralPath .\ESD-1.0.2-Setup.exe
-if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "cb7ff207ef7068f81aeef62dc324e65e900770ddd76e7f750fff5ad32bba83f6") { throw "Andere EXE" }
+$exe = Get-Item -LiteralPath .\ESD-1.0.3-Setup.exe
+if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "1cf3ef38c15e0e07ca2eedaa333357b45334ca8fe31e9bff178b12eeb2857c57") { throw "Andere EXE" }
 $assembly = [Reflection.Assembly]::Load([IO.File]::ReadAllBytes($exe.FullName))
 $resource = $assembly.GetManifestResourceStream("Inhalt")
 $target = [IO.File]::Open((Join-Path $PWD 'Inhalt.zip'), [IO.FileMode]::CreateNew)
