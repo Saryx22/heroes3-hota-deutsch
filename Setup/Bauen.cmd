@@ -1,6 +1,6 @@
 @echo off
 pushd "%~dp0" || exit /b 1
-"%SystemRoot%\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /platform:x64 /optimize+ /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll /resource:Inhalt.zip,Inhalt /out:Erathia.exe Paket.cs Alt.cs Texte.cs Stimmen.cs Szenarien.cs Klinge.cs Klassik.cs Hota.cs
+"%SystemRoot%\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /platform:x64 /optimize+ /r:System.Windows.Forms.dll /r:System.Drawing.dll /r:System.IO.Compression.dll /r:System.IO.Compression.FileSystem.dll /resource:Inhalt.zip,Inhalt /out:Erathia.exe Paket.cs Alt.cs Texte.cs Stimmen.cs Szenarien.cs Klinge.cs Klassik.cs Hota.cs Ton.cs
 set "status=%errorlevel%"
 popd
 exit /b %status%

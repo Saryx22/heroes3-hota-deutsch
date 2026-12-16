@@ -14,7 +14,7 @@ using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
 static class Paket {
- const string Titel="Erathia spricht Deutsch  •  1.0.0", Stand="1.0.0", Asset="ESD-1.0.0-Setup.exe";
+ const string Titel="Erathia spricht Deutsch  •  1.0.1", Stand="1.0.1", Asset="ESD-1.0.1-Setup.exe";
  const string Quelle="https://github.com/heroesiiifan/HoMM3-German/releases/download/v1.10.3/HoMM3DE_RELEASE.7z";
  const string Releases="https://github.com/Saryx22/heroes3-hota-deutsch/releases/latest";
  const string PaketHash="e0eb968d32d193614849dd8e3e22db7b7a627673f1cff7d0f510f746e43e40d7";
@@ -42,7 +42,7 @@ static class Paket {
  static void Unpack(){
   status("ESD-Daten prüfen ...");
   using(var s=Assembly.GetExecutingAssembly().GetManifestResourceStream("Inhalt")){
-   Check(Hash(s)=="78b38f732c896cf401810f5fe7d977b68d7b614583b668b498e76dabe4a73498","ESD ist beschädigt. Bitte erneut herunterladen.");s.Position=0;
+   Check(Hash(s)=="45c106d31c9f5848b8d95cdac1a1d0568a54a60fe8c3c5e14ea879cad6d9d923","ESD ist beschädigt. Bitte erneut herunterladen.");s.Position=0;
    using(var zip=new ZipArchive(s,ZipArchiveMode.Read)){
     foreach(var e in zip.Entries){
      string p=At(Path.Combine(temp,"D"),e.FullName);Directory.CreateDirectory(Path.GetDirectoryName(p));e.ExtractToFile(p);
@@ -51,7 +51,7 @@ static class Paket {
   }
  }
  static WebClient Client(){
-  var c=new WebClient();c.Headers["User-Agent"]="Erathia-spricht-Deutsch/1.0.0";return c;
+  var c=new WebClient();c.Headers["User-Agent"]="Erathia-spricht-Deutsch/1.0.1";return c;
  }
  static string Online(){
   using(var c=Client()){
@@ -59,6 +59,7 @@ static class Paket {
    var m=Regex.Match(json,"\"tag_name\"\\s*:\\s*\"v?([0-9.]+)\"");
    Check(m.Success,"Die Versionsnummer ist nicht verfügbar.");
    var v=new Version(m.Groups[1].Value);
+   if(v<new Version(Stand))return "Diese Version ist neuer als die letzte GitHub-Veröffentlichung.";
    if(v>new Version(Stand))return "ESD "+v+" ist verfügbar.";
    var asset=Regex.Match(json,"\"name\"\\s*:\\s*\""+Regex.Escape(Asset)+"\"[^{}]*",RegexOptions.Singleline);
    var dig=Regex.Match(json,"\"name\"\\s*:\\s*\""+Regex.Escape(Asset)+"\".*?\"digest\"\\s*:\\s*\"sha256:([a-f0-9]{64})\"",RegexOptions.Singleline);
@@ -164,10 +165,61 @@ static class Paket {
    using(var t=new GZipStream(File.Create(path),CompressionMode.Compress))t.Write(b,0,b.Length);
   }
  }
+ static byte[] Block(byte[] data,int pos,int size){
+  return Read(new GZipStream(new MemoryStream(data,pos,size,false),CompressionMode.Decompress));
+ }
+ static byte[] PackBlock(byte[] data){
+  using(var m=new MemoryStream()){
+   using(var z=new GZipStream(m,CompressionMode.Compress,true))z.Write(data,0,data.Length);
+   return m.ToArray();
+  }
+ }
+ // Keep map data and campaign settings from the English installation.
+ // Only length-prefixed text fields come from the verified language archive.
+ static byte[] Kampagne(string[] entry,byte[] original,byte[] language){
+  var index=Rows("Kampagnenimport.tsv").Where(r=>r[0]==entry[1]&&r[1]==entry[2]);
+  int a=0,b=0,j=0;
+  string error="Kampagnendaten stimmen nicht überein. "+entry[2];
+  byte[] header=null;
+  var maps=new List<byte[]>();
+  foreach(var row in index){
+   Check(int.Parse(row[2])==j++,error);
+   int n=int.Parse(row[3]),m=int.Parse(row[4]);
+   var src=Block(original,a,n);a+=n;
+   var de=Block(language,b,m);b+=m;
+   Check(Hash(src)==row[5],error);
+   byte[] output;
+   using(var buf=new MemoryStream()){
+    int pos=0;
+    foreach(var item in row[8].Split(new[]{' '},StringSplitOptions.RemoveEmptyEntries)){
+     var edit=item.Split(',').Select(int.Parse).ToArray();
+     int start=edit[0],count=edit[1],offset=edit[2],size=4+Num(de,offset);
+     Check(start>=pos&&count==4+Num(src,start)&&count>=4&&size>=4,error);
+     buf.Write(src,pos,start-pos);buf.Write(de,offset,size);pos=start+count;
+    }
+    buf.Write(src,pos,src.Length-pos);output=buf.ToArray();
+   }
+   Check(Hash(output)==row[6],error);
+   if(header==null){header=output;continue;}
+   int slot=int.Parse(row[7]);
+   Check(Num(header,slot)==n&&String.Equals(Encoding.ASCII.GetString(header,slot-4,4),".h3m",StringComparison.OrdinalIgnoreCase),error);
+   var compressed=PackBlock(output);
+   Put(header,slot,compressed.Length);maps.Add(compressed);
+  }
+  Check(a==original.Length&&b==language.Length&&maps.Count>0,error);
+  using(var result=new MemoryStream()){
+   var data=PackBlock(header);result.Write(data,0,data.Length);
+   foreach(var map in maps)result.Write(map,0,map.Length);
+   return result.ToArray();
+  }
+ }
+
+
  static byte[] Import(string[] row,byte[] source,byte[] archive,int p){
-  if(row[0]=="L")return source;
+  if(row[0]=="L"&&!row[2].EndsWith(".h3c",StringComparison.OrdinalIgnoreCase))return source;
   int off=Num(archive,p+16),len=Num(archive,p+20),packed=Num(archive,p+28);
   byte[] b=packed==0?Read(new MemoryStream(archive,off,len)):Read(new DeflateStream(new MemoryStream(archive,off+2,packed-6),CompressionMode.Decompress));
+  if(row[0]=="L")return Kampagne(row,b,source);
   Check(Hash(b)==row[4],row[2]);
   using(var m=new MemoryStream()){
    int last=0;
@@ -184,6 +236,24 @@ static class Paket {
   }
  }
 
+ static void TexteEinsetzen(string[][] phase,ZipArchive z){
+   string file;byte[] b;
+   foreach(var group in phase.Where(x=>x[0]=="L"||x[0]=="I").GroupBy(x=>x[1])){
+    file=At(stage,group.Key);b=File.ReadAllBytes(file);
+    var wanted=group.ToDictionary(x=>x[2],x=>x,StringComparer.OrdinalIgnoreCase);
+    using(var m=new MemoryStream()){
+     m.Write(b,0,b.Length);
+     for(int p=92;p<92+Num(b,8)*32;p+=32){
+      string n=Encoding.ASCII.GetString(b,p,16).Split('\0')[0];string[] src;
+      if(!wanted.TryGetValue(n,out src))continue;
+      byte[] t=Import(src,src[3]=="-"?null:Read(z.GetEntry(src[3]).Open()),b,p);Put(b,p+16,(int)m.Position);Put(b,p+20,t.Length);Put(b,p+28,0);
+      m.Write(t,0,t.Length);wanted.Remove(n);
+     }
+     Check(wanted.Count==0,"Fehlender Kampagneneintrag.");
+     m.Position=0;m.Write(b,0,92+Num(b,8)*32);File.WriteAllBytes(file,m.ToArray());
+    }
+   }
+ }
  static void Extras(string hd){
   var rows=Rows("Extra.tsv").Concat(Rows("Felder.tsv").Where(r=>r[0]=="I")).ToArray();
   var add=Rows("Zusatz.tsv");var h=add.Single(x=>x[0]=="P");
@@ -193,22 +263,7 @@ static class Paket {
   Check(Hash(b)==h[3],"Heldenprüfung fehlgeschlagen.");File.WriteAllBytes(file,b);
   using(var z=ZipFile.OpenRead(hd)){
    status("Klassische Kampagnen und deutsche Spieltexte ergänzen ...");
-   foreach(var phase in new[]{rows,Rows("Nachtrag.tsv")})
-   foreach(var group in phase.Where(x=>x[0]=="L"||x[0]=="I").GroupBy(x=>x[1])){
-    file=At(stage,group.Key);b=File.ReadAllBytes(file);
-    var wanted=group.ToDictionary(x=>x[2],x=>x,StringComparer.OrdinalIgnoreCase);
-    using(var m=new MemoryStream()){
-     m.Write(b,0,b.Length);
-     for(int p=92;p<92+Num(b,8)*32;p+=32){
-      string n=Encoding.ASCII.GetString(b,p,16).Split('\0')[0];string[] src;
-      if(!wanted.TryGetValue(n,out src))continue;
-      byte[] t=Import(src,Read(z.GetEntry(src[3]).Open()),b,p);Put(b,p+16,(int)m.Position);Put(b,p+20,t.Length);Put(b,p+28,0);
-      m.Write(t,0,t.Length);wanted.Remove(n);
-     }
-     Check(wanted.Count==0,"Fehlender Kampagneneintrag.");
-     m.Position=0;m.Write(b,0,92+Num(b,8)*32);File.WriteAllBytes(file,m.ToArray());
-    }
-   }
+   TexteEinsetzen(rows,z);TexteEinsetzen(Rows("Nachtrag.tsv"),z);
    status("68 klassische Sprachaufnahmen zuordnen ...");
    file=At(stage,"Data/Heroes3.snd");b=File.ReadAllBytes(file);
    var voices=rows.Where(x=>x[0]=="W").ToDictionary(x=>x[1],x=>x[2],StringComparer.OrdinalIgnoreCase);
@@ -256,6 +311,11 @@ static class Paket {
   Step(Klassik.Zusatz.Run,"Klassische Spieltexte");
   Schild();
   if(plus){Extras(hd);Menue();}else Step(Hota.Zusatz.Run,"HotA-Spieltexte");
+  status("Zauber, Hinweise und Spielbegriffe prüfen ...");
+  if(plus){using(var z=ZipFile.OpenRead(hd))TexteEinsetzen(Rows("WortePlus.tsv"),z);}
+  else TexteEinsetzen(Rows("Worte.tsv"),null);
+  status("Sprachlautstärke auf die Szenen abstimmen ...");
+  Ton.Mischen(Path.Combine(stage,"Data"),Ordner("Pegel.tsv"),plus);
  }
  static void CheckHash(string path,string expected){
   Check(File.Exists(path)&&Hash(path)==expected,"Datei fehlt oder wurde verändert:\n"+path+"\nBitte die englische GOG-Fassung mit HotA 1.8.1 verwenden. Ältere Patches zuerst zurücksetzen.");
@@ -375,7 +435,7 @@ static class Paket {
     if(pick.ShowDialog(f)!=DialogResult.OK)return;
     string folder=Path.GetDirectoryName(pick.FileName);bool undo=Directory.Exists(Path.Combine(folder,"Erathia-Sicherung-ESD-1"));
     bool plus=full.Checked;
-    string msg=undo?"ESD entfernen und vorherigen Stand wiederherstellen?":(plus?"Deutsche Fassung mit HoMM3-German installieren?":"Nur die ESD-Basispakete offline installieren?");
+    string msg=undo?"ESD entfernen und vorherigen Stand wiederherstellen?\n\nFür ein Update danach das neue Setup erneut öffnen.":(plus?"Deutsche Fassung mit HoMM3-German installieren?":"Nur die ESD-Basispakete offline installieren?");
     if(MessageBox.Show(f,msg+"\n\n"+folder,Titel,MessageBoxButtons.YesNo,MessageBoxIcon.Question)!=DialogResult.Yes)return;
     running(true);
     try{

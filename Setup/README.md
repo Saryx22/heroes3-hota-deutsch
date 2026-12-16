@@ -3,8 +3,8 @@
 Einstiegspunkt ist Paket.cs. Die übrigen C#-Dateien enthalten die einzelnen Installationsschritte. Die in der veröffentlichten EXE eingebetteten Übersetzungsdaten und synthetischen Aufnahmen heißen Inhalt. Um die Daten für einen lokalen Neubau zu übernehmen, legt die geprüfte EXE in diesen Ordner. Führt in Windows PowerShell die folgenden Befehle aus.
 
 ~~~powershell
-$exe = Get-Item -LiteralPath .\ESD-1.0.0-Setup.exe
-if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "661573eb7f36039f8ab564dca2d5c15ed6df656b3baa5db8f69849a8ec1aff59") { throw "Andere EXE" }
+$exe = Get-Item -LiteralPath .\ESD-1.0.1-Setup.exe
+if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "0d9c999fb74e88fbb41ca4f38670dcb5b2a32c2241b22ed8baa8a02c4861050d") { throw "Andere EXE" }
 $assembly = [Reflection.Assembly]::Load([IO.File]::ReadAllBytes($exe.FullName))
 $resource = $assembly.GetManifestResourceStream("Inhalt")
 $target = [IO.File]::Open((Join-Path $PWD 'Inhalt.zip'), [IO.FileMode]::CreateNew)

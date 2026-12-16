@@ -1,5 +1,12 @@
 # Änderungen
 
+## 1.0.1 · Kampagnen, Spieltexte und Ton
+
+- In „Saat der Zwietracht“ passen die Beschreibungen und Einleitungen wieder zur Reise nach Welnin und zum Bau des Kapitols.
+- ESD übernimmt die deutschen Texte der 14 klassischen Kampagnen und behält die Kartendaten der englischen GOG-Ausgabe bei. Das erhält auch die dortige Heldenauswahl und die Baumgruppe in „Heimkehr“.
+- Die Vertonung ist je nach Hintergrundmusik abgestimmt. In 13 HotA-Szenen treten die Geräusche etwas zurück. Die Musikdateien und eure Lautstärkeeinstellungen bleiben unverändert.
+- Korrigiert wurden unter anderem „Titans Blitzschlag“, Zauberkurznamen, Torhinweise, Meldungen im Karteneditor und drei Dialoge einer Seherhütte in „Morgen ist ein neuer Tag“.
+
 ## 1.0.0 · Ein-Datei-Setup
 
 Ein gemeinsamer Installer für die englische GOG-Fassung mit HotA 1.8.1. Die optionale Einbindung von HoMM3-German ergänzt die klassischen Kampagnen, Aufnahmen und Karten. Neue Spieltexte, abgestimmte Spezialitäten der 59 HotA-Helden, Tavernenberichte und eine Updateprüfung. Alle bisherigen Einzeldateien und Tags bleiben erhalten.

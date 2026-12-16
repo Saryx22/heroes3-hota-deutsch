@@ -1,5 +1,13 @@
 # Prüfung des Ein-Datei-Setups
 
+## Nachprüfung zu 1.0.1
+
+- Bei der erweiterten Installation wurden die 60 Missionen aus Restoration of Erathia und The Shadow of Death, die 27 Missionen aus Armageddon’s Blade und die 26 HotA-Missionen mit ihren englischen Vorlagen abgeglichen. Der Vergleich berücksichtigt variable Textlängen und neu gepackte Missionsblöcke. Zusätzlich wurden 230 Einzelkarten einschließlich Tutorial auf Änderungen außerhalb von Textfeldern untersucht.
+- Die erweiterte Installation aus einer lokalen Kopie des Sprachpakets und die mit automatischem Download lieferten dieselben Prüfsummen für alle 273 erfassten Dateien. Beide Varianten und der reduzierte Offline-Modus ließen sich auf den englischen Ausgangsstand zurücksetzen.
+- Getestet wurden ein Pfad mit Leerzeichen, Umlaut und kaufmännischem Und, ein falsches Archiv, eine doppelte Installation und ein Wiederherstellungsversuch mit einer nachträglich veränderten Spieldatei.
+- Verglichen wurden 141 vertonte Szenen mit 140 unterschiedlichen Aufnahmen. Eine Szene verwendet in zwei Handlungsverläufen dieselbe Aufnahme. Die Lautstärke der Sprachdateien und der zugeordneten Musik wurde getrennt gemessen. Die höchste geschätzte Spitze der Sprachdateien lag bei vierfacher Abtastung unter −1 dBTP. Die tatsächliche Mischung im laufenden Spiel hängt von den Einstellungen und der Wiedergabe ab.
+- Die Grundlage war eine englische GOG-Fassung von Heroes III Complete mit englischem HotA 1.8.1. Andere Dateistände und eine separate Neuinstallation über GOG Galaxy sind nicht bestätigt.
+
 Die Tests liefen auf separaten englischen Spielkopien. Die erweiterte Installation überprüft 273 Eingabedateien, darunter ein unverändertes Spracharchiv. Sie sichert 272 Dateien. Die Offline-Variante ohne Sprachpaket sichert 167 Dateien.
 
 - Direktdownload von HoMM3-German 1.10.3, lokale Archivübergabe und Abgleich per SHA-256 geprüft.
