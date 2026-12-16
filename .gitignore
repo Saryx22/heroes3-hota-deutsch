@@ -21,3 +21,7 @@
 !/Installer/Stimmen.cs
 !/Installer/Klinge.cs
 !/Installer/Szenarien.cs
+
+!/Setup/*.cs
+!/Setup/Bauen.cmd
+!/Setup/README.md

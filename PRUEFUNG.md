@@ -1,4 +1,16 @@
-# Technische Prüfung der Zusatzpakete zu ESD 1.0.0
+# Prüfung des Ein-Datei-Setups
+
+Die Tests liefen auf separaten englischen Spielkopien. Die erweiterte Installation überprüft 273 Eingabedateien, darunter ein unverändertes Spracharchiv. Sie sichert 272 Dateien. Die Offline-Variante ohne Sprachpaket sichert 167 Dateien.
+
+- Direktdownload von HoMM3-German 1.10.3, lokale Archivübergabe und Abgleich per SHA-256 geprüft.
+- Beide Varianten installiert und zurückgesetzt. Fehlerproben mit einem falschen Spracharchiv, wiederholter Installation und nachträglich veränderten Zieldaten durchgeführt.
+- Die Sprachzuordnung der 68 klassischen Aufnahmen und der 33 neuen Aufnahmen für Armageddon’s Blade geprüft. Die beiden HotA-Tonarchive mit der Arbeitsfassung verglichen.
+- 230 Karten einschließlich Tutorial entpackt. Die HotA-Kampagnen missionenweise verglichen. In der erweiterten Fassung wurden die 137 Einträge des lokalen HotA-Spracharchivs erfasst und die enthaltenen Menübilder mit der Arbeitsfassung verglichen.
+- Bei Kreaturen, Zaubern, Artefakten und Heldenklassen wurden die Spalten außerhalb der gewählten Textfelder mit der englischen Grundlage verglichen.
+
+Die Tests betreffen die Daten und die Installationslogik. Der erneute Start des Spiels über die Fernsteuerung gelang nicht. Kein Sichttest sämtlicher Dialoge, Launcher-Funktionen, Karten und Übergänge. Vom Karteneditor und HD-Mod können weitere englische Anzeigen stammen.
+
+## Bisherige Einzelpakete zu ESD 1.0.0
 
 Getestet wurden die vier entpackten ZIPs auf einer separaten Kopie der benötigten englischen GOG- und HotA-Dateien unter Windows. Die Prüfsummen der beiden früheren ZIPs entsprachen den bestehenden Downloads.
 

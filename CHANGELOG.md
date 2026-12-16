@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.0.0 · Ein-Datei-Setup
+
+Ein gemeinsamer Installer für die englische GOG-Fassung mit HotA 1.8.1. Die optionale Einbindung von HoMM3-German ergänzt die klassischen Kampagnen, Aufnahmen und Karten. Neue Spieltexte, abgestimmte Spezialitäten der 59 HotA-Helden, Tavernenberichte und eine Updateprüfung. Alle bisherigen Einzeldateien und Tags bleiben erhalten.
+
+
 ## 1.0.0 · Zwei zusätzliche Downloads
 
 - Armageddon’s Blade mit sechs Kampagnen, 27 Missionen, 33 synthetischen Sprachaufnahmen und 55 Einzelkarten.
