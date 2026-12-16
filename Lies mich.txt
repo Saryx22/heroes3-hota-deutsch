@@ -1,4 +1,15 @@
-﻿ERATHIA SPRICHT DEUTSCH
+ERATHIA SPRICHT DEUTSCH
+
+Für die aktuelle Fassung 1.0.0 bitte die beiden fertigen Pakete laden.
+https://github.com/Saryx22/heroes3-hota-deutsch/releases/tag/v1.0.0
+
+Jede ZIP enthält das passende Programm, die Anleitung, Quellcode und
+Bauen.cmd. Im Repository liegen die Quelltexte zu 1.0.0 unter Installer.
+
+Der folgende Abschnitt und die Dateien Erathia.cs, Bauen.cmd und Daten
+im Hauptverzeichnis gehören zum früheren Menüpatch 0.1.0.
+
+ERATHIA SPRICHT DEUTSCH
 Heroes of Might and Magic III – Horn of the Abyss 1.8.1
 Inoffizieller Deutschpatch 0.1.0 für Windows
 

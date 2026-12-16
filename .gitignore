@@ -16,3 +16,6 @@
 !/.github/ISSUE_TEMPLATE/*.md
 !/Lies mich.txt
 
+
+!/Installer/Texte.cs
+!/Installer/Stimmen.cs

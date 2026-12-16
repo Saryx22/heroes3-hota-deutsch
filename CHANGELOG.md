@@ -1,5 +1,13 @@
 # Änderungen
 
+## 1.0.0 · Eigenständige Kampagnen und deutsche Sprachausgabe
+
+- Direkt auf englischem HotA 1.8.1 installierbar. Der bisherige Menüpatch wird ebenfalls erkannt.
+- 179 geänderte Felder, darunter Jeremys Schiffbruch, mehrere Missionsziele und die Überlieferung der Karminroten Couatl.
+- Eigene Korrektur von ä, ö, ü und ß in der großen Spielschrift. 34 Kartenvorlagen, 14 Menüelemente, ausgewählte Spielbegriffe und HotA-Texte für die eigenständige Installation.
+- Vertonung aus 0.2.0 unverändert übernommen. Die Installationspakete enthalten den jeweiligen Quellcode.
+- Installation, Wiederherstellung, doppelte Installation und beide Reihenfolgen auf einer separaten GOG-Kopie geprüft. Alle 26 Missionen und beide Tonarchive wurden technisch verglichen. Kein kompletter Spieldurchlauf. Der abschließende Start über die Fernsteuerung gelang nicht. Das Überspringen mit Ton wurde in dieser Ausgabe nicht noch einmal live geprüft.
+
 ## 0.2.0 · Öffentlicher Test für HotA 1.8.1
 
 - Zwei getrennte Zusätze für die fünf HotA-Kampagnen. Der Menüpatch 0.1.0 bleibt verfügbar.
