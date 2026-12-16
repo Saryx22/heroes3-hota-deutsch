@@ -1,5 +1,14 @@
 # Prüfung des Ein-Datei-Setups
 
+## Nachprüfung zu 1.0.2
+
+- Die vollständige Installation mit lokalem Spracharchiv und die Offline-Variante wurden getrennt installiert und wieder zurückgesetzt. Alle 273 erfassten Eingabedateien hatten danach wieder die ursprünglichen Prüfsummen. Eine doppelte Installation und die Wiederherstellung über einer veränderten Datei wurden abgewiesen.
+- Für „Catherines Vorstoß“ wurden die Texte mit der englischen Vorlage verglichen. Die geänderte Mission enthält nach dem Entpacken in beiden Varianten dieselben Daten. Die weiteren Missionen der Kampagne sind unverändert. Der Test umfasst auch den Vergleich von Kartendaten, Spielwerten und Tondateien mit den Referenzen.
+- Auf einer separat wiederhergestellten portablen Fassung mit denselben Sprachaufnahmen wurden „Piraten unter Palmen“, „Catherines Vorstoß“ und „Heimkehr“ angespielt. Bei gleicher Reglerstellung für Musik und Effekte waren die Stimmen in den Stichproben verständlich. Beim Überspringen in „Heimkehr“ und „Piraten unter Palmen“ verstummte die Stimme sofort. Das neue erste Ereignis von „Catherines Vorstoß“ passte ins Textfenster. Zwischen der klassischen deutschen Stimme und der synthetischen Stimme Catherines ist ein Klangunterschied hörbar.
+- Der Test im Spiel ist eine Stichprobe. Die portable Fassung enthält zusätzliche Anpassungen. Der automatische Download wurde zuletzt mit 1.0.1 getestet.
+
+- Beim Offline-Update von 1.0.1 über die Wiederherstellung auf 1.0.2 entsprach das Ergebnis der frischen Offline-Installation. Gegenüber 1.0.1 unterschied sich unter den geprüften Spieldateien nur `Data/H3ab_bmp.lod`.
+
 ## Nachprüfung zu 1.0.1
 
 - Bei der erweiterten Installation wurden die 60 Missionen aus Restoration of Erathia und The Shadow of Death, die 27 Missionen aus Armageddon’s Blade und die 26 HotA-Missionen mit ihren englischen Vorlagen abgeglichen. Der Vergleich berücksichtigt variable Textlängen und neu gepackte Missionsblöcke. Zusätzlich wurden 230 Einzelkarten einschließlich Tutorial auf Änderungen außerhalb von Textfeldern untersucht.
@@ -16,7 +25,7 @@ Die Tests liefen auf separaten englischen Spielkopien. Die erweiterte Installati
 - 230 Karten einschließlich Tutorial entpackt. Die HotA-Kampagnen missionenweise verglichen. In der erweiterten Fassung wurden die 137 Einträge des lokalen HotA-Spracharchivs erfasst und die enthaltenen Menübilder mit der Arbeitsfassung verglichen.
 - Bei Kreaturen, Zaubern, Artefakten und Heldenklassen wurden die Spalten außerhalb der gewählten Textfelder mit der englischen Grundlage verglichen.
 
-Die Tests betreffen die Daten und die Installationslogik. Der erneute Start des Spiels über die Fernsteuerung gelang nicht. Kein Sichttest sämtlicher Dialoge, Launcher-Funktionen, Karten und Übergänge. Vom Karteneditor und HD-Mod können weitere englische Anzeigen stammen.
+Die Tests betreffen die Daten und die Installationslogik. Beim damaligen Test von 1.0.1 gelang der Start über die Fernsteuerung nicht. Der spätere Spieltest über den Launcher ist oben unter 1.0.2 beschrieben. Kein Sichttest sämtlicher Dialoge, Launcher-Funktionen, Karten und Übergänge. Vom Karteneditor und HD-Mod können weitere englische Anzeigen stammen.
 
 ## Bisherige Einzelpakete zu ESD 1.0.0
 
@@ -47,4 +56,4 @@ An diesen Stellen wurden widersprüchliche Angaben im Text korrigiert. Die Spiel
 
 ## Was bleibt offen?
 
-Kein vollständiger Durchlauf aller Missionen, keine Sichtprüfung jedes Textfensters und kein erneuter Live-Test des Überspringens der Sprachausgabe. Die automatische Suche nach Textfeldern kann kurze Hinweise auslassen. Einzelne Formulierungen, Anreden, Namen und KI-Aussprachen können abweichen. Die Installationsprüfung ist kein Test von Steam, Mehrspieler, anderen Mods, fremden Sprachpaketen oder späteren HotA-Versionen.
+Kein vollständiger Durchlauf aller Missionen, keine Sichtprüfung jedes Textfensters und kein Hörtest aller 141 Szenen im laufenden Spiel. Die automatische Suche nach Textfeldern kann kurze Hinweise auslassen. Einzelne Formulierungen, Anreden, Namen und KI-Aussprachen können abweichen. Die Installationsprüfung ist kein Test von Steam, Mehrspieler, anderen Mods, fremden Sprachpaketen oder späteren HotA-Versionen.

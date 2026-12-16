@@ -132,7 +132,7 @@ static partial class Zusatz {
     static string[][] steps;
     static void Define() {
         string path=Data("Auftrag.tsv");
-        Verify(path,"69665370464f818891121538085d9b42b6c39af52bf220ad0d3175dafa7a1d70");
+        Verify(path,"4da8c9a634b6e2489d55e13b967b119d494c0d4f6c399fdfd0218bde75897ef9");
         steps=File.ReadAllLines(path,Encoding.UTF8).Select(x=>x.Split('\t')).ToArray();
         foreach(var f in steps.Where(x=>x[0]=="F")) expected.Add(f[1],f[2]);
     }

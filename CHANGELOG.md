@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.0.2 · Catherines Vorstoß
+
+In „Catherines Vorstoß“, der ersten Mission von Armageddon’s Blade, wurden 44 Textfelder überarbeitet. Catherine wird durchgehend mit „Ihr“ angesprochen. Roland schreibt ihr in seinen Briefen mit „du“. Die Elitetruppe der Kreeganer heißt jetzt „Faust der unheiligen Macht“. Der Ereignistitel „Der Bot kehrt zurück“ wurde zu „Der Bote kehrt zurück“ korrigiert.
+
+Die Änderungen betreffen beide Installationsvarianten. Spielwerte, Gelände, Ereignisbedingungen und Tondateien bleiben gegenüber 1.0.1 unverändert.
+
 ## 1.0.1 · Kampagnen, Spieltexte und Ton
 
 - In „Saat der Zwietracht“ passen die Beschreibungen und Einleitungen wieder zur Reise nach Welnin und zum Bau des Kapitols.
