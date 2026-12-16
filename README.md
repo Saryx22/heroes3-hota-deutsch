@@ -47,5 +47,3 @@ Dank an die **HotA Crew**, das **HD-Mod-Team**, **heroesiiifan** und die deutsch
 Auch die tapfersten Helden brauchen gelegentlich eine Rast. Wenn Ihr dazu beitragen möchtet, dass Erathia auch weiterhin Deutsch spricht, freut sich der königliche Übersetzer über einen Kaffee.
 
 [☕ Die Schatzkammer füllen](https://ko-fi.com/saryx22)
-
-*Die Bevölkerung zeigt sich dankbar. Moral +1.*
