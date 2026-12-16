@@ -46,6 +46,6 @@ Dank an die **HotA Crew**, das **HD-Mod-Team**, **heroesiiifan** und die deutsch
 
 Holz, Erz, Quecksilber, Schwefel, Kristalle, Edelsteine und Gold sind reichlich vorhanden. Lediglich der Kaffee wird langsam knapp.
 
-Wenn Ihr dazu beitragen möchtet, dass Erathia auch weiterhin Deutsch spricht, freue ich mich über ein paar Goldstücke.
+So Ihr gewillt seid, dass Erathia auch künftig Deutsch spricht, so lasset doch ein paar Goldstücke auf dem Tresen zurück.
 
 [☕ Die Kaffeekasse auffüllen](https://ko-fi.com/saryx22)
