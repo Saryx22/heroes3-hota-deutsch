@@ -46,7 +46,7 @@ Dank an die **HotA Crew**, das **HD-Mod-Team**, **heroesiiifan** und die deutsch
 
 ## 🍺 Die Taverne
 
-Holz, Erz, Quecksilber, Schwefel, Kristalle, Edelsteine und Gold sind reichlich vorhanden. Lediglich der Kaffee wird langsam knapp.
+Holz, Erz, Quecksilber, Schwefel, Kristalle, Edelsteine und Gold sind reichlich vorhanden.
 
 So Ihr gewillt seid, dass Erathia auch künftig des Deutschen mächtig sei, so lasset doch ein paar Goldstücke auf dem Tresen zurück.
 
