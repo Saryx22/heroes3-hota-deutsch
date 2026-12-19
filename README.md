@@ -2,7 +2,7 @@
 
 **[ESD 1.0.4 für Windows herunterladen · eine EXE, rund 104 MB](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.4/ESD-1.0.4-Setup.exe)**
 
-Deutschpatch für **Heroes of Might and Magic III Complete** mit **Armageddon’s Blade**, **The Shadow of Death** und **Horn of the Abyss 1.8.1**. Inoffizielles Fanprojekt.
+Deutschpatch für **Heroes of Might and Magic III Complete** mit **Armageddon’s Blade**, **The Shadow of Death** und **Horn of the Abyss 1.8.1**. Inoffizielles Fanprojekt von **[Saryx22](https://github.com/Saryx22)**.
 
 **Neu in 1.0.4** · 17 neue Stimmen für die 73 Kampagnenszenen von Armageddon’s Blade und HotA. Nur die neuen ESD-Stimmen sind rund 1 dB lauter als in 1.0.3. Die 68 klassischen Aufnahmen der Vollinstallation bleiben unverändert.
 
