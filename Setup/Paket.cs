@@ -14,7 +14,7 @@ using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
 static partial class Paket {
- const string Titel="Erathia spricht Deutsch  •  1.0.5", Stand="1.0.5", Asset="ESD-1.0.5-Setup.exe";
+ const string Titel="Erathia spricht Deutsch  •  1.0.6", Stand="1.0.6", Asset="ESD-1.0.6-Setup.exe";
  const string Quelle="https://github.com/heroesiiifan/HoMM3-German/releases/download/v1.10.3/HoMM3DE_RELEASE.7z";
  const string Releases="https://github.com/Saryx22/heroes3-hota-deutsch/releases/latest";
  const string PaketHash="e0eb968d32d193614849dd8e3e22db7b7a627673f1cff7d0f510f746e43e40d7";
@@ -51,7 +51,7 @@ static partial class Paket {
   }
  }
  static WebClient Client(){
-  var c=new WebClient();c.Headers["User-Agent"]="Erathia-spricht-Deutsch/1.0.5";return c;
+  var c=new WebClient();c.Headers["User-Agent"]="Erathia-spricht-Deutsch/1.0.6";return c;
  }
  static string Online(){
   using(var c=Client()){
@@ -387,13 +387,17 @@ static partial class Paket {
   try{
    Unpack();var input=Rows("Eingaben.tsv").ToDictionary(x=>x[1]);
    var before=new Dictionary<string,string>();var after=new Dictionary<string,string>();
+   string info="";
    if(undo){
+    foreach(var item in HD)input.Add(item.Key,new[]{"H",item.Key,item.Value[0]});
     var saved=File.ReadAllLines(At(backup,"ESD.tsv"),Encoding.UTF8);
     foreach(string row in saved){
      var x=row.Split('\t');Check(x.Length==3&&input.ContainsKey(x[0])&&input[x[0]][2]==x[1]&&input[x[0]][0]!="R","Unpassende Sicherung.");
+     if(HD.ContainsKey(x[0]))Check(x[2]==HD[x[0]][1],"Ungültige HD-Sicherung.");
      before.Add(x[0],x[2]);after.Add(x[0],x[1]);CheckHash(At(backup,x[0]),x[1]);
     }
-    Check(before.Count==167||before.Count==272,"Unvollständige Sicherung.");
+    int count=before.Keys.Count(n=>!HD.ContainsKey(n));
+    Check(count==167||count==272,"Unvollständige Sicherung.");
     Check(input.Values.Where(x=>x[0]=="B").All(x=>before.ContainsKey(x[1])),"Unvollständige Sicherung.");
    }else{
     status("Spielversion und Ausgangsdateien prüfen ...");
@@ -404,11 +408,12 @@ static partial class Paket {
     }
     foreach(string n in new[]{"Heroes3.exe","h3hota.exe"})Copy(At(game,n),At(stage,n));
     Prepare(plus,supplied);
+    info=Mehrspieler(before);
     foreach(string n in before.Keys)after.Add(n,Hash(At(stage,n)));
-    if(operation=="check")return "Dateien und Patch geprüft. Das Spiel blieb unverändert.";
+    if(operation=="check")return "Dateien und Patch geprüft. Das Spiel blieb unverändert."+info;
    }
    Change(undo,before,after);
-   return undo?"Vorheriger Stand wiederhergestellt. Die Sicherung bleibt als Archiv erhalten.":"Installation abgeschlossen. Startet das Spiel wie gewohnt und beginnt eine neue Partie. Zum Zurücksetzen diese Datei erneut öffnen.";
+   return undo?"Vorheriger Stand wiederhergestellt. Die Sicherung bleibt als Archiv erhalten.":"Installation abgeschlossen. Startet das Spiel wie gewohnt und beginnt eine neue Partie. Zum Zurücksetzen diese Datei erneut öffnen."+info;
   }finally{Clean(temp);}
  }
  static string Local(){return Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"HoMM3DE_RELEASE.7z");}

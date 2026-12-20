@@ -31,3 +31,7 @@ Die Texte wurden anhand der englischen Vorlagen mit TranslateGemma, OPUS-MT und 
 ## Ein-Datei-Setup
 
 Das Setup verbindet die ESD-Module mit einer optionalen, separat bezogenen Quelle. [HoMM3-German v1.10.3](https://github.com/heroesiiifan/HoMM3-German/releases/tag/v1.10.3) liefert unter anderem die klassische deutsche Sprachausgabe, Kampagnen, Spieltexte und die Grundlage der erweiterten HotA-Oberfläche. Der Download erfolgt mit Zustimmung direkt vom Projekt. Die EXE enthält Referenzen auf diese Daten sowie Änderungen an Texten und Darstellungen. Die früheren Originalaufnahmen und die Spracharchive sind nicht in die EXE eingebettet. Die Mitwirkenden sind in den [Credits des Sprachprojekts](https://github.com/heroesiiifan/HoMM3-German/blob/HEAD/CREDITS.md) aufgeführt. Die Einbindung ist keine offizielle Freigabe.
+
+## Mehrspieler ab 1.0.6
+
+Der Lobby-Hinweis stammt von baratorch. Die überarbeiteten deutschen Texte basieren auf den englischen und deutschen Sprachdateien des HD-Mods. ESD enthält die geänderten Texte und prüft die lokal vorhandenen Dateien. Die Online-Lobby gehört zu HoMM3 HD+ und wird unabhängig von der HotA Crew betrieben.

@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.0.6 · Mehrspieler und HD-Mod
+
+Der Hinweis zur Online-Lobby ist jetzt auf Deutsch. 179 Texte im HD-Mod wurden überarbeitet, darunter 107 für die Lobby. Dazu gehören die Anmeldung, das Erstellen von Partien und die Rangliste.
+
+Das Setup prüft `HD_HOTA.dll` und `_HD3_Data/Lang/#de.ini` einzeln. Fehlende oder abweichende Dateien überspringt es. Wählt im HD-Launcher Deutsch, um die deutschen HD-Texte zu sehen. Die Originale werden mit den übrigen Spieldateien gesichert. Kampagnen, Karten und Stimmen bleiben auf dem Stand von 1.0.5.
+
 ## 1.0.5 · Textkorrekturen und Nachvertonung
 
 - Kampagnentexte, Karten und Hilfen wurden mit der englischen Vorlage abgeglichen. Namen von Figuren, Kreaturen und Artefakten sind einheitlicher.

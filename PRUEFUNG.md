@@ -1,5 +1,12 @@
 # Prüfung des Ein-Datei-Setups
 
+## Mehrspieler und Installation 1.0.6
+
+- In zwei Testkopien zuerst ESD 1.0.5 mit dem neuen Setup zurückgesetzt. Dann 1.0.6 installiert und wieder entfernt. Die Vollinstallation verwendete das lokal vorliegende HoMM3-German-Archiv.
+- Vollinstallation mit 272 bisherigen und zwei HD-Dateien. Offlineinstallation mit 167 bisherigen Dateien und der deutschen HD-Sprachdatei. Eine abweichende HD-DLL blieb im Offline-Test unverändert. Die bisherigen Dateien entsprachen nach der Installation bytegenau 1.0.5. Nach dem Zurücksetzen stimmten alle geprüften Dateien mit dem jeweiligen Ausgangsstand überein.
+- 383 HD-Texteinträge mit der englischen Vorlage auf Schlüssel, Platzhalter und ausgeglichene Klammern abgeglichen. 179 Einträge geändert, davon 107 in der Lobby. Fehlende, bereits übersetzte und individuell geänderte HD-Dateien separat geprüft.
+- Deutschen Lobby-Hinweis im Mehrspielerdialog einer Testkopie kontrolliert. Kein Online-Spiel und keine vollständige Sichtprüfung aller Serverdialoge.
+
 ## Nachprüfung zu 1.0.5
 
 - Im englisch-deutschen Register wurden 12.755 Felder einzeln und 22.094 in Textpaaren geprüft. Gleichlautende Einträge wurden gemeinsam gelesen. Gegenüber 1.0.4 änderten sich 16.707 Felder der Vollfassung und 6.318 der Offlinefassung. Die beiden Mengen überschneiden sich.
