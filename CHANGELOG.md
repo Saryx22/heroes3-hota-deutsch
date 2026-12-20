@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.0.5 · Textkorrekturen und Nachvertonung
+
+- Kampagnentexte, Karten und Hilfen wurden mit der englischen Vorlage abgeglichen. Namen von Figuren, Kreaturen und Artefakten sind einheitlicher.
+- Korrigierte Missionsziele, Fristen, Rohstoffkosten und Truppenstärken. Auf „Letzte Gelegenheit (Team)“ nennen die Nachrichten jetzt die richtigen Verbündeten.
+- Fünf neue Sprachpassagen in beiden Varianten, darunter Kilgors Jagd auf den Ur-Behemoth und vier Stellen der Fabrikkampagne. In der Vollfassung kommen vier weitere Passagen mit Catherine, Yog und Gelu hinzu. Die Nachvertonungen sind synthetisch.
+
 ## 1.0.4 · Neue Kampagnenstimmen
 
 - 17 neu besetzte Rollen für 33 Szenen in Armageddon’s Blade und 40 Szenen in Horn of the Abyss. Die beiden Wege der fünften Fabrikmission teilen sich den Abspann. Damit ergeben sich 72 unterschiedliche Aufnahmen.

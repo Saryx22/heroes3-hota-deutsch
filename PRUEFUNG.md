@@ -1,5 +1,14 @@
 # Prüfung des Ein-Datei-Setups
 
+## Nachprüfung zu 1.0.5
+
+- Im englisch-deutschen Register wurden 12.755 Felder einzeln und 22.094 in Textpaaren geprüft. Gleichlautende Einträge wurden gemeinsam gelesen. Gegenüber 1.0.4 änderten sich 16.707 Felder der Vollfassung und 6.318 der Offlinefassung. Die beiden Mengen überschneiden sich.
+- 7.318 gespeicherte Textpositionen in den Kampagnenarchiven beider Varianten wurden abgeglichen. Dazu zählen Mehrfachvorkommen. Ausgewählte Fristen, Aufträge, Kosten und Belohnungen wurden gegen die Kartendaten geprüft.
+- 140 längere Aufnahmen der Vollfassung wurden automatisch transkribiert und zugeordnet. Zwei Szenen teilen sich eine Aufnahme. Die neun nachvertonten Passagen wurden separat abgehört. Die Laufzeit der Szenen blieb gleich. Automatische Mitschriften können gerade bei Namen abweichen.
+- Der Wechsel von 1.0.4 über die Wiederherstellung mit dem neuen Installer wurde mit beiden Varianten geprüft. In der Vollfassung wurden 272 Dateien wiederhergestellt, in der Offlinefassung 167. Der automatische Download und die Archivprüfung funktionierten. Nach dem Update stimmten pro Variante alle 273 geprüften Dateien mit der jeweiligen getesteten Fassung überein.
+- Das Setup-Fenster und die Umschaltung der Varianten wurden geprüft. Die Installationsläufe nutzten die Kommandozeile. In Grafikmodus 6 erreichten sowohl die englische Kontrollkopie als auch die deutsche Vollfassung die Szenarioauswahl. „Lufthoheit“ startete mit deutschem Dialog und spielbarer Karte. Ein früherer Absturz bei „Neues Spiel“ ließ sich dabei nicht reproduzieren. Die Ursache ist offen. Im Fenstermodus mit Grafikmodus 2 gelangen bei früheren Tests auch Kampagnenstarts.
+- Keine vollständige Durchspiel- oder Hörprüfung aller Missionen. Mehrspieler, Steam und andere Spielversionen sind ungeprüft.
+
 ## Nachprüfung zu 1.0.4
 
 - Die Offline- und die Vollinstallation mit lokalem Spracharchiv wurden jeweils frisch und nach dem Zurücksetzen von 1.0.3 getestet. Die beiden Installationswege ergaben pro Variante dieselben 273 Dateien. Nach der Wiederherstellung entsprachen alle Prüfsummen wieder der englischen Grundlage.

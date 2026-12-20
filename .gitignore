@@ -23,5 +23,6 @@
 !/Installer/Szenarien.cs
 
 !/Setup/*.cs
+!/Setup/Lektorat.tsv
 !/Setup/Bauen.cmd
 !/Setup/README.md
