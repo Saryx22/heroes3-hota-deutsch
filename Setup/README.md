@@ -6,7 +6,9 @@ Die Schriftanpassungen und die Trennstellen der Kreaturennamen stehen in `Schrif
 
 Seit 1.0.6 enthält `Mehrspieler.cs` die Änderungen am Lobby-Hinweis und an der deutschen HD-Sprachdatei. Pro Datei müssen die SHA-256-Prüfsummen vor und nach der Änderung stimmen. Das Setup liefert keine HD-Mod-DLL mit.
 
-Für 1.0.5 und 1.0.6 stammt der eingebettete Grundbestand aus [ESD 1.0.4](https://github.com/Saryx22/heroes3-hota-deutsch/releases/tag/v1.0.4). `Bauen.cmd` bindet zusätzlich `Lektorat.tsv` ein. Die Zeilen V und O ändern die Texte der Voll- bzw. Offlineinstallation. A ersetzt nach der Pegelanpassung vier kurze Abschnitte in drei Fabrik-Szenen. Anschließend ersetzt F in der Vollinstallation fünf Abschnitte in Heroes3.snd. K ersetzt in der Offlineinstallation nur den Abschnitt von Kilgor. Mot bleibt in beiden Varianten unverändert. Das fertige Änderungsverzeichnis liegt im Repository. Belasst es beim Bauen im selben Ordner wie die C#-Dateien.
+Seit 1.0.7 kürzt `Stufenaufstieg.cs` die Auswahlzeile in `GENRLTXT.TXT` nach dem Lektorat. Der Schritt prüft die Ausgangsfassung anhand der SHA-256-Prüfsumme und passt die Länge des Eintrags im LOD-Verzeichnis an.
+
+Für 1.0.5 bis 1.0.7 stammt der eingebettete Grundbestand aus [ESD 1.0.4](https://github.com/Saryx22/heroes3-hota-deutsch/releases/tag/v1.0.4). `Bauen.cmd` bindet zusätzlich `Lektorat.tsv` ein. Die Zeilen V und O ändern die Texte der Voll- bzw. Offlineinstallation. A ersetzt nach der Pegelanpassung vier kurze Abschnitte in drei Fabrik-Szenen. Anschließend ersetzt F in der Vollinstallation fünf Abschnitte in Heroes3.snd. K ersetzt in der Offlineinstallation nur den Abschnitt von Kilgor. Mot bleibt in beiden Varianten unverändert. Das fertige Änderungsverzeichnis liegt im Repository. Belasst es beim Bauen im selben Ordner wie die C#-Dateien.
 
 `Lektorat.cs` prüft die SHA-256-Werte der Ausgangs- und Zielblöcke. Bei Kampagnen werden die komprimierten Missionsgrößen im Kopf neu eingetragen. Alle Änderungen erfolgen im temporären Arbeitsordner vor der bestehenden Sicherungs- und Installationsroutine. Ein neuer Build lässt sich mit `check` an einer unveränderten englischen Testkopie prüfen.
 

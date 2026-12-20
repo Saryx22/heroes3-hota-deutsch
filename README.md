@@ -1,15 +1,15 @@
 # Erathia spricht Deutsch (ESD)
 
-**[ESD 1.0.6 für Windows herunterladen · eine EXE, rund 119 MB](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.6/ESD-1.0.6-Setup.exe)**
+**[ESD 1.0.7 für Windows herunterladen · eine EXE, rund 119 MB](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.7/ESD-1.0.7-Setup.exe)**
 
 Deutschpatch für **Heroes of Might and Magic III Complete** mit **Armageddon’s Blade**, **The Shadow of Death** und **Horn of the Abyss 1.8.1**. Inoffizielles Fanprojekt von **[Saryx22](https://github.com/Saryx22)**.
 
-**Neu in 1.0.6** · Der Hinweis zur Online-Lobby ist jetzt auf Deutsch. 179 Texte im HD-Mod wurden überarbeitet, darunter 107 für die Lobby. Dazu gehören die Anmeldung, das Erstellen von Partien und die Rangliste.
+**Neu in 1.0.7** · Beim Stufenaufstieg in HotA steht jetzt „Wählt eine Fertigkeit aus.“ Die Namen und Stufen stehen weiterhin unter den Symbolen. So wird die obere Zeile auch bei langen Kombinationen wie „Meisterhaft Bogenschießen“ und „Einfach Luftmagie“ nicht mehr abgeschnitten.
 
 Das Setup prüft `HD_HOTA.dll` und `_HD3_Data/Lang/#de.ini` einzeln. Fehlende oder abweichende Dateien überspringt es. Wählt im HD-Launcher Deutsch, um die deutschen HD-Texte zu sehen.
 
 1. [Heroes III Complete](https://www.gog.com/de/game/heroes_of_might_and_magic_3_complete_edition) und [HotA 1.8.1](https://www.gog.com/de/game/heroes_of_might_and_magic_iii_horn_of_the_abyss) auf Englisch installieren. Im Zielordner müssen `Heroes3.exe` und `h3hota.exe` liegen.
-2. Spielstände sichern. Spiel, Editor und Launcher schließen. **ESD-1.0.6-Setup.exe** öffnen und das Häkchen für die klassischen Kampagnen gesetzt lassen.
+2. Spielstände sichern. Spiel, Editor und Launcher schließen. **ESD-1.0.7-Setup.exe** öffnen und das Häkchen für die klassischen Kampagnen gesetzt lassen.
 3. **Spiel wählen und starten** anklicken, `h3hota.exe` auswählen und die Installation bestätigen. Danach das Spiel wie gewohnt starten und eine neue Partie beginnen.
 
 Der Installer bezieht einmalig rund **458 MB** von [HoMM3-German 1.10.3](https://github.com/heroesiiifan/HoMM3-German/releases/tag/v1.10.3) über GitHub. Kein manuelles Entpacken, kein separater Menüpatch. Die [vier bisherigen ZIPs](https://github.com/Saryx22/heroes3-hota-deutsch/releases/tag/v1.0.0) sind weiterhin verfügbar. Für das Setup braucht ihr nur die EXE.
@@ -18,11 +18,11 @@ Der Installer bezieht einmalig rund **458 MB** von [HoMM3-German 1.10.3](https:/
 
 **Grenzen** · Einzelne Beschriftungen, Ereignisse und Hilfetexte können weiterhin englisch sein, ebenso Teile des HD-Mods, des Launchers und der Editoren. Die Übersetzung ist KI-gestützt. Eine vollständige Sichtprüfung aller Missionen steht aus. Der Mehrspielerdialog wurde im Spiel geprüft. Eine Online-Partie, Steam und andere Builds wurden nicht getestet.
 
-**Update von ESD 1.0.0 bis 1.0.5** · Sichert zuerst eure Spielstände und schließt Spiel, Editor und Launcher. Öffnet ESD 1.0.6, wählt dieselbe `h3hota.exe` und bestätigt die Wiederherstellung. Öffnet das Setup danach erneut und installiert ESD 1.0.6.
+**Update von ESD 1.0.0 bis 1.0.6** · Sichert zuerst eure Spielstände und schließt Spiel, Editor und Launcher. Öffnet ESD 1.0.7, wählt dieselbe `h3hota.exe` und bestätigt die Wiederherstellung. Öffnet das Setup danach erneut und installiert ESD 1.0.7.
 
 **Updates** · Mit **Nach Updates suchen** prüft ihr ESD auf GitHub. Setzt ESD vor Updates von HotA oder dem HD-Mod zurück. Wenn ein Update bereits übersetzte Dateien ersetzt, hält die Wiederherstellung zum Schutz eurer Dateien an. Bei schon installierten Einzelpaketen zuerst die bisherigen Installer in umgekehrter Reihenfolge zum Zurücksetzen verwenden.
 
-**Ton** · Wenn die Musik in einer Zwischensequenz die Stimme überdeckt, stellt die Musik im Spiel etwas leiser als die Geräusche. [Änderungen in 1.0.6](https://github.com/Saryx22/heroes3-hota-deutsch/blob/main/CHANGELOG.md)
+**Ton** · Wenn die Musik in einer Zwischensequenz die Stimme überdeckt, stellt die Musik im Spiel etwas leiser als die Geräusche. [Änderungen in 1.0.7](https://github.com/Saryx22/heroes3-hota-deutsch/blob/main/CHANGELOG.md)
 
 [Anleitung und Voraussetzungen](https://github.com/Saryx22/heroes3-hota-deutsch/blob/main/ANLEITUNG.md) · [Prüfung](https://github.com/Saryx22/heroes3-hota-deutsch/blob/main/PRUEFUNG.md) · [Quellcode](https://github.com/Saryx22/heroes3-hota-deutsch/tree/main/Setup) · [Quellen und Mitwirkende](https://github.com/Saryx22/heroes3-hota-deutsch/blob/main/QUELLEN.md)
 

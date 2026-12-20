@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.0.7 · Stufenaufstieg in HotA
+
+Beim Stufenaufstieg in HotA steht jetzt „Wählt eine Fertigkeit aus.“ Die Namen und Stufen stehen weiterhin unter den Symbolen. So wird die obere Zeile auch bei langen Kombinationen wie „Meisterhaft Bogenschießen“ und „Einfach Luftmagie“ nicht mehr abgeschnitten.
+
+Die Änderung gilt für die Voll- und die Offlineinstallation. Spielregeln, Karten und Sprachausgabe bleiben unverändert.
+
 ## 1.0.6 · Mehrspieler und HD-Mod
 
 Der Hinweis zur Online-Lobby ist jetzt auf Deutsch. 179 Texte im HD-Mod wurden überarbeitet, darunter 107 für die Lobby. Dazu gehören die Anmeldung, das Erstellen von Partien und die Rangliste.

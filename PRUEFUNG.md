@@ -1,5 +1,11 @@
 # Prüfung des Ein-Datei-Setups
 
+## Stufenaufstieg in HotA 1.0.7
+
+- Das veröffentlichte Setup wurde in zwei getrennten Testordnern installiert und zurückgesetzt. Die Vollinstallation verwendete das lokal vorliegende HoMM3-German-Archiv. Alle 274 verwalteten Dateien der Vollinstallation und 168 der Offlineinstallation stimmten nach der Rücknahme bytegenau mit den Ausgangsdateien überein.
+- Gegenüber 1.0.6 änderte sich in beiden Fällen nur das Archiv HotA_l_ext.lod. Von 137 Einträgen der Vollfassung und 50 der Offlinefassung änderte sich jeweils ausschließlich eine Zeile in GENRLTXT.TXT. Die Auswahlzeile enthält keine variablen Namen oder Stufen mehr.
+- Die Prüfung erfolgte an den installierten Dateien. Eine Sichtprüfung des korrigierten Dialogs beim Stufenaufstieg im Spiel steht aus.
+
 ## Mehrspieler und Installation 1.0.6
 
 - In zwei Testkopien zuerst ESD 1.0.5 mit dem neuen Setup zurückgesetzt. Dann 1.0.6 installiert und wieder entfernt. Die Vollinstallation verwendete das lokal vorliegende HoMM3-German-Archiv.
