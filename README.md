@@ -46,6 +46,10 @@ Dank an die **HotA Crew**, das **HD-Mod-Team**, **heroesiiifan** und die deutsch
 
 *Unofficial German translation and AI voice acting for Heroes of Might and Magic III Complete, Armageddon’s Blade and Horn of the Abyss 1.8.1. Includes campaign and standalone map patches. Requires your own game files.*
 
+## Weitere Projekte von Saryx22
+
+[Mental Omega · Yuri spricht Deutsch](https://github.com/Saryx22/mental-omega-deutsch) · [Alle Projekte](https://github.com/Saryx22#readme)
+
 ## 🍺 Die Taverne
 
 So Ihr gewillt seid, dass Erathia auch künftig des Deutschen mächtig sei, so lasset doch ein paar Goldstücke auf dem Tresen zurück.
