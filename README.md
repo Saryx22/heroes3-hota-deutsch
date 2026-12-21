@@ -16,7 +16,7 @@ Der Installer bezieht einmalig rund **458 MB** von [HoMM3-German 1.10.3](https:/
 
 **Was ist auf Deutsch?** Mit dem Häkchen werden die 14 klassischen Kampagnen und 68 Sprachaufnahmen aus dem Sprachpaket eingebunden. ESD ergänzt sechs Kampagnen aus Armageddon’s Blade mit 33 Aufnahmen und fünf HotA-Kampagnen mit 40 vertonten Szenen. Dazu kommen Texte für 230 Karten einschließlich Tutorial, Städte, Helden, Menüs und Hilfen. Die 17 ESD-Stimmen sind synthetisch. In der Vollinstallation wurden zusätzlich vier kurze Passagen der klassischen deutschen Aufnahmen synthetisch nachvertont. Dialogfenster auf der Karte bleiben stumm.
 
-Na ja, sind halt KI-Stimmen. Perfekt sind sie nicht, aber einigermaßen hörbar sollten sie schon sein. 😉
+Na ja, es sind halt KI-Stimmen. Perfekt sind sie nicht, aber ich habe hier und da ein bisschen dran rumgefeilt. Einigermaßen hörbar sollten sie schon sein. 😉
 
 **Grenzen** · Einzelne Beschriftungen, Ereignisse und Hilfetexte können weiterhin englisch sein, ebenso Teile des HD-Mods, des Launchers und der Editoren. Die Übersetzung ist KI-gestützt. Eine vollständige Sichtprüfung aller Missionen steht aus. Der Mehrspielerdialog wurde im Spiel geprüft. Eine Online-Partie, Steam und andere Builds wurden nicht getestet.
 
