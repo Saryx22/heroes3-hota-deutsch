@@ -36,9 +36,9 @@ Windows 10/11 x64 mit .NET Framework 4.7.2 oder neuer, Windows-tar und beschreib
 
 ### Zwei Stimmen zum Reinhören
 
-[Der Erzähler · 9 Sekunden](https://github.com/Saryx22/heroes3-hota-deutsch/raw/main/Medien/Freibeuter.wav) · [Henrietta · 8 Sekunden](https://github.com/Saryx22/heroes3-hota-deutsch/raw/main/Medien/Abenteurerin.wav)
+[Der Erzähler · 10 Sekunden](https://github.com/Saryx22/heroes3-hota-deutsch/raw/main/Medien/Freibeuter.wav) · [Henrietta · 16 Sekunden](https://github.com/Saryx22/heroes3-hota-deutsch/raw/main/Medien/Abenteurerin.wav)
 
-Die Beispiele verwenden die Stimmen des Erzählers und von Henrietta. Die kurzen Texte wurden eigens für diese Hörproben geschrieben.
+Beide Ausschnitte stammen aus den deutschen Kampagnen von ESD 1.0.11. Ihr hört die Stimmen ohne Musik und Geräusche.
 
 ## Mithelfen
 
