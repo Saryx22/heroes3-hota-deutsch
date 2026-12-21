@@ -1,5 +1,11 @@
 # Prüfung des Ein-Datei-Setups
 
+## 1.0.10 · Charakterstimmen
+
+Die zehn Charakterszenen und eine Erzählszene wurden gegenüber 1.0.9 überarbeitet. Sieben neu eingesprochene Passagen wurden im Zusammenhang abgehört. Für Jeremy wurde die separate Sprachspur bearbeitet und mit dem bisherigen Hintergrund neu gemischt. Die Länge aller elf Einträge ist unverändert.
+
+Offline- und Vollinstallation wurden mit check, install und restore an einer englischen Spielkopie geprüft. Alle 169 bzw. 274 Dateien stimmten nach Installation und Wiederherstellung mit den jeweiligen Prüfsummen überein. Das klassische deutsche Sprachpaket lag lokal vor. Die installierten Tonarchive wurden mit dem persönlichen Spielordner verglichen. Kein neuer Spielstart.
+
 ## 1.0.9 · Mehr Ausdruck für den Erzähler
 
 Alle 16 bearbeiteten Aufnahmen (ROGER1–4, TERROR1–7, HORN1–5) wurden mit 1.0.8 verglichen. Die Länge ist jeweils bis auf das Sample identisch. Jede Szene wurde auszugsweise angehört. Den Wortlaut haben wir zusätzlich per Spracherkennung abgeglichen. In TERROR6 und TERROR7 wurden die geschützten Dialogabschnitte bytegenau verglichen. Die übrigen Einträge in HotA.snd blieben gleich. Die Abweichung im Effektivpegel lag unter 0,05 dB, die Spitzen bei vierfacher Überabtastung unter −1,3 dBTP.

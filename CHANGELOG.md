@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.0.10 · Charakterstimmen
+
+In zehn Szenen mit Catherine, Kilgor, Dracon, Dargem, Henrietta und der Naturforscherin haben wir die Betonung und die Pausen überarbeitet. Sieben Passagen wurden neu eingesprochen. Der Erzähler spricht „Jeremy“ jetzt mit einem kürzeren Schlusslaut. Die Szenen bleiben gleich lang. Einzelne Formulierungen weichen von den Untertiteln ab.
+
 ## 1.0.9 · Mehr Ausdruck für den Erzähler
 
 Der Erzähler der drei Piratenkampagnen von Horn of the Abyss setzt in 16 Szenen neue Akzente. Bei Jeremys Abenteuern klingt die Vorfreude durch, vor einem Verrat wird die Stimme leiser. Stimme, Wortlaut und Szenenlängen bleiben erhalten. Die Dialoge der Figuren bleiben unverändert.

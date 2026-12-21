@@ -173,7 +173,7 @@ static partial class Zusatz {
     }
     static void Build() {
         string path=Data("Stimmen.tsv");
-        Verify(path,"8d6a658a641472057f80635f1681bda3bb9feccc1824a6d060aa25306dc84f2b");
+        Verify(path,"c193c4179e88df114dd5ec55556a49246cffba7db0389726c49c9a5f4f3dd415");
         var jobs=File.ReadAllLines(path).Select(s=>s.Split('\t')).ToDictionary(f=>f[1]);
         Check(jobs.Count==39,"Unvollständige Stimmenliste");
         foreach(var file in new[]{Pirates,Other}) {
