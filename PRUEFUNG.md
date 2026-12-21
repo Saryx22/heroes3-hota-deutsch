@@ -1,5 +1,11 @@
 # Prüfung des Ein-Datei-Setups
 
+## 1.2 · Der Erzähler der Piratenkampagnen
+
+Alle 16 überarbeiteten Sprachspuren wurden abgehört. Die Dauer blieb gleich. Der Lautheitsunterschied der fertigen Mischungen zu 1.0.11 lag jeweils unter 0,1 LU. Die geschützten Dialogabschnitte in terror6 und terror7 waren im direkten Vergleich identisch.
+
+Beide Setup-Varianten bestanden check, install und restore auf einer englischen Spielkopie. Alle 169 bzw. 274 Dateien stimmten nach Installation und Wiederherstellung mit den Prüfsummen überein. Das klassische deutsche Sprachpaket lag lokal vor. Die 16 Aufnahmen wurden in beiden Varianten byteweise verglichen. Kein Spielstart.
+
 ## 1.0.11 · Fragen und Ausrufe
 
 Die Enden aller 140 Sprachaufnahmen wurden abgehört und die Randabstände im Signal geprüft. Bei 13 Szenen mit Hintergrundgeräuschen diente dafür die separate Sprachspur. Die sieben bearbeiteten Passagen wurden zusätzlich in der MP3-Hörprobe kontrolliert.

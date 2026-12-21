@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.2 · Der Erzähler der Piratenkampagnen
+
+In allen 16 Piratenszenen haben wir die Betonung des Erzählers überarbeitet und neun Passagen neu eingesprochen. Die Spielzeit der Szenen und die Dialoge der anderen Figuren bleiben unverändert.
+
 ## 1.0.11 · Fragen und Ausrufe
 
 In sieben Kampagnenszenen haben wir Fragen, Ausrufe und Pausen überarbeitet. Dargem hält jetzt kurz inne, bevor er sich fragt, warum der Tote zuletzt lacht. Kilgors „Ich bin König!“ wurde neu eingesprochen, damit das letzte Wort vollständig ausklingt. Alle sieben Szenen bleiben gleich lang.
