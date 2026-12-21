@@ -16,7 +16,7 @@ Ein inoffizieller Deutschpatch von [Saryx22](https://github.com/Saryx22) für **
 
 [Der Erzähler · 9 Sekunden](https://github.com/Saryx22/heroes3-hota-deutsch/raw/main/Medien/Freibeuter.wav) · [Henrietta · 16 Sekunden](https://github.com/Saryx22/heroes3-hota-deutsch/raw/main/Medien/Abenteurerin.wav) · [Xeron · 8 Sekunden](https://github.com/Saryx22/heroes3-hota-deutsch/raw/main/Medien/Xeron.mp3)
 
-Na ja, es sind halt KI-Stimmen. Perfekt sind sie nicht, aber ich habe hier und da ein bisschen dran rumgefeilt. Einigermaßen hörbar sollten sie schon sein. 😉
+Na ja, es sind halt KI-Stimmen. Perfekt sind sie nicht, aber ich habe hier und da ein bisschen dran rumgefeilt. Einigermaßen hörbar sollten sie schon sein. 🙂
 
 [Anleitung](ANLEITUNG.md) · [Änderungen](CHANGELOG.md) · [Tests](PRUEFUNG.md) · [Mitwirkende und Quellen](QUELLEN.md) · [Fehler melden](https://github.com/Saryx22/heroes3-hota-deutsch/issues/new/choose) · [Weitere Projekte](https://github.com/Saryx22#readme)
 
