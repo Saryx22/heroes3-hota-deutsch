@@ -32,6 +32,11 @@ static partial class Paket {
   if(edits[0][9]=="-")return Korrigieren(input,edits);
   int[] lengths=Liste(edits[0][9]);
   int[] slots=edits[0][10]=="-"?new int[0]:Liste(edits[0][10]);
+  // A standalone map has no member offsets. GZipStream may encode the
+  // same bytes at a different size. Korrigieren checks both raw hashes.
+  if(lengths.Length==1 && slots.Length==0 && edits[0][2]=="-" &&
+     edits[0][1].StartsWith("Maps/",StringComparison.OrdinalIgnoreCase) &&
+     edits.All(x=>x[3]=="0")) lengths[0]=input.Length;
   Check(lengths.Sum()==input.Length && slots.Length==lengths.Length-1,"Kampagnengrößen: "+edits[0][1]);
   var groups=edits.GroupBy(x=>int.Parse(x[3])).ToDictionary(g=>g.Key,g=>g.ToArray());
   var pieces=new byte[lengths.Length][];

@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.0.8 · Ortsnamen und Textüberarbeitung
+
+Alle elf bewachten Orte in HotA haben deutsche Namen. Aus „Griffin Conservatory“ wird „Greifenhorst“. Die Wachen stehen unter einer eigenen Überschrift. Außerdem haben wir Kampagnendialoge, Kartenhinweise, Aufträge, Heldenbiografien und Zauberbeschreibungen überarbeitet.
+
+Bei der Seehexe nennt der Dialog jetzt die tatsächlich verlangten 40 Edelsteine. In „Unabhängigkeit“ stimmen die Holzfunde mit den hinterlegten Mengen überein. Die Aufnahmen bleiben unverändert. Einzelne Untertitel können daher vom gesprochenen Wortlaut abweichen.
+
 ## 1.0.7 · Stufenaufstieg in HotA
 
 Beim Stufenaufstieg in HotA steht jetzt „Wählt eine Fertigkeit aus.“ Die Namen und Stufen stehen weiterhin unter den Symbolen. So wird die obere Zeile auch bei langen Kombinationen wie „Meisterhaft Bogenschießen“ und „Einfach Luftmagie“ nicht mehr abgeschnitten.

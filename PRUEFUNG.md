@@ -1,5 +1,13 @@
 # Prüfung des Ein-Datei-Setups
 
+## 1.0.8 · Ortsnamen und Textüberarbeitung
+
+Die Zweitlektüre umfasste 24.530 erfasste Textpaare einschließlich Wiederholungen und Varianten. 2.613 Felder wurden überarbeitet. Bei 230 Karten und den Kampagnen wurden die entpackten Daten mit dem erwarteten Stand verglichen. Alle 9.326 erfassten Tabellenfelder stimmen mit den vorgesehenen Texten überein.
+
+Die neuen Korrekturschritte wurden mit .NET Framework in beiden Varianten auf separaten Dateikopien ausgeführt. Die Prüfung umfasst 153 Zieldateien der Vollversion und 79 der Offlineversion. Die Größenprüfung für einzeln komprimierte Karten berücksichtigt unterschiedliche GZip-Größen bei identischem Inhalt. Die SHA-256-Prüfung der entpackten Daten vor und nach der Änderung bleibt aktiv.
+
+Für 1.0.8 gab es keinen neuen Spielstart, Hörtest oder vollständigen Installations- und Wiederherstellungslauf. Die folgenden Tests früherer Versionen sind separat aufgeführt.
+
 ## Stufenaufstieg in HotA 1.0.7
 
 - Das veröffentlichte Setup wurde in zwei getrennten Testordnern installiert und zurückgesetzt. Die Vollinstallation verwendete das lokal vorliegende HoMM3-German-Archiv. Alle 274 verwalteten Dateien der Vollinstallation und 168 der Offlineinstallation stimmten nach der Rücknahme bytegenau mit den Ausgangsdateien überein.

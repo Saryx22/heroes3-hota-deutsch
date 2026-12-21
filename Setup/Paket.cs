@@ -14,7 +14,7 @@ using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
 static partial class Paket {
- const string Titel="Erathia spricht Deutsch  •  1.0.7", Stand="1.0.7", Asset="ESD-1.0.7-Setup.exe";
+ const string Titel="Erathia spricht Deutsch  •  1.0.8", Stand="1.0.8", Asset="ESD-1.0.8-Setup.exe";
  const string Quelle="https://github.com/heroesiiifan/HoMM3-German/releases/download/v1.10.3/HoMM3DE_RELEASE.7z";
  const string Releases="https://github.com/Saryx22/heroes3-hota-deutsch/releases/latest";
  const string PaketHash="e0eb968d32d193614849dd8e3e22db7b7a627673f1cff7d0f510f746e43e40d7";
@@ -51,7 +51,7 @@ static partial class Paket {
   }
  }
  static WebClient Client(){
-  var c=new WebClient();c.Headers["User-Agent"]="Erathia-spricht-Deutsch/1.0.7";return c;
+  var c=new WebClient();c.Headers["User-Agent"]="Erathia-spricht-Deutsch/1.0.8";return c;
  }
  static string Online(){
   using(var c=Client()){
@@ -329,8 +329,17 @@ static partial class Paket {
   Ton.Mischen(Path.Combine(stage,"Data"),Ordner("Pegel.tsv"),plus);
   Lektorat("A");
   Lektorat(plus?"F":"K");
+  Lektorat(plus?"X":"Y");
+  Lektorat(plus?"P":"Q");
   string hotaText=At(stage,"Data/HotA_l_ext.lod");
-  File.WriteAllBytes(hotaText,Stufenaufstieg.Update(File.ReadAllBytes(hotaText)));
+  byte[] stufe=Stufenaufstieg.Update(File.ReadAllBytes(hotaText));
+  File.WriteAllBytes(hotaText,Wachen.Update(stufe,File.ReadAllBytes(At(stage,"Data/HotA_lng.lod"))));
+  Lektorat(plus?"R":"S");
+  if(plus) Lektorat("T");
+  Lektorat("U");
+  Lektorat(plus?"Z":"I");
+  Lektorat("B");
+  Lektorat(plus?"C":"E");
  }
  static void CheckHash(string path,string expected){
   Check(File.Exists(path)&&Hash(path)==expected,"Datei fehlt oder wurde verändert:\n"+path+"\nBitte die englische GOG-Fassung mit HotA 1.8.1 verwenden. Ältere Patches zuerst zurücksetzen.");

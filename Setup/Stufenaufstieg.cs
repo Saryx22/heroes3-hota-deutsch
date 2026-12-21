@@ -49,22 +49,23 @@ static class Stufenaufstieg {
    if(Directory.Exists(Path.Combine(dir,"Erathia-Sicherung-ESD-1")))throw new Exception("Diese Installation wird vom ESD-Setup verwaltet. Bitte das vollständige Setup verwenden.");
    var b=File.ReadAllBytes(file);
    string h=Hash(b);
-   if(h=="183e849c6d75464efb56951411eae207e17a05e6955ecf7f9f8b9db306255efa"){if(args.Length==0)MessageBox.Show("Die Korrektur ist bereits aktiv.");return 0;}
-   if(h!="eaa129e723d3141dbf77a99ad1551716bacba382eb627c26bef83994c7ea6fd5")throw new Exception("Abweichende Spieldatei. Keine Änderung.");
-   var result=Update(b);
-   if(Hash(result)!="183e849c6d75464efb56951411eae207e17a05e6955ecf7f9f8b9db306255efa")throw new InvalidDataException();
-   if(args.Length==0 && MessageBox.Show("Ist das Spiel geschlossen? Den Text beim Stufenaufstieg korrigieren?\n\n"+dir,"HotA 1.8.1",MessageBoxButtons.OKCancel)!=DialogResult.OK)return 0;
-   string backup=file+".vor-Stufenaufstieg.bak";
+   const string target="2d6fffc41f33652cbdf70131a65810491d783cbe768de3c3aa1ab282502eeaf5";
+   if(h==target){if(args.Length==0)MessageBox.Show("Die Korrektur ist bereits aktiv.");return 0;}
+   if(h!="eaa129e723d3141dbf77a99ad1551716bacba382eb627c26bef83994c7ea6fd5"&&h!="183e849c6d75464efb56951411eae207e17a05e6955ecf7f9f8b9db306255efa")throw new Exception("Abweichende Spieldatei. Keine Änderung.");
+   var result=Wachen.Update(h.StartsWith("eaa1")?Update(b):b,File.ReadAllBytes(Path.Combine(dir,"Data","HotA_lng.lod")));
+   if(Hash(result)!=target)throw new InvalidDataException();
+   if(args.Length==0 && MessageBox.Show("Ist das Spiel geschlossen? Texte für bewachte Orte und den Stufenaufstieg korrigieren?\n\n"+dir,"HotA 1.8.1",MessageBoxButtons.OKCancel)!=DialogResult.OK)return 0;
+   string backup=file+".vor-Greifenhorst.bak";
    if(!File.Exists(backup))File.Copy(file,backup);
    if(Hash(File.ReadAllBytes(backup))!=h)throw new Exception("Die Sicherung weicht ab.");
    string tmp=file+Guid.NewGuid().ToString("N")+".tmp";
    try{
     File.WriteAllBytes(tmp,result);
-    if(Hash(File.ReadAllBytes(tmp))!="183e849c6d75464efb56951411eae207e17a05e6955ecf7f9f8b9db306255efa"||Hash(File.ReadAllBytes(file))!=h)throw new InvalidDataException();
+    if(Hash(File.ReadAllBytes(tmp))!=target||Hash(File.ReadAllBytes(file))!=h)throw new InvalidDataException();
     File.Replace(tmp,file,null);
-    if(Hash(File.ReadAllBytes(file))!="183e849c6d75464efb56951411eae207e17a05e6955ecf7f9f8b9db306255efa")throw new InvalidDataException();
+    if(Hash(File.ReadAllBytes(file))!=target)throw new InvalidDataException();
    }finally{if(File.Exists(tmp))File.Delete(tmp);}
-   if(args.Length==0)MessageBox.Show("Stufenaufstieg korrigiert. Die vorherige Datei wurde gesichert.");
+   if(args.Length==0)MessageBox.Show("Texte korrigiert. Die vorherige Datei wurde gesichert.");
    return 0;
   }catch(Exception e){if(args.Length==0)MessageBox.Show(e.Message,"HotA 1.8.1");return 1;}
  }
