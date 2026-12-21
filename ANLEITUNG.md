@@ -30,7 +30,7 @@ Na ja, sind halt KI-Stimmen. Perfekt sind sie nicht, aber einigermaßen hörbar 
 
 Windows 10/11 x64 mit .NET Framework 4.7.2 oder neuer, Windows-tar und beschreibbarem Spielordner auf NTFS. Die EXE ist nicht digital signiert. SHA-256 der EXE
 
-`a173a7e219fdd8df9b90cc9884b688f2db00c9311a27948f93fba671b2f46626`
+`b514d268de7910eb53a72d3db7c33ba9aca0274ab60c17018503a5cb034d2448`
 
 ### Was wird heruntergeladen?
 

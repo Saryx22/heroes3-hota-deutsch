@@ -2,7 +2,7 @@
 
 ## 1.2 · Heldenspezialitäten und Erzähler
 
-Die Beschreibungen von 140 Heldenspezialitäten nennen jetzt die betroffenen Zauber, Truppen oder Werte. Bei Tyris ist zum Beispiel sofort klar, dass auch Kämpen vom Bonus der Kavalleristen profitieren. Die Spielwerte bleiben unverändert.
+141 Beschreibungen und Vorlagen für Heldenspezialitäten sind jetzt klarer. 25 Zaubertexte erklären den Bonus pro Heldenstufe ohne die Variable „n“. Bei Heilung wird durch 8 minus die Stufe der Zielkreatur geteilt. Bei Tyris ist zum Beispiel sofort klar, dass auch Kämpen vom Bonus der Kavalleristen profitieren. Die Spielwerte bleiben unverändert.
 
 In allen 16 Piratenszenen haben wir die Betonung des Erzählers überarbeitet und neun Passagen neu eingesprochen. Die Spielzeit der Szenen und die Dialoge der anderen Figuren bleiben unverändert.
 
