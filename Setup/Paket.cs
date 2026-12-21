@@ -341,6 +341,7 @@ static partial class Paket {
   Lektorat("B");
   Lektorat(plus?"C":"E");
   Regie();
+  Spezialitaeten.Update(plus?hotaText:null,At(stage,"HotA.dat"));
  }
  static void CheckHash(string path,string expected){
   Check(File.Exists(path)&&Hash(path)==expected,"Datei fehlt oder wurde verändert:\n"+path+"\nBitte die englische GOG-Fassung mit HotA 1.8.1 verwenden. Ältere Patches zuerst zurücksetzen.");

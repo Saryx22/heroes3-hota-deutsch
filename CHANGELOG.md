@@ -1,6 +1,8 @@
 # Änderungen
 
-## 1.2 · Der Erzähler der Piratenkampagnen
+## 1.2 · Heldenspezialitäten und Erzähler
+
+Die Beschreibungen von 140 Heldenspezialitäten nennen jetzt die betroffenen Zauber, Truppen oder Werte. Bei Tyris ist zum Beispiel sofort klar, dass auch Kämpen vom Bonus der Kavalleristen profitieren. Die Spielwerte bleiben unverändert.
 
 In allen 16 Piratenszenen haben wir die Betonung des Erzählers überarbeitet und neun Passagen neu eingesprochen. Die Spielzeit der Szenen und die Dialoge der anderen Figuren bleiben unverändert.
 

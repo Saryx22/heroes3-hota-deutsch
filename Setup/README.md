@@ -18,7 +18,7 @@ Für den aktuellen Build verwendet ihr die Ressourcen aus dem oben genannten Set
 
 ~~~powershell
 $exe = Get-Item -LiteralPath .\ESD-1.2-Setup.exe
-if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "ab13e936630a0decf28174bd751d35bdbb9b0eb4c6a4de37b56ea6759cf51d84") { throw "Andere EXE" }
+if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "a173a7e219fdd8df9b90cc9884b688f2db00c9311a27948f93fba671b2f46626") { throw "Andere EXE" }
 $assembly = [Reflection.Assembly]::Load([IO.File]::ReadAllBytes($exe.FullName))
 $resource = $assembly.GetManifestResourceStream("Inhalt")
 $target = [IO.File]::Open((Join-Path $PWD 'Inhalt.zip'), [IO.FileMode]::CreateNew)

@@ -1,6 +1,8 @@
 # Prüfung des Ein-Datei-Setups
 
-## 1.2 · Der Erzähler der Piratenkampagnen
+## 1.2 · Heldenspezialitäten und Erzähler
+
+220 Beschreibungen und Vorlagen mit den Originalen abgeglichen. 140 Texte geändert, 80 beibehalten. Die geänderten Texte belegen bei 275 Pixeln Breite mit der Spielschrift rechnerisch höchstens drei Zeilen. Beide Installationsvarianten und die Wiederherstellung wurden auf Testkopien geprüft. Kein visueller Test im Spiel.
 
 Alle 16 überarbeiteten Sprachspuren wurden abgehört. Die Dauer blieb gleich. Der Lautheitsunterschied der fertigen Mischungen zu 1.0.11 lag jeweils unter 0,1 LU. Die geschützten Dialogabschnitte in terror6 und terror7 waren im direkten Vergleich identisch.
 
