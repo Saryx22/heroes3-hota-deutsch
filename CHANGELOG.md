@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.0.9 · Mehr Ausdruck für den Erzähler
+
+Der Erzähler der drei Piratenkampagnen von Horn of the Abyss setzt in 16 Szenen neue Akzente. Bei Jeremys Abenteuern klingt die Vorfreude durch, vor einem Verrat wird die Stimme leiser. Stimme, Wortlaut und Szenenlängen bleiben erhalten. Die Dialoge der Figuren bleiben unverändert.
+
 ## 1.0.8 · Ortsnamen und Textüberarbeitung
 
 Alle elf bewachten Orte in HotA haben deutsche Namen. Aus „Griffin Conservatory“ wird „Greifenhorst“. Die Wachen stehen unter einer eigenen Überschrift. Außerdem haben wir Kampagnendialoge, Kartenhinweise, Aufträge, Heldenbiografien und Zauberbeschreibungen überarbeitet.

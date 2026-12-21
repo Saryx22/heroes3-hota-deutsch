@@ -14,7 +14,7 @@ using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 
 static partial class Paket {
- const string Titel="Erathia spricht Deutsch  •  1.0.8", Stand="1.0.8", Asset="ESD-1.0.8-Setup.exe";
+ const string Titel="Erathia spricht Deutsch  •  1.0.9", Stand="1.0.9", Asset="ESD-1.0.9-Setup.exe";
  const string Quelle="https://github.com/heroesiiifan/HoMM3-German/releases/download/v1.10.3/HoMM3DE_RELEASE.7z";
  const string Releases="https://github.com/Saryx22/heroes3-hota-deutsch/releases/latest";
  const string PaketHash="e0eb968d32d193614849dd8e3e22db7b7a627673f1cff7d0f510f746e43e40d7";
@@ -42,7 +42,7 @@ static partial class Paket {
  static void Unpack(){
   status("ESD-Daten prüfen ...");
   using(var s=Assembly.GetExecutingAssembly().GetManifestResourceStream("Inhalt")){
-   Check(Hash(s)=="7e9a2b436667adaeb8e8ca7570d20fc988133c8e0728a826221fb5fbb05505a7","ESD ist beschädigt. Bitte erneut herunterladen.");s.Position=0;
+   Check(Hash(s)=="2a568c04ff542f2cebe949407e09248c929aec0180129cb4cd9e5220af92629f","ESD ist beschädigt. Bitte erneut herunterladen.");s.Position=0;
    using(var zip=new ZipArchive(s,ZipArchiveMode.Read)){
     foreach(var e in zip.Entries){
      string p=At(Path.Combine(temp,"D"),e.FullName);Directory.CreateDirectory(Path.GetDirectoryName(p));e.ExtractToFile(p);
@@ -51,7 +51,7 @@ static partial class Paket {
   }
  }
  static WebClient Client(){
-  var c=new WebClient();c.Headers["User-Agent"]="Erathia-spricht-Deutsch/1.0.8";return c;
+  var c=new WebClient();c.Headers["User-Agent"]="Erathia-spricht-Deutsch/1.0.9";return c;
  }
  static string Online(){
   using(var c=Client()){

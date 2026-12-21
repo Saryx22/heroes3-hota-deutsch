@@ -1,15 +1,15 @@
 # Erathia spricht Deutsch (ESD)
 
-**[ESD 1.0.8 für Windows herunterladen · eine EXE, rund 122 MB](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.8/ESD-1.0.8-Setup.exe)**
+**[ESD 1.0.9 für Windows herunterladen · eine EXE, rund 123 MB](https://github.com/Saryx22/heroes3-hota-deutsch/releases/download/v1.0.9/ESD-1.0.9-Setup.exe)**
 
 Deutschpatch für **Heroes of Might and Magic III Complete** mit **Armageddon’s Blade**, **The Shadow of Death** und **Horn of the Abyss 1.8.1**. Inoffizielles Fanprojekt von **[Saryx22](https://github.com/Saryx22)**.
 
-**Neu in 1.0.8** · Alle elf bewachten Orte in HotA haben deutsche Namen. Aus „Griffin Conservatory“ wird „Greifenhorst“. Die Wachen stehen unter einer eigenen Überschrift. Außerdem haben wir Kampagnendialoge, Kartenhinweise, Aufträge, Heldenbiografien und Zauberbeschreibungen überarbeitet.
+**Neu in 1.0.9** · Der Erzähler der drei Piratenkampagnen von Horn of the Abyss setzt in 16 Szenen neue Akzente. Bei Jeremys Abenteuern klingt die Vorfreude durch, vor einem Verrat wird die Stimme leiser. Stimme, Wortlaut und Szenenlängen bleiben erhalten. Die Dialoge der Figuren bleiben unverändert.
 
 Das Setup prüft `HD_HOTA.dll` und `_HD3_Data/Lang/#de.ini` einzeln. Fehlende oder abweichende Dateien überspringt es. Wählt im HD-Launcher Deutsch, um die deutschen HD-Texte zu sehen.
 
 1. [Heroes III Complete](https://www.gog.com/de/game/heroes_of_might_and_magic_3_complete_edition) und [HotA 1.8.1](https://www.gog.com/de/game/heroes_of_might_and_magic_iii_horn_of_the_abyss) auf Englisch installieren. Im Zielordner müssen `Heroes3.exe` und `h3hota.exe` liegen.
-2. Spielstände sichern. Spiel, Editor und Launcher schließen. **ESD-1.0.8-Setup.exe** öffnen und das Häkchen für die klassischen Kampagnen gesetzt lassen.
+2. Spielstände sichern. Spiel, Editor und Launcher schließen. **ESD-1.0.9-Setup.exe** öffnen und das Häkchen für die klassischen Kampagnen gesetzt lassen.
 3. **Spiel wählen und starten** anklicken, `h3hota.exe` auswählen und die Installation bestätigen. Danach das Spiel wie gewohnt starten und eine neue Partie beginnen.
 
 Der Installer bezieht einmalig rund **458 MB** von [HoMM3-German 1.10.3](https://github.com/heroesiiifan/HoMM3-German/releases/tag/v1.10.3) über GitHub. Kein manuelles Entpacken, kein separater Menüpatch. Die [vier bisherigen ZIPs](https://github.com/Saryx22/heroes3-hota-deutsch/releases/tag/v1.0.0) sind weiterhin verfügbar. Für das Setup braucht ihr nur die EXE.
@@ -18,17 +18,17 @@ Der Installer bezieht einmalig rund **458 MB** von [HoMM3-German 1.10.3](https:/
 
 **Grenzen** · Einzelne Beschriftungen, Ereignisse und Hilfetexte können weiterhin englisch sein, ebenso Teile des HD-Mods, des Launchers und der Editoren. Die Übersetzung ist KI-gestützt. Eine vollständige Sichtprüfung aller Missionen steht aus. Der Mehrspielerdialog wurde im Spiel geprüft. Eine Online-Partie, Steam und andere Builds wurden nicht getestet.
 
-**Update von ESD 1.0.0 bis 1.0.7** · Sichert zuerst eure Spielstände und schließt Spiel, Editor und Launcher. Öffnet ESD 1.0.8, wählt dieselbe `h3hota.exe` und bestätigt die Wiederherstellung. Öffnet das Setup danach erneut und installiert ESD 1.0.8.
+**Update von ESD 1.0.0 bis 1.0.8** · Sichert zuerst eure Spielstände und schließt Spiel, Editor und Launcher. Öffnet ESD 1.0.9, wählt dieselbe `h3hota.exe` und bestätigt die Wiederherstellung. Öffnet das Setup danach erneut und installiert ESD 1.0.9.
 
 **Updates** · Mit **Nach Updates suchen** prüft ihr ESD auf GitHub. Setzt ESD vor Updates von HotA oder dem HD-Mod zurück. Wenn ein Update bereits übersetzte Dateien ersetzt, hält die Wiederherstellung zum Schutz eurer Dateien an. Bei schon installierten Einzelpaketen zuerst die bisherigen Installer in umgekehrter Reihenfolge zum Zurücksetzen verwenden.
 
-**Ton** · Die Aufnahmen bleiben unverändert. Manche überarbeiteten Untertitel weichen im Wortlaut davon ab. Wenn die Musik in einer Zwischensequenz die Stimme überdeckt, stellt die Musik im Spiel etwas leiser als die Geräusche. [Änderungen in 1.0.8](https://github.com/Saryx22/heroes3-hota-deutsch/blob/main/CHANGELOG.md)
+**Ton** · Manche überarbeiteten Untertitel weichen vom gesprochenen Wortlaut ab. Wenn die Musik in einer Zwischensequenz die Stimme überdeckt, stellt die Musik im Spiel etwas leiser als die Geräusche. [Änderungen in 1.0.9](https://github.com/Saryx22/heroes3-hota-deutsch/blob/main/CHANGELOG.md)
 
 [Anleitung und Voraussetzungen](https://github.com/Saryx22/heroes3-hota-deutsch/blob/main/ANLEITUNG.md) · [Prüfung](https://github.com/Saryx22/heroes3-hota-deutsch/blob/main/PRUEFUNG.md) · [Quellcode](https://github.com/Saryx22/heroes3-hota-deutsch/tree/main/Setup) · [Quellen und Mitwirkende](https://github.com/Saryx22/heroes3-hota-deutsch/blob/main/QUELLEN.md)
 
 Windows 10/11 x64 mit .NET Framework 4.7.2 oder neuer, Windows-tar und beschreibbarem Spielordner auf NTFS. Die EXE ist nicht digital signiert. SHA-256 der EXE
 
-`41e26a2aeeade61bd4da9d36102ee33eeb5efcb6fbbc2213147fd03d0040363a`
+`293e0df2fb3e86d42d9dcb8a089d4aa573b3bacab4ffc8630e90a08be4543aab`
 
 ![Deutsches Hauptmenü mit fünf übersetzten Schaltflächen](Medien/Hauptmenue.jpg)
 

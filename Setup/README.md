@@ -10,13 +10,15 @@ Seit 1.0.7 kürzt `Stufenaufstieg.cs` die Auswahlzeile in `GENRLTXT.TXT` nach de
 
 Seit 1.0.8 ergänzt Wachen.cs die deutschen Ortsnamen und Wachenhinweise. Die weiteren Textschritte sind in Paket.cs in der Reihenfolge der Anwendung aufgeführt. Einzelkarten werden anhand ihrer entpackten Prüfsummen geprüft, da die Größe der GZip-Datei von der Laufzeit abhängen kann.
 
+Für den Neubau von 1.0.9 ist der Inhalt der 1.0.9-EXE erforderlich. Die 16 Erzähleraufnahmen, die Pegeltabelle und die zugehörigen Prüfsummen gehören zusammen.
+
 Für 1.0.5 bis 1.0.8 stammt der eingebettete Grundbestand aus [ESD 1.0.4](https://github.com/Saryx22/heroes3-hota-deutsch/releases/tag/v1.0.4). `Bauen.cmd` bindet zusätzlich `Lektorat.tsv` ein. Die Zeilen V und O ändern die Texte der Voll- bzw. Offlineinstallation. A ersetzt nach der Pegelanpassung vier kurze Abschnitte in drei Fabrik-Szenen. Anschließend ersetzt F in der Vollinstallation fünf Abschnitte in Heroes3.snd. K ersetzt in der Offlineinstallation nur den Abschnitt von Kilgor. Mot bleibt in beiden Varianten unverändert. Das fertige Änderungsverzeichnis liegt im Repository. Belasst es beim Bauen im selben Ordner wie die C#-Dateien.
 
 `Lektorat.cs` prüft die SHA-256-Werte der Ausgangs- und Zielblöcke. Bei Kampagnen werden die komprimierten Missionsgrößen im Kopf neu eingetragen. Alle Änderungen erfolgen im temporären Arbeitsordner vor der bestehenden Sicherungs- und Installationsroutine. Ein neuer Build lässt sich mit `check` an einer unveränderten englischen Testkopie prüfen.
 
 ~~~powershell
-$exe = Get-Item -LiteralPath .\ESD-1.0.4-Setup.exe
-if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "461beb8e0ca10d46c9ea87efcb7516dc828c57605967fea135dd1236ae85ed9d") { throw "Andere EXE" }
+$exe = Get-Item -LiteralPath .\ESD-1.0.9-Setup.exe
+if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "293e0df2fb3e86d42d9dcb8a089d4aa573b3bacab4ffc8630e90a08be4543aab") { throw "Andere EXE" }
 $assembly = [Reflection.Assembly]::Load([IO.File]::ReadAllBytes($exe.FullName))
 $resource = $assembly.GetManifestResourceStream("Inhalt")
 $target = [IO.File]::Open((Join-Path $PWD 'Inhalt.zip'), [IO.FileMode]::CreateNew)
