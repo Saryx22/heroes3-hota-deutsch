@@ -6,15 +6,15 @@ using System.Reflection;
 using System.Text;
 
 static partial class Paket {
- // Nur die zehn ESD-Aufnahmen ersetzen. Alle Archivpositionen bleiben erhalten.
+ // Nur die elf ESD-Aufnahmen ersetzen. Alle Archivpositionen bleiben erhalten.
  static void Regie(){
   using(var s=Assembly.GetExecutingAssembly().GetManifestResourceStream("Regie")){
-   Check(Hash(s)=="a15cec91c2ca3dbdaed41500f6ab1cb6d1ca8b8507134f2fa249c769026c00bb","Die Regiedaten sind beschädigt.");
+   Check(Hash(s)=="ece60633746956744773c7a8dd5cc76247db12756b8b5eb286f6b6a8749f50c9","Die Regiedaten sind beschädigt.");
    s.Position=0;
    using(var zip=new ZipArchive(s,ZipArchiveMode.Read)){
     var jobs=Encoding.ASCII.GetString(Read(zip.GetEntry("szene.txt").Open())).Split('\n')
      .Select(line=>line.Split(' ')).ToDictionary(x=>x[0],x=>x[1]);
-    Check(jobs.Count==10,"Unvollständige Regiedaten.");
+    Check(jobs.Count==11,"Unvollständige Regiedaten.");
     foreach(string file in new[]{"Data/Heroes3.snd","Data/HotA_lng.snd"}){
      string path=At(stage,file);
      byte[] b=File.ReadAllBytes(path);

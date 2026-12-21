@@ -1,5 +1,11 @@
 # Prüfung des Ein-Datei-Setups
 
+## 1.0.11 · Fragen und Ausrufe
+
+Die Enden aller 140 Sprachaufnahmen wurden abgehört und die Randabstände im Signal geprüft. Bei 13 Szenen mit Hintergrundgeräuschen diente dafür die separate Sprachspur. Die sieben bearbeiteten Passagen wurden zusätzlich in der MP3-Hörprobe kontrolliert.
+
+Beide Installationsvarianten haben check, install und restore an einer englischen Spielkopie bestanden. Die Prüfsummen aller 169 bzw. 274 Dateien stimmten nach Installation und Wiederherstellung. Das klassische deutsche Sprachpaket lag lokal vor. Die sieben bearbeiteten Aufnahmen wurden in beiden Varianten byteweise mit den Freigabedateien verglichen. Kein Spielstart.
+
 ## 1.0.10 · Charakterstimmen
 
 Die zehn Charakterszenen und eine Erzählszene wurden gegenüber 1.0.9 überarbeitet. Sieben neu eingesprochene Passagen wurden im Zusammenhang abgehört. Für Jeremy wurde die separate Sprachspur bearbeitet und mit dem bisherigen Hintergrund neu gemischt. Die Länge aller elf Einträge ist unverändert.

@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.0.11 · Fragen und Ausrufe
+
+In sieben Kampagnenszenen haben wir Fragen, Ausrufe und Pausen überarbeitet. Dargem hält jetzt kurz inne, bevor er sich fragt, warum der Tote zuletzt lacht. Kilgors „Ich bin König!“ wurde neu eingesprochen, damit das letzte Wort vollständig ausklingt. Alle sieben Szenen bleiben gleich lang.
+
 ## 1.0.10 · Charakterstimmen
 
 In zehn Szenen mit Catherine, Kilgor, Dracon, Dargem, Henrietta und der Naturforscherin haben wir die Betonung und die Pausen überarbeitet. Sieben Passagen wurden neu eingesprochen. Der Erzähler spricht „Jeremy“ jetzt mit einem kürzeren Schlusslaut. Die Szenen bleiben gleich lang. Einzelne Formulierungen weichen von den Untertiteln ab.
