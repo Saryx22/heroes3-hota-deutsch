@@ -1,5 +1,7 @@
 # ESD-Setup für Windows x64
 
+Seit 1.2.1 verpackt MenueArchiv.cs in der Vollinstallation elf Menügrafiken als zlib-Daten mit den ursprünglichen Typkennungen. Das Setup vergleicht alle entpackten Inhalte vor dem Einspielen.
+
 Einstiegspunkt ist Paket.cs. Die übrigen C#-Dateien enthalten die einzelnen Installationsschritte. Die in der veröffentlichten EXE eingebetteten Übersetzungsdaten und synthetischen Aufnahmen heißen Inhalt. Um die Daten für einen lokalen Neubau zu übernehmen, legt die geprüfte EXE in diesen Ordner. Führt in Windows PowerShell die folgenden Befehle aus.
 
 Die Schriftanpassungen und die Trennstellen der Kreaturennamen stehen in `Schrift.tsv` für die Offline-Installation und in `SchriftPlus.tsv` für die Installation mit dem klassischen Sprachpaket. Beide Dateien enthalten die Änderungen für die jeweilige Ausgangsfassung.
@@ -17,8 +19,8 @@ Für den aktuellen Build verwendet ihr die Ressourcen aus dem oben genannten Set
 `Lektorat.cs` prüft die SHA-256-Werte der Ausgangs- und Zielblöcke. Bei Kampagnen werden die komprimierten Missionsgrößen im Kopf neu eingetragen. Alle Änderungen erfolgen im temporären Arbeitsordner vor der bestehenden Sicherungs- und Installationsroutine. Ein neuer Build lässt sich mit `check` an einer unveränderten englischen Testkopie prüfen.
 
 ~~~powershell
-$exe = Get-Item -LiteralPath .\ESD-1.2-Setup.exe
-if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "5a6c3109f229e775ea2eb155dc009ad60807194fbcd75c87c7a39b0caa61c351") { throw "Andere EXE" }
+$exe = Get-Item -LiteralPath .\ESD-1.2.1-Setup.exe
+if ((Get-FileHash -LiteralPath $exe.FullName).Hash -ne "80f02729c205bf47ef63f9700a5e8d7683a56218dbf2c47a9fdd32bbe2d8a74e") { throw "Andere EXE" }
 $assembly = [Reflection.Assembly]::Load([IO.File]::ReadAllBytes($exe.FullName))
 $resource = $assembly.GetManifestResourceStream("Inhalt")
 $target = [IO.File]::Open((Join-Path $PWD 'Inhalt.zip'), [IO.FileMode]::CreateNew)

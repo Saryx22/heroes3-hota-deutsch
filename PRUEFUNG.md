@@ -1,5 +1,11 @@
 # Prüfung des Ein-Datei-Setups
 
+## 1.2.1 · Menüfix
+
+- Die lokale Testkopie mit elf neu gepackten Menügrafiken beendete 15 manuelle Teststarts ohne Absturz. Geprüft wurden „Neues Spiel“ und „Zurück“.
+- Die Vollinstallation von 1.2 wurde mit dem Setup 1.2.1 zurückgesetzt und anschließend auf 1.2.1 aktualisiert. Nur Data/HotA_l_ext.lod änderte sich. Alle 138 Einträge stimmen entpackt mit der Testkopie überein. Typkennungen und Auswahl der komprimierten Einträge sind identisch. Das Setup nutzt die Standardkompression von .NET statt der höchsten zlib-Stufe der Spielprobe. Ein unabhängiger Nachbau mit zlib-Stufe 6 ergab dasselbe Archiv wie das Setup.
+- Die Offline-Installation wurde separat geprüft. Nach dem Zurücksetzen beider Varianten stimmten jeweils alle 277 geprüften Ausgangsdateien per SHA-256 überein. Die Installertests liefen über die Kommandozeile.
+
 ## 1.2 · Heldenspezialitäten und Erzähler
 
 220 Beschreibungen und Vorlagen mit den Originalen abgeglichen. 141 Texte geändert, 79 beibehalten. Die 25 Formeln wurden mit der englischen Fassung abgeglichen, einschließlich beider Heilungstexte und der Platzhalter der allgemeinen Vorlage. Die geänderten Texte belegen bei 275 Pixeln Breite mit der Spielschrift rechnerisch höchstens vier Zeilen. Alle 168 Beispielwerte wurden separat nachgerechnet. Die längste Zeile der 24 Beispiele misst 247 Pixel. Die dynamische Vorlage hat keine festen Beispielwerte. Beide Installationsvarianten und die Wiederherstellung wurden auf Testkopien geprüft. Kein visueller Test im Spiel.

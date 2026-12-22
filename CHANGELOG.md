@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.2.1 · Menüfix
+
+**Absturz beim Wechsel zwischen „Neues Spiel“ und „Zurück“ im Test behoben.** Mit der neuen Verpackung der elf Menügrafiken liefen 15 Starts fehlerfrei. Die Änderung betrifft die Installation mit dem klassischen Sprachpaket. Bilder, Texte und Spielwerte bleiben gleich.
+
+Falls das Spiel bei euch abstürzt, meldet es bitte in den [GitHub Issues](https://github.com/Saryx22/heroes3-hota-deutsch/issues) und schreibt kurz dazu, was ihr zuletzt angeklickt habt.
+
 ## 1.2 · Heldenspezialitäten und Erzähler
 
 141 Beschreibungen und Vorlagen für Heldenspezialitäten sind jetzt klarer. 24 Zauberbeschreibungen zeigen zusätzlich zur Formel ein gerundetes Beispiel für Heldenstufe 10 und alle sieben Kreaturenstufen. Bei Heilung wird durch 8 minus die Stufe der Zielkreatur geteilt. Bei Tyris ist zum Beispiel sofort klar, dass auch Kämpen vom Bonus der Kavalleristen profitieren. Die Spielwerte bleiben unverändert.
