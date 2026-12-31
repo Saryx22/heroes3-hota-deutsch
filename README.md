@@ -21,9 +21,3 @@ Ein inoffizieller Deutschpatch von [Saryx22](https://github.com/Saryx22) für **
 Na ja, es sind halt KI-Stimmen. Perfekt sind sie nicht, aber ich habe hier und da ein bisschen dran rumgefeilt. Einigermaßen hörbar sollten sie schon sein. 🙂
 
 [Anleitung](ANLEITUNG.md) · [Änderungen](CHANGELOG.md) · [Tests](PRUEFUNG.md) · [Mitwirkende und Quellen](QUELLEN.md) · [Fehler melden](https://github.com/Saryx22/heroes3-hota-deutsch/issues/new/choose) · [Weitere Projekte](https://github.com/Saryx22#readme)
-
-## 🍺 Die Taverne
-
-So Ihr gewillt seid, dass Erathia auch künftig des Deutschen mächtig sei, so lasset doch ein paar Goldstücke auf dem Tresen zurück.
-
-[☕ Die Kaffeekasse auffüllen](https://ko-fi.com/saryx22)
